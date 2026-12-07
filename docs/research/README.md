@@ -1,0 +1,30 @@
+# Pesquisas do Dialed
+
+Cada pesquisa responde uma pergunta que destrava uma decisão do app. Toda afirmação tem fonte (URL e data) e um nível de confiança. Os relatórios ficam nesta pasta com a data no nome; as notas brutas de uma pesquisa ficam em `notes/`.
+
+O repositório inteiro é um vault do Obsidian: abra a raiz dele como vault. Os links são Markdown relativos, então também funcionam no GitHub.
+
+- **Por tema:** [Foto](topics/photo.md) · [Vídeo](topics/video.md) · [Receitas](topics/recipes.md) · [Lentes](topics/lenses.md) · [Bancos e controle](topics/custom-banks.md) · [Público e mercado](topics/audience.md) · [O app](topics/app.md)
+- **Tabela filtrável:** [research.base](research.base) (Obsidian Bases), que lê `title`, `date`, `kind`, `cameras`, `topics` e `language` do cabeçalho de cada nota.
+- **Pesquisa nova:** use o modelo [_templates/research.md](_templates/research.md) e preencha o cabeçalho. `cameras` aceita outras Fujis (`x-t50`, `x100vi`…), para o vault crescer além da X-M5.
+
+Regras:
+- Resumo com palavras próprias, no máximo uma citação curta por fonte.
+- Receita de outro autor entra só com o nome e o link; os ajustes ficam na página do autor.
+- Nenhuma imagem de terceiros no repositório: só links.
+
+![[research.base]]
+
+| Data | Pesquisa | Decisão que destrava |
+| --- | --- | --- |
+| 2026-12-05 | [Configurar a X-M5: bancos, foto, vídeo e webcam](2026-12-05-x-m5-setup.md) | O plano C1–C4 (foto de dia, foto de noite, vídeo de dia, vídeo com pouca luz) e a webcam; notas em [notes/2026-12-05-x-m5-setup/](notes/2026-12-05-x-m5-setup/) |
+| 2026-12-05 | [Lentes e acessórios](2026-12-05-x-m5-lenses-and-accessories.md) | Que lente e que filtro comprar depois da lente do kit |
+| 2026-12-05 | [Técnicas criativas](2026-12-05-x-m5-creative-techniques.md) | Que técnicas em alta cabem na X-M5 e em qual banco |
+| 2026-12-06 | [Controle da X-M5 e mercado](2026-12-06-x-m5-control-and-market.md) | O que o app consegue mudar na câmera, e por qual canal |
+| 2026-12-06 | [Como criar receitas](2026-12-06-how-to-create-recipes.md) | O método do catálogo, o papel do Foundation Models e a popularidade sem coletar dados |
+| 2026-12-07 | [Foto na X-M5 por gênero](2026-12-07-x-m5-photo-by-genre.md) | Os campos de técnica das situações e a ampliação para ~40 situações de foto |
+| 2026-12-07 | [Vídeo na X-M5](2026-12-07-x-m5-video.md) | Looks e situações de vídeo, bancos de vídeo nos kits, região 50/60 Hz |
+| 2026-12-07 | [Lentes para a X-M5](2026-12-07-x-m5-lenses.md) | O perfil de lente e o obturador mínimo calculado sem IBIS |
+| 2026-12-07 | [Público da X-M5](2026-12-07-fuji-audience.md) | A ordem do conteúdo pelas 10 dores reais e o tom dos textos |
+| 2026-12-07 | [Ensinar dentro do app](2026-12-07-teaching-in-app.md) | Dicas no lugar do controle, cartões por nível e simulador, sem curso |
+| 2026-12-07 | [Depois do clique](2026-12-07-after-the-shot.md) | Orientar em vez de transferir na 1.0, e os guias de XApp, RAW, LUT e redes |

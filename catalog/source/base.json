@@ -1,0 +1,2000 @@
+{
+  "schemaVersion": "3.0.0",
+  "updated": "2026-12-07",
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Beginner",
+      "promise": "Tell us what you are shooting. We set the look and the exposure.",
+      "shows": [
+        "situation-picker",
+        "weather-now",
+        "top-3-recipes",
+        "send-to-slot",
+        "one-line-why"
+      ]
+    },
+    {
+      "id": "medium",
+      "name": "Medium",
+      "promise": "Pick a recipe, nudge four sliders, fill your C1–C4.",
+      "shows": [
+        "recipe-library",
+        "macros",
+        "kit-builder",
+        "exposure-guide",
+        "constraint-warnings"
+      ]
+    },
+    {
+      "id": "pro",
+      "name": "Pro",
+      "promise": "Every parameter, every slot, and manual exposure from the phone.",
+      "shows": [
+        "all-parameters",
+        "film-simulation-dial",
+        "remote-exposure",
+        "live-view",
+        "raw-values",
+        "import-export"
+      ]
+    }
+  ],
+  "cameras": [
+    {
+      "id": "x-m5",
+      "name": "FUJIFILM X-M5",
+      "sensor": "X-Trans CMOS 4, 26.1 MP, APS-C, BSI",
+      "processor": "X-Processor 5",
+      "generation": 5,
+      "exposureModeSource": "physical-dial",
+      "customSlots": {
+        "slots": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ],
+        "modes": [
+          "photo",
+          "video"
+        ],
+        "modeSetting": "Custom Mode Setting",
+        "modeVerified": true,
+        "modeTransferVerified": false,
+        "autoUpdateSetting": "Auto Update Custom Setting",
+        "autoUpdateDefaultVerified": false
+      },
+      "filmSimulationDial": {
+        "fixed": [
+          "provia",
+          "velvia",
+          "astia",
+          "classic-chrome",
+          "reala-ace",
+          "classic-neg",
+          "nostalgic-neg",
+          "acros"
+        ],
+        "programmable": [
+          "FS1",
+          "FS2",
+          "FS3"
+        ],
+        "freePosition": "C"
+      },
+      "filmSimulations": [
+        "provia",
+        "velvia",
+        "astia",
+        "classic-chrome",
+        "reala-ace",
+        "pro-neg-hi",
+        "pro-neg-std",
+        "classic-neg",
+        "nostalgic-neg",
+        "eterna",
+        "eterna-bleach-bypass",
+        "acros",
+        "acros-ye",
+        "acros-r",
+        "acros-g",
+        "monochrome",
+        "monochrome-ye",
+        "monochrome-r",
+        "monochrome-g",
+        "sepia"
+      ],
+      "connections": {
+        "bluetooth": {
+          "status": "official",
+          "can": [
+            "pair",
+            "sync-time",
+            "sync-location",
+            "simple-shutter-release",
+            "wifi-handover"
+          ],
+          "cannot": [
+            "write-custom-slots",
+            "change-exposure",
+            "live-view"
+          ]
+        },
+        "usb": {
+          "status": "unofficial-proven",
+          "can": [
+            "write-custom-slots",
+            "read-custom-slots",
+            "backup-restore"
+          ],
+          "cannot": [
+            "iso",
+            "exposure-compensation"
+          ],
+          "cameraMode": "CONNECTION MODE › USB RAW CONV./BACKUP RESTORE",
+          "notes": "USB-C cable only (USB 2.0 or 3.0, up to 1.5 m). Proven by the Fuji X Weekly app since 2026-08-20."
+        },
+        "wifi": {
+          "status": "unofficial-to-verify",
+          "can": [
+            "live-view",
+            "step-aperture",
+            "step-shutter",
+            "step-exposure-compensation",
+            "iso",
+            "white-balance",
+            "film-simulation",
+            "shutter-release",
+            "transfer-photos"
+          ],
+          "cannot": [
+            "change-exposure-mode"
+          ],
+          "notes": "PTP/IP on 192.168.0.1, ports 55740–55742 (libfuji). Remote values follow the physical mode dial."
+        }
+      },
+      "iso": {
+        "standard": [
+          160,
+          12800
+        ],
+        "extended": [
+          80,
+          51200
+        ],
+        "stepEv": 0.3333,
+        "autoPresets": 3
+      },
+      "shutter": {
+        "mechanical": [
+          "1/4000",
+          "15min"
+        ],
+        "electronic": [
+          "1/32000",
+          "15min"
+        ],
+        "verified": true
+      },
+      "exposureCompensation": {
+        "min": -5,
+        "max": 5,
+        "stepEv": 0.3333,
+        "verified": false
+      },
+      "sources": [
+        {
+          "title": "X-M5 specifications",
+          "url": "https://fujifilm-x.com/en-gb/products/cameras/x-m5/specifications/",
+          "verified": true
+        },
+        {
+          "title": "X-M5 manual, Image Quality Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/image_quality_setting/index.html",
+          "verified": true
+        },
+        {
+          "title": "X-M5 Quick Start Guide",
+          "url": "https://fujifilm-x.com/en-gb/learning-centre/quick-start-guide-fujifilm-x-m5",
+          "verified": true
+        },
+        {
+          "title": "libfuji fujiptp.h",
+          "url": "https://github.com/petabyt/libfuji/blob/master/lib/fujiptp.h",
+          "verified": true
+        },
+        {
+          "title": "X-M5 specifications",
+          "url": "https://www.fujifilm-x.com/global/products/cameras/x-m5/specifications/",
+          "verified": true
+        },
+        {
+          "title": "X-M5 manual, AF/MF Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/af_mf_setting/",
+          "verified": true
+        },
+        {
+          "title": "X-M5 manual, Shooting Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/shooting_setting/",
+          "verified": true
+        },
+        {
+          "title": "X-M5 manual, Movie Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/movie_setting/",
+          "verified": true
+        },
+        {
+          "title": "X-M5 manual, Choosing a Shooting Mode",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/taking_photo/shooting_mode/",
+          "verified": true
+        },
+        {
+          "title": "X-M5 manual, Power Management",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_setup/power_management/",
+          "verified": true
+        }
+      ],
+      "stabilization": {
+        "photo": "lens-only",
+        "video": [
+          "ois",
+          "dis",
+          "is-boost"
+        ],
+        "notes": "No in-body stabilization. Digital IS and IS Mode Boost work only in video and crop the frame; Boost is for static framing without pans."
+      },
+      "autofocus": {
+        "modes": [
+          "AF-S",
+          "AF-C",
+          "MF"
+        ],
+        "areas": [
+          "single",
+          "zone",
+          "wide",
+          "tracking",
+          "all"
+        ],
+        "detection": [
+          "face-eye",
+          "animal",
+          "bird",
+          "car",
+          "motorcycle-bike",
+          "airplane",
+          "train"
+        ],
+        "afcPresets": 6,
+        "manualAssist": [
+          "digital-split-image",
+          "digital-microprism",
+          "focus-peak",
+          "focus-check"
+        ],
+        "notes": "Wide is the AF-S area and Tracking the AF-C area. AF-C presets SET 1–5 are fixed and SET 6 is custom."
+      },
+      "drive": {
+        "modes": [
+          "single",
+          "CL",
+          "CH",
+          "pre-shot",
+          "bracket-ae",
+          "bracket-film",
+          "bracket-dr",
+          "bracket-iso",
+          "bracket-wb",
+          "bracket-focus",
+          "multiple-exposure",
+          "interval",
+          "self-timer-2s",
+          "self-timer-10s"
+        ],
+        "mechanicalFps": [
+          8,
+          5,
+          4,
+          3
+        ],
+        "electronicFps": [
+          30,
+          20,
+          10,
+          8
+        ],
+        "flickerReduction": true,
+        "flashSync": "1/180"
+      },
+      "aspectRatios": {
+        "photo": [
+          "3:2",
+          "16:9",
+          "1:1"
+        ],
+        "video": [
+          "3:2",
+          "17:9",
+          "16:9",
+          "9:16"
+        ]
+      },
+      "video": {
+        "modes": [
+          {
+            "resolution": "6.2K",
+            "fps": [
+              29.97,
+              25,
+              24
+            ]
+          },
+          {
+            "resolution": "DCI-4K",
+            "fps": [
+              59.94,
+              50,
+              29.97,
+              25,
+              24
+            ]
+          },
+          {
+            "resolution": "4K",
+            "fps": [
+              59.94,
+              50,
+              29.97,
+              25,
+              24
+            ]
+          },
+          {
+            "resolution": "FHD",
+            "fps": [
+              59.94,
+              50,
+              29.97,
+              25,
+              24
+            ]
+          },
+          {
+            "resolution": "FHD-high-speed",
+            "fps": [
+              240,
+              200,
+              120,
+              100
+            ],
+            "notes": "Recorded at 200 Mbps and played back slower."
+          },
+          {
+            "resolution": "FHD-vertical",
+            "fps": [
+              29.97,
+              25,
+              24
+            ],
+            "notes": "1080×1920, 9:16."
+          }
+        ],
+        "profiles": [
+          {
+            "id": "film-simulation",
+            "isoMin": 160,
+            "isoMax": 12800,
+            "internal": true
+          },
+          {
+            "id": "f-log",
+            "isoMin": 640,
+            "isoMax": 12800,
+            "internal": true
+          },
+          {
+            "id": "f-log2",
+            "isoMin": 1250,
+            "isoMax": 12800,
+            "internal": true
+          },
+          {
+            "id": "hlg",
+            "isoMin": 1000,
+            "isoMax": 12800,
+            "internal": true
+          }
+        ],
+        "bitratesMbps": [
+          200,
+          100,
+          50,
+          25,
+          8
+        ],
+        "codecs": [
+          "H.265 10-bit 4:2:2 (MOV)",
+          "H.264 8-bit (MOV, MP4)"
+        ],
+        "audio": [
+          "3 built-in mics, 4 directions",
+          "3.5 mm mic input",
+          "3.5 mm headphone output"
+        ],
+        "flickerless": true,
+        "heat": "One review stopped at about 40 min in 4K/60p and the optional fan doubled it; another review says it rarely overheats. Auto Power Off Temp. HIGH records longer.",
+        "batteryMinutes": {
+          "6.2K": 45,
+          "4K": 50,
+          "FHD": 45
+        }
+      }
+    }
+  ],
+  "lenses": [
+    {
+      "id": "xc-15-45",
+      "name": "XC15-45mm F3.5-5.6 OIS PZ",
+      "maker": "Fujifilm",
+      "kind": "zoom",
+      "focalRange": [
+        15,
+        45
+      ],
+      "maxAperture": [
+        {
+          "focal": 15,
+          "f": 3.5
+        },
+        {
+          "focal": 23,
+          "f": 4.5
+        },
+        {
+          "focal": 45,
+          "f": 5.6
+        }
+      ],
+      "minAperture": 22,
+      "stabilized": true,
+      "oisStops": 3.0,
+      "autofocus": true,
+      "contacts": true,
+      "powerZoom": true,
+      "apertureRing": false,
+      "cropFactor": 1.5,
+      "weightG": 135,
+      "minFocusCm": 13,
+      "sweetSpot": 8,
+      "jpegCorrections": "yes",
+      "goodFor": [
+        "travel",
+        "landscape",
+        "street",
+        "vlog",
+        "food"
+      ],
+      "notes": "Kit lens. Slow power-zoom speed is silent for video.",
+      "sources": [
+        {
+          "title": "Fujifilm XC15-45",
+          "url": "https://fujifilm-x.com/global/products/lenses/xc15-45mmf35-56-ois-pz/",
+          "verified": true
+        },
+        {
+          "title": "Photography Blog review",
+          "url": "https://www.photographyblog.com/reviews/fujifilm_xc_15_45mm_f3_5_5_6_ois_pz_review",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "xc-35-f2",
+      "name": "XC35mm F2",
+      "maker": "Fujifilm",
+      "kind": "prime",
+      "focalRange": [
+        35,
+        35
+      ],
+      "maxAperture": [
+        {
+          "focal": 35,
+          "f": 2
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "apertureRing": false,
+      "cropFactor": 1.5,
+      "weightG": 130,
+      "jpegCorrections": "yes",
+      "goodFor": [
+        "portrait",
+        "street",
+        "food",
+        "family"
+      ],
+      "sources": [
+        {
+          "title": "Fujifilm XC35mm F2",
+          "url": "https://fujifilm-x.com/global/products/lenses/xc35mmf2/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "xf-27-f28-r-wr",
+      "name": "XF27mm F2.8 R WR",
+      "maker": "Fujifilm",
+      "kind": "pancake",
+      "focalRange": [
+        27,
+        27
+      ],
+      "maxAperture": [
+        {
+          "focal": 27,
+          "f": 2.8
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "apertureRing": true,
+      "cropFactor": 1.5,
+      "weightG": 84,
+      "jpegCorrections": "yes",
+      "goodFor": [
+        "street",
+        "travel",
+        "family"
+      ],
+      "sources": [
+        {
+          "title": "Fujifilm XF27mm F2.8 R WR",
+          "url": "https://fujifilm-x.com/global/products/lenses/xf27mmf28-r-wr/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "xf-23-f28-r-wr",
+      "name": "XF23mm F2.8 R WR",
+      "maker": "Fujifilm",
+      "kind": "pancake",
+      "focalRange": [
+        23,
+        23
+      ],
+      "maxAperture": [
+        {
+          "focal": 23,
+          "f": 2.8
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "apertureRing": true,
+      "cropFactor": 1.5,
+      "weightG": 90,
+      "minFocusCm": 20,
+      "jpegCorrections": "yes",
+      "goodFor": [
+        "street",
+        "travel",
+        "interiors",
+        "vlog"
+      ],
+      "sources": [
+        {
+          "title": "Fujifilm XF23mm F2.8 R WR",
+          "url": "https://fujifilm-x.com/global/products/lenses/xf23mmf28-r-wr/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "xf-23-f2-r-wr",
+      "name": "XF23mm F2 R WR",
+      "maker": "Fujifilm",
+      "kind": "prime",
+      "focalRange": [
+        23,
+        23
+      ],
+      "maxAperture": [
+        {
+          "focal": 23,
+          "f": 2
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "apertureRing": true,
+      "cropFactor": 1.5,
+      "weightG": 180,
+      "jpegCorrections": "yes",
+      "goodFor": [
+        "street",
+        "travel",
+        "night-city",
+        "events"
+      ],
+      "sources": [
+        {
+          "title": "Fujifilm XF23mm F2 R WR",
+          "url": "https://fujifilm-x.com/global/products/lenses/xf23mmf2-r-wr/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "xf-16-50-f28-48",
+      "name": "XF16-50mm F2.8-4.8 R LM WR",
+      "maker": "Fujifilm",
+      "kind": "zoom",
+      "focalRange": [
+        16,
+        50
+      ],
+      "maxAperture": [
+        {
+          "focal": 16,
+          "f": 2.8
+        },
+        {
+          "focal": 50,
+          "f": 4.8
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "apertureRing": true,
+      "cropFactor": 1.5,
+      "weightG": 240,
+      "minFocusCm": 24,
+      "jpegCorrections": "yes",
+      "goodFor": [
+        "travel",
+        "landscape",
+        "vlog",
+        "street"
+      ],
+      "sources": [
+        {
+          "title": "Fujifilm XF16-50mm F2.8-4.8 R LM WR",
+          "url": "https://fujifilm-x.com/global/products/lenses/xf16-50mmf28-48-r-lm-wr/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "xf-16-80-f4-ois",
+      "name": "XF16-80mm F4 R OIS WR",
+      "maker": "Fujifilm",
+      "kind": "zoom",
+      "focalRange": [
+        16,
+        80
+      ],
+      "maxAperture": [
+        {
+          "focal": 16,
+          "f": 4
+        },
+        {
+          "focal": 80,
+          "f": 4
+        }
+      ],
+      "stabilized": true,
+      "oisStops": 6.0,
+      "autofocus": true,
+      "contacts": true,
+      "apertureRing": true,
+      "cropFactor": 1.5,
+      "weightG": 440,
+      "minFocusCm": 35,
+      "jpegCorrections": "yes",
+      "goodFor": [
+        "travel",
+        "cinematic",
+        "landscape",
+        "vlog"
+      ],
+      "sources": [
+        {
+          "title": "Fujifilm XF16-80mm F4 R OIS WR",
+          "url": "https://fujifilm-x.com/global/products/lenses/xf16-80mmf4-r-ois-wr/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "xc-50-230-ois-ii",
+      "name": "XC50-230mm F4.5-6.7 OIS II",
+      "maker": "Fujifilm",
+      "kind": "zoom",
+      "focalRange": [
+        50,
+        230
+      ],
+      "maxAperture": [
+        {
+          "focal": 50,
+          "f": 4.5
+        },
+        {
+          "focal": 230,
+          "f": 6.7
+        }
+      ],
+      "stabilized": true,
+      "oisStops": 3.5,
+      "autofocus": true,
+      "contacts": true,
+      "apertureRing": false,
+      "cropFactor": 1.5,
+      "jpegCorrections": "yes",
+      "goodFor": [
+        "sports",
+        "birds",
+        "pets",
+        "vehicles"
+      ],
+      "sources": [
+        {
+          "title": "Fujifilm XC50-230mm OIS II",
+          "url": "https://fujifilm-x.com/global/products/lenses/xc50-230mmf45-67-ois-ii/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "sigma-18-50-f28",
+      "name": "Sigma 18-50mm F2.8 DC DN | C",
+      "maker": "Sigma",
+      "kind": "zoom",
+      "focalRange": [
+        18,
+        50
+      ],
+      "maxAperture": [
+        {
+          "focal": 18,
+          "f": 2.8
+        },
+        {
+          "focal": 50,
+          "f": 2.8
+        }
+      ],
+      "minAperture": 22,
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "apertureRing": false,
+      "cropFactor": 1.5,
+      "weightG": 285,
+      "minFocusCm": 12.1,
+      "sweetSpot": 5.6,
+      "jpegCorrections": "unknown",
+      "goodFor": [
+        "travel",
+        "street",
+        "night-city",
+        "events",
+        "food",
+        "vlog"
+      ],
+      "notes": "The forum favourite as a one-lens kit. Edges soft at f/2.8; sharpest f/5.6–f/8.",
+      "sources": [
+        {
+          "title": "Sigma 18-50 specifications",
+          "url": "https://www.sigma-global.com/en/lenses/c021_18_50_28/specification.html",
+          "verified": true
+        },
+        {
+          "title": "Photography Blog, sharpness",
+          "url": "https://www.photographyblog.com/reviews/sigma_18_50mm_f2_8_dc_dn_review/sharpness_4",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "sigma-10-18-f28",
+      "name": "Sigma 10-18mm F2.8 DC DN | C",
+      "maker": "Sigma",
+      "kind": "zoom",
+      "focalRange": [
+        10,
+        18
+      ],
+      "maxAperture": [
+        {
+          "focal": 10,
+          "f": 2.8
+        },
+        {
+          "focal": 18,
+          "f": 2.8
+        }
+      ],
+      "minAperture": 22,
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "apertureRing": false,
+      "cropFactor": 1.5,
+      "weightG": 250,
+      "minFocusCm": 11.6,
+      "jpegCorrections": "unknown",
+      "goodFor": [
+        "architecture",
+        "interiors",
+        "night-sky",
+        "vlog",
+        "landscape"
+      ],
+      "sources": [
+        {
+          "title": "Sigma 10-18 specifications",
+          "url": "https://www.sigma-global.com/en/lenses/c023_10_18_28/specification.html",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "viltrox-25-f17-air",
+      "name": "Viltrox AF 25mm F1.7 Air",
+      "maker": "Viltrox",
+      "kind": "prime",
+      "focalRange": [
+        25,
+        25
+      ],
+      "maxAperture": [
+        {
+          "focal": 25,
+          "f": 1.7
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "cropFactor": 1.5,
+      "weightG": 170,
+      "minFocusCm": 30,
+      "jpegCorrections": "unknown",
+      "goodFor": [
+        "street",
+        "night-city",
+        "events",
+        "food"
+      ],
+      "sources": [
+        {
+          "title": "Wex, Viltrox 25mm F1.7 Air",
+          "url": "https://www.wexphotovideo.com/viltrox-af-25mm-f1-7-air-aps-c-lens-for-fujifilm-x-3236716/",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "viltrox-35-f17-air",
+      "name": "Viltrox AF 35mm F1.7 Air",
+      "maker": "Viltrox",
+      "kind": "prime",
+      "focalRange": [
+        35,
+        35
+      ],
+      "maxAperture": [
+        {
+          "focal": 35,
+          "f": 1.7
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "cropFactor": 1.5,
+      "weightG": 170,
+      "minFocusCm": 33,
+      "jpegCorrections": "unknown",
+      "goodFor": [
+        "portrait",
+        "street",
+        "family",
+        "night-city"
+      ],
+      "sources": [
+        {
+          "title": "PetaPixel, Viltrox 35mm F1.7 Air",
+          "url": "https://petapixel.com/pixelmeter/viltrox-af-35mm-f1-7-air/",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "viltrox-56-f17",
+      "name": "Viltrox AF 56mm F1.7",
+      "maker": "Viltrox",
+      "kind": "prime",
+      "focalRange": [
+        56,
+        56
+      ],
+      "maxAperture": [
+        {
+          "focal": 56,
+          "f": 1.7
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "cropFactor": 1.5,
+      "weightG": 171,
+      "minFocusCm": 55,
+      "jpegCorrections": "unknown",
+      "goodFor": [
+        "portrait",
+        "events",
+        "concert"
+      ],
+      "sources": [
+        {
+          "title": "Adorama, Viltrox 56mm F1.7",
+          "url": "https://www.adorama.com/vt56f17fjx.html",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "ttartisan-af-27-f28",
+      "name": "TTArtisan AF 27mm F2.8",
+      "maker": "TTArtisan",
+      "kind": "pancake",
+      "focalRange": [
+        27,
+        27
+      ],
+      "maxAperture": [
+        {
+          "focal": 27,
+          "f": 2.8
+        }
+      ],
+      "minAperture": 16,
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "cropFactor": 1.5,
+      "weightG": 88,
+      "minFocusCm": 35,
+      "jpegCorrections": "unknown",
+      "goodFor": [
+        "street",
+        "travel"
+      ],
+      "sources": [
+        {
+          "title": "Adorama, TTArtisan AF 27mm F2.8",
+          "url": "https://www.adorama.com/ttaf2728xb.html",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "manual-lens",
+      "name": "Manual lens (no contacts)",
+      "maker": "Any",
+      "kind": "manual",
+      "focalRange": [
+        7,
+        300
+      ],
+      "maxAperture": [],
+      "stabilized": false,
+      "autofocus": false,
+      "contacts": false,
+      "cropFactor": 1.5,
+      "jpegCorrections": "no",
+      "notes": "Turn on Shoot Without Lens, set the real focal length in Mount Adaptor Setting (up to 6 lenses), focus with Focus Peak or Digital Split Image.",
+      "sources": [
+        {
+          "title": "X-M5 manual, AF/MF Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/af_mf_setting/",
+          "verified": true
+        },
+        {
+          "title": "X-M5 manual, Image Quality Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/image_quality_setting/",
+          "verified": true
+        },
+        {
+          "title": "X-M5 manual, Button/Dial Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_setup/button-dial_setting/",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "filmSimulations": [
+    {
+      "id": "provia",
+      "name": "PROVIA / Standard",
+      "kind": "color",
+      "filter": "none",
+      "character": "Neutral, true to life",
+      "attributes": {
+        "vividness": 3,
+        "warmth": 0,
+        "contrast": 3,
+        "skin": 3
+      }
+    },
+    {
+      "id": "velvia",
+      "name": "Velvia / Vivid",
+      "kind": "color",
+      "filter": "none",
+      "character": "Saturated, punchy skies and greens",
+      "attributes": {
+        "vividness": 5,
+        "warmth": 0,
+        "contrast": 4,
+        "skin": 1
+      }
+    },
+    {
+      "id": "astia",
+      "name": "ASTIA / Soft",
+      "kind": "color",
+      "filter": "none",
+      "character": "Soft contrast, flattering skin",
+      "attributes": {
+        "vividness": 3,
+        "warmth": 0,
+        "contrast": 2,
+        "skin": 4
+      }
+    },
+    {
+      "id": "classic-chrome",
+      "name": "CLASSIC CHROME",
+      "kind": "color",
+      "filter": "none",
+      "character": "Muted color, documentary tone",
+      "attributes": {
+        "vividness": 2,
+        "warmth": 0,
+        "contrast": 3,
+        "skin": 3
+      }
+    },
+    {
+      "id": "reala-ace",
+      "name": "REALA ACE",
+      "kind": "color",
+      "filter": "none",
+      "character": "Faithful color with hard tonality",
+      "attributes": {
+        "vividness": 3,
+        "warmth": 0,
+        "contrast": 3,
+        "skin": 4
+      }
+    },
+    {
+      "id": "pro-neg-hi",
+      "name": "PRO Neg. Hi",
+      "kind": "color",
+      "filter": "none",
+      "character": "Portrait film, a bit more contrast",
+      "attributes": {
+        "vividness": 2,
+        "warmth": 0,
+        "contrast": 3,
+        "skin": 5
+      }
+    },
+    {
+      "id": "pro-neg-std",
+      "name": "PRO Neg. Std",
+      "kind": "color",
+      "filter": "none",
+      "character": "Portrait film, soft and low contrast",
+      "attributes": {
+        "vividness": 2,
+        "warmth": 0,
+        "contrast": 1,
+        "skin": 5
+      }
+    },
+    {
+      "id": "classic-neg",
+      "name": "CLASSIC Neg.",
+      "kind": "color",
+      "filter": "none",
+      "character": "Snapshot negative, cool shadows, hard tone",
+      "attributes": {
+        "vividness": 3,
+        "warmth": -1,
+        "contrast": 4,
+        "skin": 2
+      }
+    },
+    {
+      "id": "nostalgic-neg",
+      "name": "NOSTALGIC Neg.",
+      "kind": "color",
+      "filter": "none",
+      "character": "Amber highlights, 1970s print",
+      "attributes": {
+        "vividness": 3,
+        "warmth": 2,
+        "contrast": 3,
+        "skin": 3
+      }
+    },
+    {
+      "id": "eterna",
+      "name": "ETERNA / Cinema",
+      "kind": "color",
+      "filter": "none",
+      "character": "Flat, muted, cinematic",
+      "attributes": {
+        "vividness": 1,
+        "warmth": 0,
+        "contrast": 1,
+        "skin": 3
+      }
+    },
+    {
+      "id": "eterna-bleach-bypass",
+      "name": "ETERNA BLEACH BYPASS",
+      "kind": "color",
+      "filter": "none",
+      "character": "Low saturation, high contrast",
+      "attributes": {
+        "vividness": 1,
+        "warmth": 0,
+        "contrast": 5,
+        "skin": 1
+      }
+    },
+    {
+      "id": "acros",
+      "name": "ACROS",
+      "kind": "monochrome",
+      "filter": "none",
+      "character": "Fine-grain black and white",
+      "attributes": {
+        "contrast": 3
+      }
+    },
+    {
+      "id": "acros-ye",
+      "name": "ACROS + Ye Filter",
+      "kind": "monochrome",
+      "filter": "yellow",
+      "character": "Slightly darker skies",
+      "attributes": {
+        "contrast": 3
+      }
+    },
+    {
+      "id": "acros-r",
+      "name": "ACROS + R Filter",
+      "kind": "monochrome",
+      "filter": "red",
+      "character": "Dramatic dark skies",
+      "attributes": {
+        "contrast": 4
+      }
+    },
+    {
+      "id": "acros-g",
+      "name": "ACROS + G Filter",
+      "kind": "monochrome",
+      "filter": "green",
+      "character": "Smooth skin tones in B&W",
+      "attributes": {
+        "contrast": 3
+      }
+    },
+    {
+      "id": "monochrome",
+      "name": "MONOCHROME",
+      "kind": "monochrome",
+      "filter": "none",
+      "character": "Standard black and white",
+      "attributes": {
+        "contrast": 3
+      }
+    },
+    {
+      "id": "monochrome-ye",
+      "name": "MONOCHROME + Ye Filter",
+      "kind": "monochrome",
+      "filter": "yellow",
+      "character": "Slightly darker skies",
+      "attributes": {
+        "contrast": 3
+      }
+    },
+    {
+      "id": "monochrome-r",
+      "name": "MONOCHROME + R Filter",
+      "kind": "monochrome",
+      "filter": "red",
+      "character": "Dark skies",
+      "attributes": {
+        "contrast": 4
+      }
+    },
+    {
+      "id": "monochrome-g",
+      "name": "MONOCHROME + G Filter",
+      "kind": "monochrome",
+      "filter": "green",
+      "character": "Softer skin",
+      "attributes": {
+        "contrast": 3
+      }
+    },
+    {
+      "id": "sepia",
+      "name": "SEPIA",
+      "kind": "monochrome",
+      "filter": "sepia",
+      "character": "Warm brown monochrome",
+      "attributes": {
+        "contrast": 2
+      }
+    }
+  ],
+  "parameters": [
+    {
+      "id": "filmSimulation",
+      "name": "Film Simulation",
+      "help": "The base look. Everything else fine-tunes it.",
+      "group": "look",
+      "type": "enum",
+      "values": [
+        "provia",
+        "velvia",
+        "astia",
+        "classic-chrome",
+        "reala-ace",
+        "pro-neg-hi",
+        "pro-neg-std",
+        "classic-neg",
+        "nostalgic-neg",
+        "eterna",
+        "eterna-bleach-bypass",
+        "acros",
+        "acros-ye",
+        "acros-r",
+        "acros-g",
+        "monochrome",
+        "monochrome-ye",
+        "monochrome-r",
+        "monochrome-g",
+        "sepia"
+      ],
+      "default": "provia",
+      "level": "beginner",
+      "appliesTo": "both",
+      "transfer": "custom-slot",
+      "rangeVerified": true,
+      "ptp": {
+        "code": "0xD001",
+        "kind": "property",
+        "source": "libfuji",
+        "verified": false
+      }
+    },
+    {
+      "id": "monochromaticWarmCool",
+      "name": "Monochromatic Color: Warm–Cool",
+      "group": "look",
+      "type": "number",
+      "min": -18,
+      "max": 18,
+      "step": 1,
+      "default": 0,
+      "level": "pro",
+      "appliesTo": "photo",
+      "transfer": "custom-slot",
+      "rangeVerified": false
+    },
+    {
+      "id": "monochromaticMagentaGreen",
+      "name": "Monochromatic Color: Magenta–Green",
+      "group": "look",
+      "type": "number",
+      "min": -18,
+      "max": 18,
+      "step": 1,
+      "default": 0,
+      "level": "pro",
+      "appliesTo": "photo",
+      "transfer": "custom-slot",
+      "rangeVerified": false
+    },
+    {
+      "id": "grainRoughness",
+      "name": "Grain Effect",
+      "help": "Film-like texture. Off keeps night photos clean.",
+      "group": "detail",
+      "type": "enum",
+      "values": [
+        "off",
+        "weak",
+        "strong"
+      ],
+      "default": "off",
+      "level": "medium",
+      "appliesTo": "photo",
+      "transfer": "custom-slot",
+      "rangeVerified": true,
+      "ptp": {
+        "code": "0xD023",
+        "kind": "property",
+        "source": "libfuji",
+        "verified": false
+      }
+    },
+    {
+      "id": "grainSize",
+      "name": "Grain Size",
+      "group": "detail",
+      "type": "enum",
+      "values": [
+        "small",
+        "large"
+      ],
+      "default": "small",
+      "level": "pro",
+      "appliesTo": "photo",
+      "transfer": "custom-slot",
+      "rangeVerified": true
+    },
+    {
+      "id": "colorChromeEffect",
+      "name": "Color Chrome Effect",
+      "help": "Deeper tones in very saturated colors.",
+      "group": "color",
+      "type": "enum",
+      "values": [
+        "off",
+        "weak",
+        "strong"
+      ],
+      "default": "off",
+      "level": "medium",
+      "appliesTo": "photo",
+      "transfer": "custom-slot",
+      "rangeVerified": true
+    },
+    {
+      "id": "colorChromeFxBlue",
+      "name": "Color Chrome FX Blue",
+      "help": "Richer blue skies and water.",
+      "group": "color",
+      "type": "enum",
+      "values": [
+        "off",
+        "weak",
+        "strong"
+      ],
+      "default": "off",
+      "level": "pro",
+      "appliesTo": "photo",
+      "transfer": "custom-slot",
+      "rangeVerified": true
+    },
+    {
+      "id": "whiteBalance",
+      "name": "White Balance",
+      "group": "whiteBalance",
+      "type": "enum",
+      "values": [
+        "auto",
+        "whitePriority",
+        "ambiencePriority",
+        "custom1",
+        "custom2",
+        "custom3",
+        "colorTemperature",
+        "daylight",
+        "shade",
+        "fluorescent1",
+        "fluorescent2",
+        "fluorescent3",
+        "incandescent",
+        "underwater"
+      ],
+      "default": "auto",
+      "level": "medium",
+      "appliesTo": "both",
+      "transfer": "custom-slot",
+      "rangeVerified": true
+    },
+    {
+      "id": "whiteBalanceKelvin",
+      "name": "Color Temperature",
+      "group": "whiteBalance",
+      "type": "number",
+      "min": 2500,
+      "max": 10000,
+      "step": 10,
+      "default": 5500,
+      "level": "pro",
+      "appliesTo": "both",
+      "transfer": "custom-slot",
+      "rangeVerified": true,
+      "ptp": {
+        "code": "0xD017",
+        "kind": "property",
+        "source": "libfuji",
+        "verified": false
+      }
+    },
+    {
+      "id": "whiteBalanceShiftRed",
+      "name": "WB Shift Red",
+      "group": "whiteBalance",
+      "type": "number",
+      "min": -9,
+      "max": 9,
+      "step": 1,
+      "default": 0,
+      "level": "pro",
+      "appliesTo": "both",
+      "transfer": "custom-slot",
+      "rangeVerified": false,
+      "ptp": {
+        "code": "0xD00B",
+        "kind": "property",
+        "source": "libfuji",
+        "verified": false
+      }
+    },
+    {
+      "id": "whiteBalanceShiftBlue",
+      "name": "WB Shift Blue",
+      "group": "whiteBalance",
+      "type": "number",
+      "min": -9,
+      "max": 9,
+      "step": 1,
+      "default": 0,
+      "level": "pro",
+      "appliesTo": "both",
+      "transfer": "custom-slot",
+      "rangeVerified": false,
+      "ptp": {
+        "code": "0xD00C",
+        "kind": "property",
+        "source": "libfuji",
+        "verified": false
+      }
+    },
+    {
+      "id": "dynamicRange",
+      "name": "Dynamic Range",
+      "help": "Protects bright skies. Higher values need a higher minimum ISO.",
+      "group": "tone",
+      "type": "enum",
+      "values": [
+        "auto",
+        "dr100",
+        "dr200",
+        "dr400"
+      ],
+      "default": "dr100",
+      "level": "pro",
+      "appliesTo": "both",
+      "transfer": "custom-slot",
+      "rangeVerified": true,
+      "ptp": {
+        "code": "0xD007",
+        "kind": "property",
+        "source": "libfuji",
+        "verified": false
+      }
+    },
+    {
+      "id": "dRangePriority",
+      "name": "D Range Priority",
+      "group": "tone",
+      "type": "enum",
+      "values": [
+        "off",
+        "weak",
+        "strong",
+        "auto"
+      ],
+      "default": "off",
+      "level": "pro",
+      "appliesTo": "photo",
+      "transfer": "custom-slot",
+      "rangeVerified": true
+    },
+    {
+      "id": "highlight",
+      "name": "Highlight Tone",
+      "help": "Lower keeps bright areas soft, higher makes them punchy.",
+      "group": "tone",
+      "type": "number",
+      "min": -2,
+      "max": 4,
+      "step": 0.5,
+      "default": 0,
+      "level": "pro",
+      "appliesTo": "photo",
+      "transfer": "custom-slot",
+      "rangeVerified": true,
+      "ptp": {
+        "code": "0xD320",
+        "kind": "property",
+        "source": "libfuji",
+        "verified": false
+      }
+    },
+    {
+      "id": "shadow",
+      "name": "Shadow Tone",
+      "help": "Lower opens the shadows, higher makes them deeper.",
+      "group": "tone",
+      "type": "number",
+      "min": -2,
+      "max": 4,
+      "step": 0.5,
+      "default": 0,
+      "level": "pro",
+      "appliesTo": "photo",
+      "transfer": "custom-slot",
+      "rangeVerified": true,
+      "ptp": {
+        "code": "0xD321",
+        "kind": "property",
+        "source": "libfuji",
+        "verified": false
+      }
+    },
+    {
+      "id": "color",
+      "name": "Color",
+      "group": "color",
+      "type": "number",
+      "min": -4,
+      "max": 4,
+      "step": 1,
+      "default": 0,
+      "level": "pro",
+      "appliesTo": "both",
+      "transfer": "custom-slot",
+      "rangeVerified": true
+    },
+    {
+      "id": "sharpness",
+      "name": "Sharpness",
+      "group": "detail",
+      "type": "number",
+      "min": -4,
+      "max": 4,
+      "step": 1,
+      "default": 0,
+      "level": "pro",
+      "appliesTo": "both",
+      "transfer": "custom-slot",
+      "rangeVerified": true
+    },
+    {
+      "id": "highIsoNoiseReduction",
+      "name": "High ISO NR",
+      "help": "Higher is cleaner at night but loses fine detail.",
+      "group": "detail",
+      "type": "number",
+      "min": -4,
+      "max": 4,
+      "step": 1,
+      "default": 0,
+      "level": "pro",
+      "appliesTo": "both",
+      "transfer": "custom-slot",
+      "rangeVerified": true,
+      "ptp": {
+        "code": "0xD01C",
+        "kind": "property",
+        "source": "libfuji",
+        "verified": false
+      }
+    },
+    {
+      "id": "clarity",
+      "name": "Clarity",
+      "group": "detail",
+      "type": "number",
+      "min": -5,
+      "max": 5,
+      "step": 1,
+      "default": 0,
+      "level": "pro",
+      "appliesTo": "photo",
+      "transfer": "custom-slot",
+      "rangeVerified": true
+    },
+    {
+      "id": "exposureMode",
+      "name": "Exposure Mode",
+      "help": "Set by the dial on top of the camera.",
+      "group": "exposure",
+      "type": "enum",
+      "values": [
+        "auto",
+        "P",
+        "A",
+        "S",
+        "M"
+      ],
+      "level": "beginner",
+      "appliesTo": "both",
+      "transfer": "read-only",
+      "rangeVerified": false
+    },
+    {
+      "id": "aperture",
+      "name": "Aperture",
+      "help": "Smaller f-number: more light and blurrier background.",
+      "group": "exposure",
+      "type": "stops",
+      "level": "medium",
+      "appliesTo": "both",
+      "transfer": "remote",
+      "rangeVerified": false,
+      "ptp": {
+        "code": "0x902D",
+        "kind": "operation",
+        "source": "libfuji",
+        "verified": false
+      }
+    },
+    {
+      "id": "shutterSpeed",
+      "name": "Shutter Speed",
+      "help": "Faster freezes motion, slower lets in more light.",
+      "group": "exposure",
+      "type": "stops",
+      "level": "medium",
+      "appliesTo": "photo",
+      "transfer": "remote",
+      "rangeVerified": false,
+      "ptp": {
+        "code": "0x902C",
+        "kind": "operation",
+        "source": "libfuji",
+        "verified": false
+      }
+    },
+    {
+      "id": "iso",
+      "name": "ISO",
+      "help": "Higher brightens dark scenes and adds noise.",
+      "group": "exposure",
+      "type": "stops",
+      "level": "medium",
+      "appliesTo": "both",
+      "transfer": "remote",
+      "rangeVerified": true,
+      "ptp": {
+        "code": "0xD02A",
+        "kind": "property",
+        "source": "libfuji",
+        "verified": false
+      }
+    },
+    {
+      "id": "exposureCompensation",
+      "name": "Exposure Compensation",
+      "help": "Brighter or darker than the camera thinks.",
+      "group": "exposure",
+      "type": "number",
+      "min": -5,
+      "max": 5,
+      "step": 0.3333,
+      "default": 0,
+      "level": "beginner",
+      "appliesTo": "both",
+      "transfer": "remote",
+      "rangeVerified": false,
+      "ptp": {
+        "code": "0x902E",
+        "kind": "operation",
+        "source": "libfuji",
+        "verified": false
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "id": "dr200-min-iso",
+      "severity": "error",
+      "if": {
+        "dynamicRange": {
+          "eq": "dr200"
+        }
+      },
+      "then": {
+        "iso.min": {
+          "gte": 320
+        }
+      },
+      "message": "DR200 needs a minimum ISO of 320.",
+      "source": {
+        "title": "X-M5 manual, Dynamic Range",
+        "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/image_quality_setting/index.html",
+        "verified": true
+      }
+    },
+    {
+      "id": "dr400-min-iso",
+      "severity": "error",
+      "if": {
+        "dynamicRange": {
+          "eq": "dr400"
+        }
+      },
+      "then": {
+        "iso.min": {
+          "gte": 640
+        }
+      },
+      "message": "DR400 needs a minimum ISO of 640.",
+      "source": {
+        "title": "X-M5 manual, Dynamic Range",
+        "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/image_quality_setting/index.html",
+        "verified": true
+      }
+    },
+    {
+      "id": "drp-overrides-tone",
+      "severity": "warning",
+      "if": {
+        "dRangePriority": {
+          "neq": "off"
+        }
+      },
+      "then": {
+        "highlight": {
+          "eq": 0
+        },
+        "shadow": {
+          "eq": 0
+        },
+        "dynamicRange": {
+          "eq": "auto"
+        }
+      },
+      "message": "With D Range Priority on, the camera sets Tone Curve and Dynamic Range by itself.",
+      "source": {
+        "title": "X-M5 manual, D Range Priority",
+        "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/image_quality_setting/index.html",
+        "verified": true
+      }
+    },
+    {
+      "id": "monochromatic-only-bw",
+      "severity": "error",
+      "if": {
+        "filmSimulation": {
+          "notIn": [
+            "acros",
+            "acros-ye",
+            "acros-r",
+            "acros-g",
+            "monochrome",
+            "monochrome-ye",
+            "monochrome-r",
+            "monochrome-g"
+          ]
+        }
+      },
+      "then": {
+        "monochromaticWarmCool": {
+          "in": [
+            0,
+            null
+          ]
+        },
+        "monochromaticMagentaGreen": {
+          "in": [
+            0,
+            null
+          ]
+        }
+      },
+      "message": "Monochromatic Color works only with ACROS and MONOCHROME."
+    },
+    {
+      "id": "kelvin-needs-mode",
+      "severity": "error",
+      "if": {
+        "whiteBalance": {
+          "neq": "colorTemperature"
+        }
+      },
+      "then": {
+        "whiteBalanceKelvin": {
+          "eq": null
+        }
+      },
+      "message": "Set a color temperature only when White Balance is Color Temperature."
+    },
+    {
+      "id": "grain-size-needs-grain",
+      "severity": "error",
+      "if": {
+        "grainRoughness": {
+          "neq": "off"
+        }
+      },
+      "then": {
+        "grainSize": {
+          "in": [
+            "small",
+            "large"
+          ]
+        }
+      },
+      "message": "Pick a grain size when grain is on."
+    },
+    {
+      "id": "iso-max-standard",
+      "severity": "warning",
+      "if": {
+        "iso.mode": {
+          "eq": "auto"
+        }
+      },
+      "then": {
+        "iso.max": {
+          "lte": 12800
+        }
+      },
+      "message": "Above ISO 12800 the camera uses extended ISO and loses quality."
+    },
+    {
+      "id": "clarity-slows",
+      "severity": "info",
+      "if": {
+        "clarity": {
+          "neq": 0
+        }
+      },
+      "then": {
+        "clarity": {
+          "eq": 0
+        }
+      },
+      "message": "Clarity makes each photo take longer to save. Not ideal for bursts."
+    },
+    {
+      "id": "night-grain",
+      "severity": "info",
+      "if": {
+        "iso.max": {
+          "gte": 3200
+        },
+        "grainRoughness": {
+          "eq": "strong"
+        }
+      },
+      "then": {
+        "grainRoughness": {
+          "neq": "strong"
+        }
+      },
+      "message": "Strong grain on top of high-ISO noise looks very rough. Try Grain off for night."
+    }
+  ],
+  "macros": [
+    {
+      "id": "warmth",
+      "name": "Warmth",
+      "help": "Cooler on the left, warmer on the right.",
+      "min": -3,
+      "max": 3,
+      "effects": [
+        {
+          "parameter": "whiteBalanceShiftRed",
+          "perStep": 1
+        },
+        {
+          "parameter": "whiteBalanceShiftBlue",
+          "perStep": -1
+        }
+      ]
+    },
+    {
+      "id": "vividness",
+      "name": "Vividness",
+      "help": "How strong the colors are.",
+      "min": -3,
+      "max": 3,
+      "effects": [
+        {
+          "parameter": "color",
+          "perStep": 1
+        },
+        {
+          "parameter": "colorChromeEffect",
+          "table": {
+            "-3": "off",
+            "-2": "off",
+            "-1": "off",
+            "0": "keep",
+            "1": "weak",
+            "2": "strong",
+            "3": "strong"
+          }
+        }
+      ]
+    },
+    {
+      "id": "contrast",
+      "name": "Contrast",
+      "help": "Soft and airy on the left, punchy on the right.",
+      "min": -3,
+      "max": 3,
+      "effects": [
+        {
+          "parameter": "highlight",
+          "perStep": 0.5
+        },
+        {
+          "parameter": "shadow",
+          "perStep": 0.5
+        }
+      ]
+    },
+    {
+      "id": "texture",
+      "name": "Texture",
+      "help": "Clean on the left, film grain on the right.",
+      "min": 0,
+      "max": 3,
+      "effects": [
+        {
+          "parameter": "grainRoughness",
+          "table": {
+            "0": "off",
+            "1": "weak",
+            "2": "strong",
+            "3": "strong"
+          }
+        },
+        {
+          "parameter": "grainSize",
+          "table": {
+            "0": "small",
+            "1": "small",
+            "2": "small",
+            "3": "large"
+          }
+        }
+      ]
+    }
+  ]
+}

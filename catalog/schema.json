@@ -1,0 +1,2299 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://byescaleira.com/schemas/fuji-catalog/3.0.0.json",
+  "title": "Fujifilm camera and recipe catalog",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "updated",
+    "levels",
+    "cameras",
+    "lenses",
+    "filmSimulations",
+    "parameters",
+    "constraints",
+    "macros",
+    "recipes",
+    "situations",
+    "scoring",
+    "kits",
+    "exposureRules",
+    "videoRules",
+    "videoSituations"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "schemaVersion": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "updated": {
+      "type": "string",
+      "format": "date"
+    },
+    "levels": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/level"
+      },
+      "minItems": 3
+    },
+    "cameras": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/camera"
+      },
+      "minItems": 1
+    },
+    "lenses": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/lens"
+      }
+    },
+    "filmSimulations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/filmSimulation"
+      }
+    },
+    "parameters": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/parameter"
+      }
+    },
+    "constraints": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/constraint"
+      }
+    },
+    "macros": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/macro"
+      }
+    },
+    "recipes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/recipe"
+      }
+    },
+    "situations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/situation"
+      }
+    },
+    "scoring": {
+      "$ref": "#/$defs/scoring"
+    },
+    "kits": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/kit"
+      }
+    },
+    "exposureRules": {
+      "$ref": "#/$defs/exposureRules"
+    },
+    "videoRules": {
+      "$ref": "#/$defs/videoRules"
+    },
+    "videoSituations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/videoSituation"
+      }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "levelId": {
+      "enum": [
+        "beginner",
+        "medium",
+        "pro"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "title",
+        "url"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "verified": {
+          "type": "boolean"
+        }
+      }
+    },
+    "level": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "promise",
+        "shows"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/levelId"
+        },
+        "name": {
+          "type": "string"
+        },
+        "promise": {
+          "type": "string"
+        },
+        "shows": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "camera": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "sensor",
+        "processor",
+        "generation",
+        "exposureModeSource",
+        "customSlots",
+        "filmSimulationDial",
+        "filmSimulations",
+        "connections",
+        "iso",
+        "shutter",
+        "exposureCompensation"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "name": {
+          "type": "string"
+        },
+        "sensor": {
+          "type": "string"
+        },
+        "processor": {
+          "type": "string"
+        },
+        "generation": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "exposureModeSource": {
+          "enum": [
+            "physical-dial",
+            "remote"
+          ]
+        },
+        "customSlots": {
+          "$ref": "#/$defs/customSlots"
+        },
+        "filmSimulationDial": {
+          "type": "object",
+          "required": [
+            "fixed",
+            "programmable"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "fixed": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/id"
+              }
+            },
+            "programmable": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^FS[1-9]$"
+              }
+            },
+            "freePosition": {
+              "type": "string"
+            }
+          }
+        },
+        "filmSimulations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "connections": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/connection"
+          }
+        },
+        "iso": {
+          "type": "object",
+          "required": [
+            "standard",
+            "extended",
+            "stepEv"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "standard": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              },
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "extended": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              },
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "stepEv": {
+              "type": "number"
+            },
+            "autoPresets": {
+              "type": "integer"
+            }
+          }
+        },
+        "shutter": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "mechanical": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "electronic": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "verified": {
+              "type": "boolean"
+            }
+          }
+        },
+        "exposureCompensation": {
+          "type": "object",
+          "required": [
+            "min",
+            "max",
+            "stepEv"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "min": {
+              "type": "number"
+            },
+            "max": {
+              "type": "number"
+            },
+            "stepEv": {
+              "type": "number"
+            },
+            "verified": {
+              "type": "boolean"
+            }
+          }
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        },
+        "stabilization": {
+          "type": "object",
+          "required": [
+            "photo",
+            "video"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "photo": {
+              "enum": [
+                "sensor",
+                "lens-only"
+              ]
+            },
+            "video": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "autofocus": {
+          "type": "object",
+          "required": [
+            "modes",
+            "areas",
+            "detection"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "modes": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "AF-S",
+                  "AF-C",
+                  "MF"
+                ]
+              }
+            },
+            "areas": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/afArea"
+              }
+            },
+            "detection": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/afDetection"
+              }
+            },
+            "afcPresets": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "manualAssist": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "drive": {
+          "type": "object",
+          "required": [
+            "modes"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "modes": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/driveMode"
+              }
+            },
+            "mechanicalFps": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "electronicFps": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              }
+            },
+            "flickerReduction": {
+              "type": "boolean"
+            },
+            "flashSync": {
+              "type": "string"
+            }
+          }
+        },
+        "aspectRatios": {
+          "type": "object",
+          "required": [
+            "photo",
+            "video"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "photo": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "video": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "video": {
+          "type": "object",
+          "required": [
+            "modes",
+            "profiles",
+            "bitratesMbps"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "modes": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "resolution",
+                  "fps"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "resolution": {
+                    "$ref": "#/$defs/videoResolution"
+                  },
+                  "fps": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    }
+                  },
+                  "crop": {
+                    "type": "number"
+                  },
+                  "notes": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "profiles": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "isoMin"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "$ref": "#/$defs/videoProfile"
+                  },
+                  "isoMin": {
+                    "type": "integer"
+                  },
+                  "isoMax": {
+                    "type": "integer"
+                  },
+                  "internal": {
+                    "type": "boolean"
+                  }
+                }
+              }
+            },
+            "bitratesMbps": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            },
+            "codecs": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "audio": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "flickerless": {
+              "type": "boolean"
+            },
+            "heat": {
+              "type": "string"
+            },
+            "batteryMinutes": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      }
+    },
+    "connection": {
+      "type": "object",
+      "required": [
+        "status",
+        "can"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "enum": [
+            "official",
+            "unofficial-proven",
+            "unofficial-to-verify",
+            "unavailable"
+          ]
+        },
+        "can": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "cannot": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "cameraMode": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "lens": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "maker",
+        "kind",
+        "focalRange",
+        "maxAperture",
+        "stabilized",
+        "autofocus"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "name": {
+          "type": "string"
+        },
+        "focalRange": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "maxAperture": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "focal",
+              "f"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "focal": {
+                "type": "number"
+              },
+              "f": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "minAperture": {
+          "type": "number"
+        },
+        "stabilized": {
+          "type": "boolean"
+        },
+        "apertureRing": {
+          "type": "boolean"
+        },
+        "cropFactor": {
+          "type": "number"
+        },
+        "maker": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "zoom",
+            "prime",
+            "pancake",
+            "manual"
+          ]
+        },
+        "oisStops": {
+          "type": "number",
+          "minimum": 0
+        },
+        "autofocus": {
+          "type": "boolean"
+        },
+        "contacts": {
+          "type": "boolean"
+        },
+        "powerZoom": {
+          "type": "boolean"
+        },
+        "weightG": {
+          "type": "integer"
+        },
+        "minFocusCm": {
+          "type": "number"
+        },
+        "sweetSpot": {
+          "type": "number"
+        },
+        "jpegCorrections": {
+          "enum": [
+            "yes",
+            "unknown",
+            "no"
+          ]
+        },
+        "goodFor": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/genre"
+          }
+        },
+        "notes": {
+          "type": "string"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        }
+      }
+    },
+    "filmSimulation": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "kind",
+        "character"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "name": {
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "color",
+            "monochrome"
+          ]
+        },
+        "filter": {
+          "enum": [
+            "none",
+            "yellow",
+            "red",
+            "green",
+            "sepia"
+          ]
+        },
+        "character": {
+          "type": "string"
+        },
+        "attributes": {
+          "$ref": "#/$defs/attributes"
+        }
+      }
+    },
+    "ptp": {
+      "type": "object",
+      "required": [
+        "code",
+        "source",
+        "verified"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "type": "string",
+          "pattern": "^0x[0-9A-F]{4}$"
+        },
+        "kind": {
+          "enum": [
+            "property",
+            "operation"
+          ]
+        },
+        "source": {
+          "type": "string"
+        },
+        "verified": {
+          "type": "boolean"
+        }
+      }
+    },
+    "parameter": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "group",
+        "type",
+        "level",
+        "transfer"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][A-Za-z0-9]*$"
+        },
+        "name": {
+          "type": "string"
+        },
+        "help": {
+          "type": "string"
+        },
+        "group": {
+          "enum": [
+            "look",
+            "tone",
+            "color",
+            "detail",
+            "whiteBalance",
+            "exposure"
+          ]
+        },
+        "type": {
+          "enum": [
+            "enum",
+            "number",
+            "stops"
+          ]
+        },
+        "values": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "min": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        },
+        "step": {
+          "type": "number"
+        },
+        "default": {},
+        "level": {
+          "$ref": "#/$defs/levelId"
+        },
+        "appliesTo": {
+          "enum": [
+            "photo",
+            "video",
+            "both"
+          ]
+        },
+        "transfer": {
+          "enum": [
+            "custom-slot",
+            "remote",
+            "read-only",
+            "not-transferable"
+          ]
+        },
+        "rangeVerified": {
+          "type": "boolean"
+        },
+        "ptp": {
+          "$ref": "#/$defs/ptp"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "enum"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "values"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "number"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "min",
+              "max",
+              "step"
+            ]
+          }
+        }
+      ]
+    },
+    "predicate": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "in": {
+            "type": "array"
+          },
+          "notIn": {
+            "type": "array"
+          },
+          "eq": {},
+          "neq": {},
+          "gte": {
+            "type": "number"
+          },
+          "lte": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "constraint": {
+      "type": "object",
+      "required": [
+        "id",
+        "severity",
+        "if",
+        "then",
+        "message"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "severity": {
+          "enum": [
+            "error",
+            "warning",
+            "info"
+          ]
+        },
+        "if": {
+          "$ref": "#/$defs/predicate"
+        },
+        "then": {
+          "$ref": "#/$defs/predicate"
+        },
+        "message": {
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/$defs/source"
+        }
+      }
+    },
+    "macro": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "min",
+        "max",
+        "effects",
+        "help"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "name": {
+          "type": "string"
+        },
+        "help": {
+          "type": "string"
+        },
+        "min": {
+          "type": "integer"
+        },
+        "max": {
+          "type": "integer"
+        },
+        "effects": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "parameter"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "parameter": {
+                "type": "string"
+              },
+              "perStep": {
+                "type": "number"
+              },
+              "table": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "attributes": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "vividness": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "warmth": {
+          "type": "integer",
+          "minimum": -2,
+          "maximum": 2
+        },
+        "contrast": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "skin": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "lowLight": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "grain": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        }
+      }
+    },
+    "isoRange": {
+      "type": "object",
+      "required": [
+        "mode"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "enum": [
+            "auto",
+            "fixed"
+          ]
+        },
+        "min": {
+          "type": "integer"
+        },
+        "max": {
+          "type": "integer"
+        },
+        "minShutter": {
+          "type": "string"
+        },
+        "value": {
+          "type": "integer"
+        }
+      }
+    },
+    "settings": {
+      "type": "object",
+      "required": [
+        "filmSimulation",
+        "grainRoughness",
+        "colorChromeEffect",
+        "colorChromeFxBlue",
+        "whiteBalance",
+        "whiteBalanceShiftRed",
+        "whiteBalanceShiftBlue",
+        "dynamicRange",
+        "dRangePriority",
+        "highlight",
+        "shadow",
+        "color",
+        "sharpness",
+        "highIsoNoiseReduction",
+        "clarity"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "filmSimulation": {
+          "$ref": "#/$defs/id"
+        },
+        "monochromaticWarmCool": {
+          "type": "integer"
+        },
+        "monochromaticMagentaGreen": {
+          "type": "integer"
+        },
+        "grainRoughness": {
+          "enum": [
+            "off",
+            "weak",
+            "strong"
+          ]
+        },
+        "grainSize": {
+          "enum": [
+            "small",
+            "large"
+          ]
+        },
+        "colorChromeEffect": {
+          "enum": [
+            "off",
+            "weak",
+            "strong"
+          ]
+        },
+        "colorChromeFxBlue": {
+          "enum": [
+            "off",
+            "weak",
+            "strong"
+          ]
+        },
+        "whiteBalance": {
+          "type": "string"
+        },
+        "whiteBalanceKelvin": {
+          "type": "integer"
+        },
+        "whiteBalanceShiftRed": {
+          "type": "integer"
+        },
+        "whiteBalanceShiftBlue": {
+          "type": "integer"
+        },
+        "dynamicRange": {
+          "enum": [
+            "auto",
+            "dr100",
+            "dr200",
+            "dr400"
+          ]
+        },
+        "dRangePriority": {
+          "enum": [
+            "off",
+            "weak",
+            "strong",
+            "auto"
+          ]
+        },
+        "highlight": {
+          "type": "number"
+        },
+        "shadow": {
+          "type": "number"
+        },
+        "color": {
+          "type": "integer"
+        },
+        "sharpness": {
+          "type": "integer"
+        },
+        "highIsoNoiseReduction": {
+          "type": "integer"
+        },
+        "clarity": {
+          "type": "integer"
+        },
+        "iso": {
+          "$ref": "#/$defs/isoRange"
+        },
+        "exposureCompensation": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      }
+    },
+    "recipe": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "origin",
+        "cameras",
+        "settings",
+        "attributes",
+        "summary"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "name": {
+          "type": "string"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "origin": {
+          "type": "object",
+          "required": [
+            "kind"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "enum": [
+                "original",
+                "generated",
+                "ai",
+                "imported",
+                "user",
+                "community-link"
+              ]
+            },
+            "author": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "license": {
+              "type": "string"
+            },
+            "method": {
+              "type": "string"
+            },
+            "sensor": {
+              "enum": [
+                "x-trans-iv",
+                "x-trans-v"
+              ]
+            },
+            "convertedFrom": {
+              "enum": [
+                "x-trans-iv"
+              ]
+            }
+          }
+        },
+        "look": {
+          "$ref": "#/$defs/id"
+        },
+        "condition": {
+          "$ref": "#/$defs/id"
+        },
+        "facets": {
+          "type": "object",
+          "additionalProperties": {
+            "description": "Key: a facet id from source/taxonomy.json. Value: one facet value or a list of them. The validator checks both against the taxonomy."
+          }
+        },
+        "cameras": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1
+        },
+        "settings": {
+          "$ref": "#/$defs/settings"
+        },
+        "attributes": {
+          "$ref": "#/$defs/attributes"
+        },
+        "tags": {
+          "type": "object",
+          "required": [
+            "light",
+            "subject",
+            "mood"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "light": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "sun",
+                  "overcast",
+                  "golden",
+                  "blue-hour",
+                  "night",
+                  "indoor",
+                  "rain",
+                  "snow"
+                ]
+              }
+            },
+            "subject": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "landscape",
+                  "portrait",
+                  "street",
+                  "architecture",
+                  "food",
+                  "night-city",
+                  "travel"
+                ]
+              }
+            },
+            "mood": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "vivid",
+                  "natural",
+                  "warm",
+                  "cool",
+                  "muted",
+                  "moody",
+                  "clean",
+                  "film",
+                  "bw"
+                ]
+              }
+            }
+          }
+        },
+        "level": {
+          "$ref": "#/$defs/levelId"
+        },
+        "situations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        }
+      }
+    },
+    "situation": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "question",
+        "genre",
+        "level",
+        "mode",
+        "aperture",
+        "shutter",
+        "iso",
+        "exposureCompensation",
+        "autofocus",
+        "drive",
+        "motion",
+        "handheld",
+        "explain",
+        "recipes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "name": {
+          "type": "string"
+        },
+        "question": {
+          "type": "string"
+        },
+        "mode": {
+          "enum": [
+            "P",
+            "A",
+            "S",
+            "M"
+          ]
+        },
+        "aperture": {
+          "type": "string"
+        },
+        "shutter": {
+          "type": "string"
+        },
+        "iso": {
+          "$ref": "#/$defs/isoRange"
+        },
+        "exposureCompensation": {
+          "type": "number"
+        },
+        "focal": {
+          "type": "string"
+        },
+        "explain": {
+          "type": "string"
+        },
+        "tips": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "recipes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "light": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "genre": {
+          "$ref": "#/$defs/genre"
+        },
+        "level": {
+          "$ref": "#/$defs/levelId"
+        },
+        "autofocus": {
+          "$ref": "#/$defs/autofocusChoice"
+        },
+        "drive": {
+          "$ref": "#/$defs/driveMode"
+        },
+        "shutterType": {
+          "enum": [
+            "mechanical",
+            "electronic",
+            "auto"
+          ]
+        },
+        "metering": {
+          "enum": [
+            "multi",
+            "center",
+            "average",
+            "spot"
+          ]
+        },
+        "whiteBalanceHint": {
+          "type": "string"
+        },
+        "motion": {
+          "$ref": "#/$defs/motion"
+        },
+        "handheld": {
+          "type": "boolean"
+        },
+        "flash": {
+          "enum": [
+            "off",
+            "fill",
+            "allowed"
+          ]
+        },
+        "aspectRatio": {
+          "type": "string"
+        },
+        "mistakes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3
+        },
+        "needsFieldTest": {
+          "type": "boolean"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        }
+      }
+    },
+    "scoring": {
+      "type": "object",
+      "required": [
+        "inputs",
+        "rules",
+        "formula"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "inputs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "type",
+              "from"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "type": {
+                "enum": [
+                  "number",
+                  "enum",
+                  "boolean"
+                ]
+              },
+              "values": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "unit": {
+                "type": "string"
+              },
+              "from": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "if",
+              "reason"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "if": {
+                "$ref": "#/$defs/predicate"
+              },
+              "tags": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "number"
+                }
+              },
+              "attributes": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "number"
+                }
+              },
+              "reason": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "formula": {
+          "type": "string"
+        }
+      }
+    },
+    "kit": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "camera",
+        "slots",
+        "summary"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "name": {
+          "type": "string"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "camera": {
+          "$ref": "#/$defs/id"
+        },
+        "slots": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "slot",
+              "target",
+              "recipe"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "slot": {
+                "type": "string"
+              },
+              "target": {
+                "enum": [
+                  "photo",
+                  "video"
+                ]
+              },
+              "recipe": {
+                "$ref": "#/$defs/id"
+              },
+              "use": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "customSlots": {
+      "type": "object",
+      "required": [
+        "slots",
+        "modes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "slots": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^C[1-7]$"
+          },
+          "minItems": 1
+        },
+        "modes": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "photo",
+              "video"
+            ]
+          },
+          "minItems": 1
+        },
+        "modeSetting": {
+          "type": "string"
+        },
+        "modeVerified": {
+          "type": "boolean"
+        },
+        "modeTransferVerified": {
+          "type": "boolean"
+        },
+        "autoUpdateSetting": {
+          "type": "string"
+        },
+        "autoUpdateDefaultVerified": {
+          "type": "boolean"
+        }
+      }
+    },
+    "afArea": {
+      "enum": [
+        "single",
+        "zone",
+        "wide",
+        "tracking",
+        "all"
+      ]
+    },
+    "afDetection": {
+      "enum": [
+        "off",
+        "face-eye",
+        "animal",
+        "bird",
+        "car",
+        "motorcycle-bike",
+        "airplane",
+        "train"
+      ]
+    },
+    "driveMode": {
+      "enum": [
+        "single",
+        "CL",
+        "CH",
+        "pre-shot",
+        "bracket-ae",
+        "bracket-film",
+        "bracket-dr",
+        "bracket-iso",
+        "bracket-wb",
+        "bracket-focus",
+        "hdr",
+        "multiple-exposure",
+        "interval",
+        "self-timer-2s",
+        "self-timer-10s"
+      ]
+    },
+    "videoResolution": {
+      "enum": [
+        "6.2K",
+        "DCI-4K",
+        "4K",
+        "FHD",
+        "FHD-high-speed",
+        "FHD-vertical"
+      ]
+    },
+    "videoProfile": {
+      "enum": [
+        "film-simulation",
+        "f-log",
+        "f-log2",
+        "hlg"
+      ]
+    },
+    "motion": {
+      "enum": [
+        "still",
+        "slow",
+        "walking",
+        "fast",
+        "very-fast"
+      ]
+    },
+    "genre": {
+      "enum": [
+        "landscape",
+        "portrait",
+        "street",
+        "travel",
+        "architecture",
+        "interiors",
+        "food",
+        "product",
+        "close-up",
+        "family",
+        "pets",
+        "sports",
+        "birds",
+        "vehicles",
+        "events",
+        "concert",
+        "night-city",
+        "night-sky",
+        "weather",
+        "vlog",
+        "cinematic",
+        "social"
+      ]
+    },
+    "autofocusChoice": {
+      "type": "object",
+      "required": [
+        "mode",
+        "area",
+        "detection"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "enum": [
+            "AF-S",
+            "AF-C",
+            "MF"
+          ]
+        },
+        "area": {
+          "$ref": "#/$defs/afArea"
+        },
+        "detection": {
+          "$ref": "#/$defs/afDetection"
+        },
+        "afcPreset": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "manualAssist": {
+          "type": "string"
+        }
+      }
+    },
+    "videoSettings": {
+      "type": "object",
+      "required": [
+        "profile",
+        "whiteBalance",
+        "whiteBalanceShiftRed",
+        "whiteBalanceShiftBlue",
+        "color",
+        "sharpness",
+        "highIsoNoiseReduction"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "profile": {
+          "$ref": "#/$defs/videoProfile"
+        },
+        "filmSimulation": {
+          "$ref": "#/$defs/id"
+        },
+        "lut": {
+          "$ref": "#/$defs/id"
+        },
+        "whiteBalance": {
+          "type": "string"
+        },
+        "whiteBalanceKelvin": {
+          "type": "integer"
+        },
+        "whiteBalanceShiftRed": {
+          "type": "integer"
+        },
+        "whiteBalanceShiftBlue": {
+          "type": "integer"
+        },
+        "dynamicRange": {
+          "enum": [
+            "auto",
+            "dr100",
+            "dr200",
+            "dr400"
+          ]
+        },
+        "color": {
+          "type": "integer"
+        },
+        "sharpness": {
+          "type": "integer"
+        },
+        "highIsoNoiseReduction": {
+          "type": "integer"
+        },
+        "iso": {
+          "$ref": "#/$defs/isoRange"
+        }
+      }
+    },
+    "videoRecipe": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "summary",
+        "light",
+        "origin",
+        "cameras",
+        "level",
+        "settings",
+        "facets"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "name": {
+          "type": "string"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "look": {
+          "$ref": "#/$defs/id"
+        },
+        "light": {
+          "enum": [
+            "day",
+            "low-light",
+            "log"
+          ]
+        },
+        "origin": {
+          "type": "object",
+          "required": [
+            "kind"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "enum": [
+                "original",
+                "generated",
+                "ai",
+                "imported",
+                "user",
+                "community-link"
+              ]
+            },
+            "author": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string",
+              "format": "uri"
+            },
+            "license": {
+              "type": "string"
+            },
+            "method": {
+              "type": "string"
+            },
+            "sensor": {
+              "enum": [
+                "x-trans-iv",
+                "x-trans-v"
+              ]
+            },
+            "convertedFrom": {
+              "enum": [
+                "x-trans-iv"
+              ]
+            }
+          }
+        },
+        "cameras": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "level": {
+          "$ref": "#/$defs/levelId"
+        },
+        "settings": {
+          "$ref": "#/$defs/videoSettings"
+        },
+        "facets": {
+          "type": "object",
+          "additionalProperties": {
+            "description": "Key: a facet id from source/taxonomy.json. Value: one facet value or a list of them. The validator checks both against the taxonomy."
+          }
+        },
+        "fieldTested": {
+          "type": "boolean"
+        }
+      }
+    },
+    "videoSituation": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "question",
+        "genre",
+        "level",
+        "profile",
+        "resolution",
+        "frameRate",
+        "shutterRule",
+        "bitrateMbps",
+        "stabilization",
+        "autofocus",
+        "audio",
+        "iso",
+        "explain",
+        "recipes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "name": {
+          "type": "string"
+        },
+        "question": {
+          "type": "string"
+        },
+        "genre": {
+          "$ref": "#/$defs/genre"
+        },
+        "level": {
+          "$ref": "#/$defs/levelId"
+        },
+        "profile": {
+          "$ref": "#/$defs/videoProfile"
+        },
+        "resolution": {
+          "$ref": "#/$defs/videoResolution"
+        },
+        "aspectRatio": {
+          "type": "string"
+        },
+        "frameRate": {
+          "type": "object",
+          "required": [
+            "hz50",
+            "hz60"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "hz50": {
+              "type": "number"
+            },
+            "hz60": {
+              "type": "number"
+            }
+          }
+        },
+        "playbackRate": {
+          "type": "object",
+          "required": [
+            "hz50",
+            "hz60"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "hz50": {
+              "type": "number"
+            },
+            "hz60": {
+              "type": "number"
+            }
+          }
+        },
+        "shutterRule": {
+          "enum": [
+            "180-degree",
+            "flicker-safe",
+            "fast"
+          ]
+        },
+        "bitrateMbps": {
+          "type": "integer"
+        },
+        "codec": {
+          "type": "string"
+        },
+        "stabilization": {
+          "enum": [
+            "off",
+            "ois",
+            "ois-dis",
+            "ois-dis-boost"
+          ]
+        },
+        "autofocus": {
+          "$ref": "#/$defs/autofocusChoice"
+        },
+        "audio": {
+          "type": "object",
+          "required": [
+            "source"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "source": {
+              "enum": [
+                "internal",
+                "external",
+                "none"
+              ]
+            },
+            "direction": {
+              "enum": [
+                "surround",
+                "front",
+                "rear",
+                "front-rear"
+              ]
+            },
+            "windCut": {
+              "type": "boolean"
+            }
+          }
+        },
+        "nd": {
+          "enum": [
+            "none",
+            "if-sunny",
+            "required"
+          ]
+        },
+        "iso": {
+          "$ref": "#/$defs/isoRange"
+        },
+        "exposureCompensation": {
+          "type": "number"
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "heat",
+              "battery",
+              "rolling-shutter",
+              "af-hunting",
+              "crop"
+            ]
+          }
+        },
+        "explain": {
+          "type": "string"
+        },
+        "tips": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "mistakes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 3
+        },
+        "recipes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "needsFieldTest": {
+          "type": "boolean"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        },
+        "mode": {
+          "enum": [
+            "P",
+            "A",
+            "S",
+            "M"
+          ]
+        },
+        "aperture": {
+          "type": "string"
+        }
+      }
+    },
+    "exposureRules": {
+      "type": "object",
+      "required": [
+        "handheld",
+        "motion"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "handheld": {
+          "type": "object",
+          "required": [
+            "factor",
+            "oisCredit"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "factor": {
+              "type": "number"
+            },
+            "oisCredit": {
+              "type": "number"
+            },
+            "explain": {
+              "type": "string"
+            }
+          }
+        },
+        "motion": {
+          "type": "object",
+          "required": [
+            "still",
+            "slow",
+            "walking",
+            "fast",
+            "very-fast"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "still": {
+              "type": "string"
+            },
+            "slow": {
+              "type": "string"
+            },
+            "walking": {
+              "type": "string"
+            },
+            "fast": {
+              "type": "string"
+            },
+            "very-fast": {
+              "type": "string"
+            }
+          }
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        }
+      }
+    },
+    "videoRules": {
+      "type": "object",
+      "required": [
+        "regions",
+        "defaultRegion",
+        "shutter"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "regions": {
+          "type": "object",
+          "required": [
+            "hz50",
+            "hz60"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "hz50": {
+              "type": "object",
+              "required": [
+                "mains",
+                "flickerSafeShutter"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "mains": {
+                  "type": "integer"
+                },
+                "flickerSafeShutter": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "countries": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "hz60": {
+              "type": "object",
+              "required": [
+                "mains",
+                "flickerSafeShutter"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "mains": {
+                  "type": "integer"
+                },
+                "flickerSafeShutter": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "countries": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "defaultRegion": {
+          "enum": [
+            "hz50",
+            "hz60"
+          ]
+        },
+        "regionFrom": {
+          "type": "string"
+        },
+        "shutter": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "lutSource": {
+          "$ref": "#/$defs/source"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        }
+      }
+    }
+  }
+}

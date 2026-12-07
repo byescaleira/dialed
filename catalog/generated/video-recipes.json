@@ -1,0 +1,4391 @@
+{
+  "method": "look → video v1",
+  "count": 74,
+  "recipes": [
+    {
+      "id": "video-slide-vivid-day",
+      "name": "Slide Vivid · Video",
+      "summary": "Saturated slide-film color with deep skies and greens. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "slide-vivid",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "velvia",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": -1,
+        "dynamicRange": "dr200",
+        "color": 2,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "vivid"
+        ],
+        "palette": [
+          "saturated",
+          "cool"
+        ],
+        "era": "timeless",
+        "season": [
+          "spring",
+          "summer",
+          "autumn"
+        ],
+        "subject": [
+          "landscape",
+          "travel",
+          "architecture"
+        ],
+        "goal": [
+          "portfolio",
+          "travel-story"
+        ],
+        "family": "slide",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-slide-vivid-low-light",
+      "name": "Slide Vivid · Video low light",
+      "summary": "Saturated slide-film color with deep skies and greens. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "slide-vivid",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "velvia",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": -1,
+        "dynamicRange": "dr100",
+        "color": 2,
+        "sharpness": -2,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "vivid"
+        ],
+        "palette": [
+          "saturated",
+          "cool"
+        ],
+        "era": "timeless",
+        "season": [
+          "spring",
+          "summer",
+          "autumn"
+        ],
+        "subject": [
+          "landscape",
+          "travel",
+          "architecture"
+        ],
+        "goal": [
+          "portfolio",
+          "travel-story"
+        ],
+        "family": "slide",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-slide-natural-day",
+      "name": "Slide Natural · Video",
+      "summary": "Clean, balanced slide color that flatters almost everything. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "slide-natural",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "provia",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "dynamicRange": "dr200",
+        "color": 1,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "natural",
+          "clean"
+        ],
+        "palette": [
+          "neutral"
+        ],
+        "era": "timeless",
+        "season": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "travel",
+          "landscape",
+          "architecture",
+          "family"
+        ],
+        "goal": [
+          "travel-story",
+          "memories"
+        ],
+        "family": "slide",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-slide-natural-low-light",
+      "name": "Slide Natural · Video low light",
+      "summary": "Clean, balanced slide color that flatters almost everything. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "slide-natural",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "provia",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "dynamicRange": "dr100",
+        "color": 1,
+        "sharpness": -2,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "natural",
+          "clean"
+        ],
+        "palette": [
+          "neutral"
+        ],
+        "era": "timeless",
+        "season": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "travel",
+          "landscape",
+          "architecture",
+          "family"
+        ],
+        "goal": [
+          "travel-story",
+          "memories"
+        ],
+        "family": "slide",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-northern-slide-day",
+      "name": "Northern Slide · Video",
+      "summary": "Crisp, cool slide color for winter light and northern cities. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "northern-slide",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "provia",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": -1,
+        "whiteBalanceShiftBlue": 2,
+        "dynamicRange": "dr200",
+        "color": 0,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "cool",
+          "clean"
+        ],
+        "palette": [
+          "cool"
+        ],
+        "era": "modern",
+        "season": [
+          "winter"
+        ],
+        "subject": [
+          "landscape",
+          "architecture",
+          "travel"
+        ],
+        "goal": [
+          "portfolio",
+          "travel-story"
+        ],
+        "family": "slide",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-northern-slide-low-light",
+      "name": "Northern Slide · Video low light",
+      "summary": "Crisp, cool slide color for winter light and northern cities. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "northern-slide",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "provia",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": -1,
+        "whiteBalanceShiftBlue": 2,
+        "dynamicRange": "dr100",
+        "color": 0,
+        "sharpness": -2,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "cool",
+          "clean"
+        ],
+        "palette": [
+          "cool"
+        ],
+        "era": "modern",
+        "season": [
+          "winter"
+        ],
+        "subject": [
+          "landscape",
+          "architecture",
+          "travel"
+        ],
+        "goal": [
+          "portfolio",
+          "travel-story"
+        ],
+        "family": "slide",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-tropical-pop-day",
+      "name": "Tropical Pop · Video",
+      "summary": "Hot, juicy color for beaches, markets and summer streets. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "tropical-pop",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "velvia",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -1,
+        "dynamicRange": "dr200",
+        "color": 2,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "vivid",
+          "warm"
+        ],
+        "palette": [
+          "saturated",
+          "warm"
+        ],
+        "era": "modern",
+        "season": [
+          "summer"
+        ],
+        "subject": [
+          "travel",
+          "landscape",
+          "food",
+          "street"
+        ],
+        "goal": [
+          "social-feed",
+          "travel-story"
+        ],
+        "family": "slide",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-tropical-pop-low-light",
+      "name": "Tropical Pop · Video low light",
+      "summary": "Hot, juicy color for beaches, markets and summer streets. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "tropical-pop",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "velvia",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -1,
+        "dynamicRange": "dr100",
+        "color": 2,
+        "sharpness": -2,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "vivid",
+          "warm"
+        ],
+        "palette": [
+          "saturated",
+          "warm"
+        ],
+        "era": "modern",
+        "season": [
+          "summer"
+        ],
+        "subject": [
+          "travel",
+          "landscape",
+          "food",
+          "street"
+        ],
+        "goal": [
+          "social-feed",
+          "travel-story"
+        ],
+        "family": "slide",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-mediterranean-stone-day",
+      "name": "Mediterranean Stone · Video",
+      "summary": "Warm stone and deep blue sea, the light of southern Europe. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "mediterranean-stone",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "reala-ace",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -2,
+        "dynamicRange": "dr200",
+        "color": 2,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "warm",
+          "vivid"
+        ],
+        "palette": [
+          "warm",
+          "saturated"
+        ],
+        "era": "timeless",
+        "season": [
+          "spring",
+          "summer",
+          "autumn"
+        ],
+        "subject": [
+          "travel",
+          "architecture",
+          "street",
+          "landscape"
+        ],
+        "goal": [
+          "travel-story",
+          "social-feed"
+        ],
+        "family": "slide",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-mediterranean-stone-low-light",
+      "name": "Mediterranean Stone · Video low light",
+      "summary": "Warm stone and deep blue sea, the light of southern Europe. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "mediterranean-stone",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "reala-ace",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -2,
+        "dynamicRange": "dr100",
+        "color": 2,
+        "sharpness": -2,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "warm",
+          "vivid"
+        ],
+        "palette": [
+          "warm",
+          "saturated"
+        ],
+        "era": "timeless",
+        "season": [
+          "spring",
+          "summer",
+          "autumn"
+        ],
+        "subject": [
+          "travel",
+          "architecture",
+          "street",
+          "landscape"
+        ],
+        "goal": [
+          "travel-story",
+          "social-feed"
+        ],
+        "family": "slide",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-drugstore-warm-day",
+      "name": "Drugstore Warm · Video",
+      "summary": "Warm consumer-negative snapshots, like prints from a one-hour lab. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "drugstore-warm",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "classic-neg",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 3,
+        "whiteBalanceShiftBlue": -4,
+        "dynamicRange": "dr200",
+        "color": 2,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "nostalgic",
+          "warm"
+        ],
+        "palette": [
+          "warm"
+        ],
+        "era": "90s",
+        "season": [
+          "summer",
+          "autumn"
+        ],
+        "subject": [
+          "family",
+          "travel",
+          "street",
+          "events"
+        ],
+        "goal": [
+          "memories",
+          "social-feed"
+        ],
+        "family": "negative-consumer",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-drugstore-warm-low-light",
+      "name": "Drugstore Warm · Video low light",
+      "summary": "Warm consumer-negative snapshots, like prints from a one-hour lab. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "drugstore-warm",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "classic-neg",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 3,
+        "whiteBalanceShiftBlue": -4,
+        "dynamicRange": "dr100",
+        "color": 2,
+        "sharpness": -2,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "nostalgic",
+          "warm"
+        ],
+        "palette": [
+          "warm"
+        ],
+        "era": "90s",
+        "season": [
+          "summer",
+          "autumn"
+        ],
+        "subject": [
+          "family",
+          "travel",
+          "street",
+          "events"
+        ],
+        "goal": [
+          "memories",
+          "social-feed"
+        ],
+        "family": "negative-consumer",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-snapshot-90s-day",
+      "name": "Snapshot 90s · Video",
+      "summary": "Punchy point-and-shoot color with real grain and hard tones. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "snapshot-90s",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "classic-neg",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -2,
+        "dynamicRange": "dr200",
+        "color": 2,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "nostalgic",
+          "vivid"
+        ],
+        "palette": [
+          "saturated"
+        ],
+        "era": "90s",
+        "season": [
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "street",
+          "events",
+          "family",
+          "night-city"
+        ],
+        "goal": [
+          "memories",
+          "social-feed"
+        ],
+        "family": "negative-consumer",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-snapshot-90s-low-light",
+      "name": "Snapshot 90s · Video low light",
+      "summary": "Punchy point-and-shoot color with real grain and hard tones. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "snapshot-90s",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "classic-neg",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -2,
+        "dynamicRange": "dr100",
+        "color": 2,
+        "sharpness": -2,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "nostalgic",
+          "vivid"
+        ],
+        "palette": [
+          "saturated"
+        ],
+        "era": "90s",
+        "season": [
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "street",
+          "events",
+          "family",
+          "night-city"
+        ],
+        "goal": [
+          "memories",
+          "social-feed"
+        ],
+        "family": "negative-consumer",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-everyday-neg-day",
+      "name": "Everyday Neg · Video",
+      "summary": "Easy, friendly negative color for everyday life. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "everyday-neg",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "pro-neg-std",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -1,
+        "dynamicRange": "dr200",
+        "color": 2,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "natural",
+          "warm"
+        ],
+        "palette": [
+          "warm",
+          "neutral"
+        ],
+        "era": "2000s",
+        "season": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "family",
+          "pets",
+          "travel",
+          "food"
+        ],
+        "goal": [
+          "memories"
+        ],
+        "family": "negative-consumer",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-everyday-neg-low-light",
+      "name": "Everyday Neg · Video low light",
+      "summary": "Easy, friendly negative color for everyday life. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "everyday-neg",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "pro-neg-std",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -1,
+        "dynamicRange": "dr100",
+        "color": 2,
+        "sharpness": -2,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "natural",
+          "warm"
+        ],
+        "palette": [
+          "warm",
+          "neutral"
+        ],
+        "era": "2000s",
+        "season": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "family",
+          "pets",
+          "travel",
+          "food"
+        ],
+        "goal": [
+          "memories"
+        ],
+        "family": "negative-consumer",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-portrait-soft-day",
+      "name": "Portrait Soft · Video",
+      "summary": "Low contrast and gentle skin, like professional portrait film. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "portrait-soft",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "pro-neg-std",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -1,
+        "dynamicRange": "dr200",
+        "color": 0,
+        "sharpness": -3,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "soft",
+          "natural"
+        ],
+        "palette": [
+          "neutral",
+          "warm"
+        ],
+        "era": "timeless",
+        "season": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "portrait",
+          "family",
+          "events"
+        ],
+        "goal": [
+          "flattering-people",
+          "memories"
+        ],
+        "family": "negative-pro",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-portrait-soft-low-light",
+      "name": "Portrait Soft · Video low light",
+      "summary": "Low contrast and gentle skin, like professional portrait film. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "portrait-soft",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "pro-neg-std",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -1,
+        "dynamicRange": "dr100",
+        "color": 0,
+        "sharpness": -3,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "soft",
+          "natural"
+        ],
+        "palette": [
+          "neutral",
+          "warm"
+        ],
+        "era": "timeless",
+        "season": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "portrait",
+          "family",
+          "events"
+        ],
+        "goal": [
+          "flattering-people",
+          "memories"
+        ],
+        "family": "negative-pro",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-portrait-warm-day",
+      "name": "Portrait Warm · Video",
+      "summary": "Sun-kissed skin with a little more snap. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "portrait-warm",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "pro-neg-hi",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 2,
+        "whiteBalanceShiftBlue": -3,
+        "dynamicRange": "dr200",
+        "color": 1,
+        "sharpness": -3,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "warm",
+          "soft"
+        ],
+        "palette": [
+          "warm"
+        ],
+        "era": "timeless",
+        "season": [
+          "spring",
+          "summer",
+          "autumn"
+        ],
+        "subject": [
+          "portrait",
+          "family",
+          "events"
+        ],
+        "goal": [
+          "flattering-people",
+          "social-feed"
+        ],
+        "family": "negative-pro",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-portrait-warm-low-light",
+      "name": "Portrait Warm · Video low light",
+      "summary": "Sun-kissed skin with a little more snap. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "portrait-warm",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "pro-neg-hi",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 2,
+        "whiteBalanceShiftBlue": -3,
+        "dynamicRange": "dr100",
+        "color": 1,
+        "sharpness": -3,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "warm",
+          "soft"
+        ],
+        "palette": [
+          "warm"
+        ],
+        "era": "timeless",
+        "season": [
+          "spring",
+          "summer",
+          "autumn"
+        ],
+        "subject": [
+          "portrait",
+          "family",
+          "events"
+        ],
+        "goal": [
+          "flattering-people",
+          "social-feed"
+        ],
+        "family": "negative-pro",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-true-color-day",
+      "name": "True Color · Video",
+      "summary": "Faithful, modern color: what you saw, a little nicer. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "true-color",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "reala-ace",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "dynamicRange": "dr200",
+        "color": 1,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "natural",
+          "clean"
+        ],
+        "palette": [
+          "neutral"
+        ],
+        "era": "modern",
+        "season": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "travel",
+          "family",
+          "food",
+          "architecture",
+          "pets",
+          "nature"
+        ],
+        "goal": [
+          "documentary",
+          "memories",
+          "travel-story"
+        ],
+        "family": "digital-clean",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-true-color-low-light",
+      "name": "True Color · Video low light",
+      "summary": "Faithful, modern color: what you saw, a little nicer. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "true-color",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "reala-ace",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "dynamicRange": "dr100",
+        "color": 1,
+        "sharpness": -2,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "natural",
+          "clean"
+        ],
+        "palette": [
+          "neutral"
+        ],
+        "era": "modern",
+        "season": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "travel",
+          "family",
+          "food",
+          "architecture",
+          "pets",
+          "nature"
+        ],
+        "goal": [
+          "documentary",
+          "memories",
+          "travel-story"
+        ],
+        "family": "digital-clean",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-amber-print-day",
+      "name": "Amber Print · Video",
+      "summary": "Amber highlights and soft shadows, like a 1970s print. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "amber-print",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "nostalgic-neg",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 2,
+        "whiteBalanceShiftBlue": -3,
+        "dynamicRange": "dr200",
+        "color": 2,
+        "sharpness": -3,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "nostalgic",
+          "warm"
+        ],
+        "palette": [
+          "warm",
+          "earthy"
+        ],
+        "era": "70s",
+        "season": [
+          "summer",
+          "autumn"
+        ],
+        "subject": [
+          "travel",
+          "street",
+          "portrait",
+          "family"
+        ],
+        "goal": [
+          "memories",
+          "social-feed"
+        ],
+        "family": "negative-consumer",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-amber-print-low-light",
+      "name": "Amber Print · Video low light",
+      "summary": "Amber highlights and soft shadows, like a 1970s print. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "amber-print",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "nostalgic-neg",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 2,
+        "whiteBalanceShiftBlue": -3,
+        "dynamicRange": "dr100",
+        "color": 2,
+        "sharpness": -3,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "nostalgic",
+          "warm"
+        ],
+        "palette": [
+          "warm",
+          "earthy"
+        ],
+        "era": "70s",
+        "season": [
+          "summer",
+          "autumn"
+        ],
+        "subject": [
+          "travel",
+          "street",
+          "portrait",
+          "family"
+        ],
+        "goal": [
+          "memories",
+          "social-feed"
+        ],
+        "family": "negative-consumer",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-tungsten-cine-day",
+      "name": "Tungsten Cine · Video",
+      "summary": "Tungsten cinema film at night: teal shadows, glowing warm lights. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "tungsten-cine",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "eterna",
+        "whiteBalance": "colorTemperature",
+        "whiteBalanceKelvin": 3600,
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -2,
+        "dynamicRange": "dr200",
+        "color": 2,
+        "sharpness": -4,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "cinematic",
+          "cool"
+        ],
+        "palette": [
+          "teal-amber",
+          "cool"
+        ],
+        "era": "modern",
+        "season": [
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "night-city",
+          "street",
+          "events"
+        ],
+        "goal": [
+          "portfolio",
+          "social-feed",
+          "experimental"
+        ],
+        "family": "cine",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-tungsten-cine-low-light",
+      "name": "Tungsten Cine · Video low light",
+      "summary": "Tungsten cinema film at night: teal shadows, glowing warm lights. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "tungsten-cine",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "eterna",
+        "whiteBalance": "colorTemperature",
+        "whiteBalanceKelvin": 3600,
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -2,
+        "dynamicRange": "dr100",
+        "color": 2,
+        "sharpness": -4,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "cinematic",
+          "cool"
+        ],
+        "palette": [
+          "teal-amber",
+          "cool"
+        ],
+        "era": "modern",
+        "season": [
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "night-city",
+          "street",
+          "events"
+        ],
+        "goal": [
+          "portfolio",
+          "social-feed",
+          "experimental"
+        ],
+        "family": "cine",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-daylight-cine-day",
+      "name": "Daylight Cine · Video",
+      "summary": "Flat, muted cinema color that grades itself. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "daylight-cine",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "eterna",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -1,
+        "dynamicRange": "dr200",
+        "color": 2,
+        "sharpness": -3,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "cinematic",
+          "muted"
+        ],
+        "palette": [
+          "neutral",
+          "earthy"
+        ],
+        "era": "modern",
+        "season": [
+          "autumn",
+          "winter",
+          "spring"
+        ],
+        "subject": [
+          "street",
+          "travel",
+          "portrait",
+          "landscape"
+        ],
+        "goal": [
+          "travel-story",
+          "portfolio"
+        ],
+        "family": "cine",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-teal-amber-day",
+      "name": "Teal & Amber · Video",
+      "summary": "Warm skin and highlights against cool shadows, blockbuster style. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "teal-amber",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "classic-neg",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 2,
+        "whiteBalanceShiftBlue": -3,
+        "dynamicRange": "dr200",
+        "color": 1,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "cinematic",
+          "dramatic"
+        ],
+        "palette": [
+          "teal-amber"
+        ],
+        "era": "modern",
+        "season": [
+          "summer",
+          "autumn"
+        ],
+        "subject": [
+          "street",
+          "travel",
+          "portrait",
+          "night-city"
+        ],
+        "goal": [
+          "social-feed",
+          "portfolio"
+        ],
+        "family": "cine",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-teal-amber-low-light",
+      "name": "Teal & Amber · Video low light",
+      "summary": "Warm skin and highlights against cool shadows, blockbuster style. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "teal-amber",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "classic-neg",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 2,
+        "whiteBalanceShiftBlue": -3,
+        "dynamicRange": "dr100",
+        "color": 1,
+        "sharpness": -2,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "cinematic",
+          "dramatic"
+        ],
+        "palette": [
+          "teal-amber"
+        ],
+        "era": "modern",
+        "season": [
+          "summer",
+          "autumn"
+        ],
+        "subject": [
+          "street",
+          "travel",
+          "portrait",
+          "night-city"
+        ],
+        "goal": [
+          "social-feed",
+          "portfolio"
+        ],
+        "family": "cine",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-neon-noir-day",
+      "name": "Neon Noir · Video",
+      "summary": "Deep blacks and electric color for neon and wet streets. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "neon-noir",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "pro",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "classic-neg",
+        "whiteBalance": "colorTemperature",
+        "whiteBalanceKelvin": 4500,
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 1,
+        "dynamicRange": "dr200",
+        "color": 2,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "dramatic",
+          "cinematic",
+          "cool"
+        ],
+        "palette": [
+          "cool",
+          "saturated"
+        ],
+        "era": "modern",
+        "season": [
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "night-city",
+          "street"
+        ],
+        "goal": [
+          "portfolio",
+          "experimental"
+        ],
+        "family": "cine",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-neon-noir-low-light",
+      "name": "Neon Noir · Video low light",
+      "summary": "Deep blacks and electric color for neon and wet streets. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "neon-noir",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "pro",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "classic-neg",
+        "whiteBalance": "colorTemperature",
+        "whiteBalanceKelvin": 4500,
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 1,
+        "dynamicRange": "dr100",
+        "color": 2,
+        "sharpness": -2,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "dramatic",
+          "cinematic",
+          "cool"
+        ],
+        "palette": [
+          "cool",
+          "saturated"
+        ],
+        "era": "modern",
+        "season": [
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "night-city",
+          "street"
+        ],
+        "goal": [
+          "portfolio",
+          "experimental"
+        ],
+        "family": "cine",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-clean-night-low-light",
+      "name": "Clean Night · Video low light",
+      "summary": "Clean city nights with cool shadows and honest lights. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "clean-night",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "classic-neg",
+        "whiteBalance": "colorTemperature",
+        "whiteBalanceKelvin": 4200,
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -2,
+        "dynamicRange": "dr100",
+        "color": 2,
+        "sharpness": -2,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "clean",
+          "cool"
+        ],
+        "palette": [
+          "cool",
+          "neutral"
+        ],
+        "era": "modern",
+        "season": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "night-city",
+          "street",
+          "architecture",
+          "travel"
+        ],
+        "goal": [
+          "travel-story",
+          "memories"
+        ],
+        "family": "digital-clean",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-documentary-day",
+      "name": "Documentary · Video",
+      "summary": "Muted, honest color for telling what happened. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "documentary",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "classic-chrome",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -2,
+        "dynamicRange": "dr200",
+        "color": 1,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "muted",
+          "natural"
+        ],
+        "palette": [
+          "neutral",
+          "earthy"
+        ],
+        "era": "timeless",
+        "season": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "street",
+          "travel",
+          "events",
+          "architecture"
+        ],
+        "goal": [
+          "documentary",
+          "travel-story"
+        ],
+        "family": "documentary",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-documentary-low-light",
+      "name": "Documentary · Video low light",
+      "summary": "Muted, honest color for telling what happened. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "documentary",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "classic-chrome",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -2,
+        "dynamicRange": "dr100",
+        "color": 1,
+        "sharpness": -2,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "muted",
+          "natural"
+        ],
+        "palette": [
+          "neutral",
+          "earthy"
+        ],
+        "era": "timeless",
+        "season": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "street",
+          "travel",
+          "events",
+          "architecture"
+        ],
+        "goal": [
+          "documentary",
+          "travel-story"
+        ],
+        "family": "documentary",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-faded-matte-day",
+      "name": "Faded Matte · Video",
+      "summary": "Lifted blacks and quiet color for a calm, consistent feed. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "faded-matte",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "classic-chrome",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -1,
+        "dynamicRange": "dr200",
+        "color": -1,
+        "sharpness": -3,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "muted",
+          "soft"
+        ],
+        "palette": [
+          "pastel",
+          "neutral"
+        ],
+        "era": "2000s",
+        "season": [
+          "spring",
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "food",
+          "portrait",
+          "street",
+          "travel"
+        ],
+        "goal": [
+          "social-feed"
+        ],
+        "family": "faded",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-faded-matte-low-light",
+      "name": "Faded Matte · Video low light",
+      "summary": "Lifted blacks and quiet color for a calm, consistent feed. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "faded-matte",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "classic-chrome",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -1,
+        "dynamicRange": "dr100",
+        "color": -1,
+        "sharpness": -3,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "muted",
+          "soft"
+        ],
+        "palette": [
+          "pastel",
+          "neutral"
+        ],
+        "era": "2000s",
+        "season": [
+          "spring",
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "food",
+          "portrait",
+          "street",
+          "travel"
+        ],
+        "goal": [
+          "social-feed"
+        ],
+        "family": "faded",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-pastel-airy-day",
+      "name": "Pastel Airy · Video",
+      "summary": "Bright, pastel and light as air. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "pastel-airy",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "astia",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -1,
+        "dynamicRange": "dr200",
+        "color": -1,
+        "sharpness": -3,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "airy",
+          "soft"
+        ],
+        "palette": [
+          "pastel"
+        ],
+        "era": "modern",
+        "season": [
+          "spring",
+          "summer"
+        ],
+        "subject": [
+          "portrait",
+          "food",
+          "travel",
+          "family"
+        ],
+        "goal": [
+          "social-feed",
+          "flattering-people"
+        ],
+        "family": "airy",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-bright-airy-day",
+      "name": "Bright & Airy · Video",
+      "summary": "Clean whites and soft skin, wedding-album bright. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "bright-airy",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "pro-neg-std",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -1,
+        "dynamicRange": "dr200",
+        "color": 0,
+        "sharpness": -3,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "airy",
+          "clean"
+        ],
+        "palette": [
+          "neutral",
+          "pastel"
+        ],
+        "era": "modern",
+        "season": [
+          "spring",
+          "summer",
+          "winter"
+        ],
+        "subject": [
+          "portrait",
+          "family",
+          "food",
+          "events"
+        ],
+        "goal": [
+          "flattering-people",
+          "memories"
+        ],
+        "family": "airy",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-bright-airy-low-light",
+      "name": "Bright & Airy · Video low light",
+      "summary": "Clean whites and soft skin, wedding-album bright. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "bright-airy",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "pro-neg-std",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -1,
+        "dynamicRange": "dr100",
+        "color": 0,
+        "sharpness": -3,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "airy",
+          "clean"
+        ],
+        "palette": [
+          "neutral",
+          "pastel"
+        ],
+        "era": "modern",
+        "season": [
+          "spring",
+          "summer",
+          "winter"
+        ],
+        "subject": [
+          "portrait",
+          "family",
+          "food",
+          "events"
+        ],
+        "goal": [
+          "flattering-people",
+          "memories"
+        ],
+        "family": "airy",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-moody-dark-day",
+      "name": "Moody Dark · Video",
+      "summary": "Dark, dense and dramatic, color held back. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "moody-dark",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "classic-chrome",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 1,
+        "dynamicRange": "dr200",
+        "color": -1,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "moody",
+          "dramatic"
+        ],
+        "palette": [
+          "cool",
+          "earthy"
+        ],
+        "era": "modern",
+        "season": [
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "street",
+          "architecture",
+          "landscape",
+          "food"
+        ],
+        "goal": [
+          "portfolio",
+          "social-feed"
+        ],
+        "family": "moody",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-moody-dark-low-light",
+      "name": "Moody Dark · Video low light",
+      "summary": "Dark, dense and dramatic, color held back. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "moody-dark",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "classic-chrome",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 1,
+        "dynamicRange": "dr100",
+        "color": -1,
+        "sharpness": -2,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "moody",
+          "dramatic"
+        ],
+        "palette": [
+          "cool",
+          "earthy"
+        ],
+        "era": "modern",
+        "season": [
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "street",
+          "architecture",
+          "landscape",
+          "food"
+        ],
+        "goal": [
+          "portfolio",
+          "social-feed"
+        ],
+        "family": "moody",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-silver-bleach-day",
+      "name": "Silver Bleach · Video",
+      "summary": "Silvery, contrasty color with the saturation pulled back. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "silver-bleach",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "eterna-bleach-bypass",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": -1,
+        "whiteBalanceShiftBlue": 1,
+        "dynamicRange": "dr200",
+        "color": 2,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "dramatic",
+          "muted",
+          "cool"
+        ],
+        "palette": [
+          "cool",
+          "neutral"
+        ],
+        "era": "modern",
+        "season": [
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "architecture",
+          "street",
+          "landscape"
+        ],
+        "goal": [
+          "portfolio",
+          "experimental"
+        ],
+        "family": "bleach",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-silver-bleach-low-light",
+      "name": "Silver Bleach · Video low light",
+      "summary": "Silvery, contrasty color with the saturation pulled back. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "silver-bleach",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "eterna-bleach-bypass",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": -1,
+        "whiteBalanceShiftBlue": 1,
+        "dynamicRange": "dr100",
+        "color": 2,
+        "sharpness": -2,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "dramatic",
+          "muted",
+          "cool"
+        ],
+        "palette": [
+          "cool",
+          "neutral"
+        ],
+        "era": "modern",
+        "season": [
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "architecture",
+          "street",
+          "landscape"
+        ],
+        "goal": [
+          "portfolio",
+          "experimental"
+        ],
+        "family": "bleach",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-expired-stock-day",
+      "name": "Expired Stock · Video",
+      "summary": "Color drift, heavy grain and soft focus, like film found in a drawer. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "expired-stock",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "pro",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "classic-neg",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 4,
+        "whiteBalanceShiftBlue": -6,
+        "dynamicRange": "dr200",
+        "color": -1,
+        "sharpness": -4,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "nostalgic",
+          "experimental"
+        ],
+        "palette": [
+          "warm",
+          "sepia"
+        ],
+        "era": "70s",
+        "season": [
+          "summer",
+          "autumn"
+        ],
+        "subject": [
+          "family",
+          "street",
+          "travel",
+          "portrait"
+        ],
+        "goal": [
+          "experimental",
+          "social-feed"
+        ],
+        "family": "expired",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-expired-stock-low-light",
+      "name": "Expired Stock · Video low light",
+      "summary": "Color drift, heavy grain and soft focus, like film found in a drawer. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "expired-stock",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "pro",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "classic-neg",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 4,
+        "whiteBalanceShiftBlue": -6,
+        "dynamicRange": "dr100",
+        "color": -1,
+        "sharpness": -4,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "nostalgic",
+          "experimental"
+        ],
+        "palette": [
+          "warm",
+          "sepia"
+        ],
+        "era": "70s",
+        "season": [
+          "summer",
+          "autumn"
+        ],
+        "subject": [
+          "family",
+          "street",
+          "travel",
+          "portrait"
+        ],
+        "goal": [
+          "experimental",
+          "social-feed"
+        ],
+        "family": "expired",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-cross-process-day",
+      "name": "Cross Process · Video",
+      "summary": "Yellow-green highlights and loud contrast, slide film in the wrong chemistry. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "cross-process",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "pro",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "velvia",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": -2,
+        "whiteBalanceShiftBlue": -5,
+        "dynamicRange": "dr200",
+        "color": 2,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "experimental",
+          "vivid"
+        ],
+        "palette": [
+          "saturated"
+        ],
+        "era": "90s",
+        "season": [
+          "summer"
+        ],
+        "subject": [
+          "street",
+          "portrait",
+          "events"
+        ],
+        "goal": [
+          "experimental",
+          "social-feed"
+        ],
+        "family": "cross",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-cross-process-low-light",
+      "name": "Cross Process · Video low light",
+      "summary": "Yellow-green highlights and loud contrast, slide film in the wrong chemistry. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "cross-process",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "pro",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "velvia",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": -2,
+        "whiteBalanceShiftBlue": -5,
+        "dynamicRange": "dr100",
+        "color": 2,
+        "sharpness": -2,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "experimental",
+          "vivid"
+        ],
+        "palette": [
+          "saturated"
+        ],
+        "era": "90s",
+        "season": [
+          "summer"
+        ],
+        "subject": [
+          "street",
+          "portrait",
+          "events"
+        ],
+        "goal": [
+          "experimental",
+          "social-feed"
+        ],
+        "family": "cross",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-earthy-autumn-day",
+      "name": "Earthy Autumn · Video",
+      "summary": "Rust, olive and ochre: the colors of autumn. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "earthy-autumn",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "classic-chrome",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 3,
+        "whiteBalanceShiftBlue": -4,
+        "dynamicRange": "dr200",
+        "color": 1,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "warm",
+          "muted"
+        ],
+        "palette": [
+          "earthy",
+          "warm"
+        ],
+        "era": "timeless",
+        "season": [
+          "autumn"
+        ],
+        "subject": [
+          "landscape",
+          "nature",
+          "travel",
+          "street"
+        ],
+        "goal": [
+          "travel-story",
+          "social-feed"
+        ],
+        "family": "documentary",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-forest-deep-day",
+      "name": "Forest Deep · Video",
+      "summary": "Rich greens and deep shade for woods and mountains. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "forest-deep",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "provia",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": -1,
+        "whiteBalanceShiftBlue": 0,
+        "dynamicRange": "dr200",
+        "color": 2,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "vivid",
+          "natural"
+        ],
+        "palette": [
+          "saturated",
+          "earthy"
+        ],
+        "era": "timeless",
+        "season": [
+          "spring",
+          "summer"
+        ],
+        "subject": [
+          "landscape",
+          "nature"
+        ],
+        "goal": [
+          "portfolio",
+          "travel-story"
+        ],
+        "family": "slide",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-nordic-clean-day",
+      "name": "Nordic Clean · Video",
+      "summary": "Minimal, cool and quiet, like Scandinavian design. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "nordic-clean",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "reala-ace",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": -1,
+        "whiteBalanceShiftBlue": 1,
+        "dynamicRange": "dr200",
+        "color": -1,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "clean",
+          "cool"
+        ],
+        "palette": [
+          "cool",
+          "neutral"
+        ],
+        "era": "modern",
+        "season": [
+          "winter",
+          "autumn"
+        ],
+        "subject": [
+          "architecture",
+          "landscape",
+          "food",
+          "travel"
+        ],
+        "goal": [
+          "social-feed",
+          "portfolio"
+        ],
+        "family": "digital-clean",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-fresh-table-day",
+      "name": "Fresh Table · Video",
+      "summary": "Appetizing, fresh color for food and drinks. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "fresh-table",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "provia",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -1,
+        "dynamicRange": "dr200",
+        "color": 2,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "vivid",
+          "clean"
+        ],
+        "palette": [
+          "warm",
+          "saturated"
+        ],
+        "era": "modern",
+        "season": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "food"
+        ],
+        "goal": [
+          "social-feed",
+          "memories"
+        ],
+        "family": "digital-clean",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-fresh-table-low-light",
+      "name": "Fresh Table · Video low light",
+      "summary": "Appetizing, fresh color for food and drinks. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "fresh-table",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "provia",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -1,
+        "dynamicRange": "dr100",
+        "color": 2,
+        "sharpness": -2,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "vivid",
+          "clean"
+        ],
+        "palette": [
+          "warm",
+          "saturated"
+        ],
+        "era": "modern",
+        "season": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "food"
+        ],
+        "goal": [
+          "social-feed",
+          "memories"
+        ],
+        "family": "digital-clean",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-crisp-lines-day",
+      "name": "Crisp Lines · Video",
+      "summary": "Sharp edges and clean skies for buildings and bridges. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "crisp-lines",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "reala-ace",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "dynamicRange": "dr200",
+        "color": 0,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "clean",
+          "dramatic"
+        ],
+        "palette": [
+          "neutral",
+          "cool"
+        ],
+        "era": "modern",
+        "season": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "architecture",
+          "night-city",
+          "travel"
+        ],
+        "goal": [
+          "portfolio",
+          "documentary"
+        ],
+        "family": "digital-clean",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-crisp-lines-low-light",
+      "name": "Crisp Lines · Video low light",
+      "summary": "Sharp edges and clean skies for buildings and bridges. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "crisp-lines",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "reala-ace",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "dynamicRange": "dr100",
+        "color": 0,
+        "sharpness": -2,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "clean",
+          "dramatic"
+        ],
+        "palette": [
+          "neutral",
+          "cool"
+        ],
+        "era": "modern",
+        "season": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "architecture",
+          "night-city",
+          "travel"
+        ],
+        "goal": [
+          "portfolio",
+          "documentary"
+        ],
+        "family": "digital-clean",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-fine-grain-bw-day",
+      "name": "Fine Grain B&W · Video",
+      "summary": "Classic, clean black and white with fine grain. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "fine-grain-bw",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "acros",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "dynamicRange": "dr200",
+        "color": 0,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "clean",
+          "dramatic"
+        ],
+        "palette": [
+          "monochrome"
+        ],
+        "era": "timeless",
+        "season": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "street",
+          "portrait",
+          "architecture",
+          "landscape"
+        ],
+        "goal": [
+          "portfolio",
+          "documentary"
+        ],
+        "family": "bw-fine",
+        "kind": "bw"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-fine-grain-bw-low-light",
+      "name": "Fine Grain B&W · Video low light",
+      "summary": "Classic, clean black and white with fine grain. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "fine-grain-bw",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "acros",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "dynamicRange": "dr100",
+        "color": 0,
+        "sharpness": -2,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "clean",
+          "dramatic"
+        ],
+        "palette": [
+          "monochrome"
+        ],
+        "era": "timeless",
+        "season": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "street",
+          "portrait",
+          "architecture",
+          "landscape"
+        ],
+        "goal": [
+          "portfolio",
+          "documentary"
+        ],
+        "family": "bw-fine",
+        "kind": "bw"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-pushed-bw-day",
+      "name": "Pushed B&W · Video",
+      "summary": "Hard, gritty black and white, film pushed two stops. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "pushed-bw",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "acros-ye",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "dynamicRange": "dr200",
+        "color": 0,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "dramatic",
+          "moody"
+        ],
+        "palette": [
+          "monochrome"
+        ],
+        "era": "70s",
+        "season": [
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "street",
+          "night-city",
+          "events"
+        ],
+        "goal": [
+          "portfolio",
+          "experimental",
+          "documentary"
+        ],
+        "family": "bw-push",
+        "kind": "bw"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-pushed-bw-low-light",
+      "name": "Pushed B&W · Video low light",
+      "summary": "Hard, gritty black and white, film pushed two stops. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "pushed-bw",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "acros-ye",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "dynamicRange": "dr100",
+        "color": 0,
+        "sharpness": -2,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "dramatic",
+          "moody"
+        ],
+        "palette": [
+          "monochrome"
+        ],
+        "era": "70s",
+        "season": [
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "street",
+          "night-city",
+          "events"
+        ],
+        "goal": [
+          "portfolio",
+          "experimental",
+          "documentary"
+        ],
+        "family": "bw-push",
+        "kind": "bw"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-soft-silver-day",
+      "name": "Soft Silver · Video",
+      "summary": "Gentle black and white that flatters skin. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "soft-silver",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "acros-g",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "dynamicRange": "dr200",
+        "color": 0,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "soft",
+          "clean"
+        ],
+        "palette": [
+          "monochrome"
+        ],
+        "era": "timeless",
+        "season": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "portrait",
+          "family",
+          "events"
+        ],
+        "goal": [
+          "flattering-people",
+          "memories"
+        ],
+        "family": "bw-fine",
+        "kind": "bw"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-soft-silver-low-light",
+      "name": "Soft Silver · Video low light",
+      "summary": "Gentle black and white that flatters skin. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "soft-silver",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "acros-g",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "dynamicRange": "dr100",
+        "color": 0,
+        "sharpness": -2,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "soft",
+          "clean"
+        ],
+        "palette": [
+          "monochrome"
+        ],
+        "era": "timeless",
+        "season": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "portrait",
+          "family",
+          "events"
+        ],
+        "goal": [
+          "flattering-people",
+          "memories"
+        ],
+        "family": "bw-fine",
+        "kind": "bw"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-red-sky-bw-day",
+      "name": "Red Sky B&W · Video",
+      "summary": "Black skies and bright clouds, the red-filter landscape. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "red-sky-bw",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "acros-r",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "dynamicRange": "dr200",
+        "color": 0,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "dramatic"
+        ],
+        "palette": [
+          "monochrome"
+        ],
+        "era": "timeless",
+        "season": [
+          "spring",
+          "summer",
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "landscape",
+          "architecture"
+        ],
+        "goal": [
+          "portfolio"
+        ],
+        "family": "bw-fine",
+        "kind": "bw"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-warm-tone-bw-day",
+      "name": "Warm Tone B&W · Video",
+      "summary": "Black and white on warm fiber paper. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "warm-tone-bw",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "monochrome-ye",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "dynamicRange": "dr200",
+        "color": 0,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "nostalgic",
+          "warm"
+        ],
+        "palette": [
+          "monochrome",
+          "sepia"
+        ],
+        "era": "70s",
+        "season": [
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "portrait",
+          "street",
+          "travel",
+          "family"
+        ],
+        "goal": [
+          "memories",
+          "portfolio"
+        ],
+        "family": "bw-tone",
+        "kind": "bw"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-warm-tone-bw-low-light",
+      "name": "Warm Tone B&W · Video low light",
+      "summary": "Black and white on warm fiber paper. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "warm-tone-bw",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "monochrome-ye",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "dynamicRange": "dr100",
+        "color": 0,
+        "sharpness": -2,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "nostalgic",
+          "warm"
+        ],
+        "palette": [
+          "monochrome",
+          "sepia"
+        ],
+        "era": "70s",
+        "season": [
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "portrait",
+          "street",
+          "travel",
+          "family"
+        ],
+        "goal": [
+          "memories",
+          "portfolio"
+        ],
+        "family": "bw-tone",
+        "kind": "bw"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-sepia-memory-day",
+      "name": "Sepia Memory · Video",
+      "summary": "Old family album sepia. Video version: softer sharpening, color capped at +2, DR200 for daylight. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "sepia-memory",
+      "light": "day",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "sepia",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "dynamicRange": "dr200",
+        "color": 0,
+        "sharpness": -2,
+        "highIsoNoiseReduction": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200
+        }
+      },
+      "facets": {
+        "mood": [
+          "nostalgic",
+          "soft"
+        ],
+        "palette": [
+          "sepia"
+        ],
+        "era": "70s",
+        "season": [
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "family",
+          "portrait",
+          "travel"
+        ],
+        "goal": [
+          "memories",
+          "experimental"
+        ],
+        "family": "bw-tone",
+        "kind": "bw"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "video-sepia-memory-low-light",
+      "name": "Sepia Memory · Video low light",
+      "summary": "Old family album sepia. Video version: softer sharpening, color capped at +2, DR100 to keep ISO low at night. Grain, Color Chrome, Clarity and tone curve stay photo-only.",
+      "look": "sepia-memory",
+      "light": "low-light",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "look → video v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "profile": "film-simulation",
+        "filmSimulation": "sepia",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "dynamicRange": "dr100",
+        "color": 0,
+        "sharpness": -2,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "nostalgic",
+          "soft"
+        ],
+        "palette": [
+          "sepia"
+        ],
+        "era": "70s",
+        "season": [
+          "autumn",
+          "winter"
+        ],
+        "subject": [
+          "family",
+          "portrait",
+          "travel"
+        ],
+        "goal": [
+          "memories",
+          "experimental"
+        ],
+        "family": "bw-tone",
+        "kind": "bw"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "log-eterna",
+      "name": "F-Log2 · Eterna LUT",
+      "summary": "Record flat in F-Log2 and apply Fujifilm's official Eterna LUT when editing. Color and sharpness stay neutral; the look comes from the LUT.",
+      "light": "log",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "f-log2 + official LUT v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "pro",
+      "settings": {
+        "profile": "f-log2",
+        "lut": "eterna",
+        "whiteBalance": "daylight",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "color": 0,
+        "sharpness": 0,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 1250,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "cinematic"
+        ],
+        "family": "cine",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "log-provia",
+      "name": "F-Log2 · Provia LUT",
+      "summary": "Record flat in F-Log2 and apply Fujifilm's official Provia LUT when editing. Color and sharpness stay neutral; the look comes from the LUT.",
+      "light": "log",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "f-log2 + official LUT v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "pro",
+      "settings": {
+        "profile": "f-log2",
+        "lut": "provia",
+        "whiteBalance": "daylight",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "color": 0,
+        "sharpness": 0,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 1250,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "cinematic"
+        ],
+        "family": "cine",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "log-velvia",
+      "name": "F-Log2 · Velvia LUT",
+      "summary": "Record flat in F-Log2 and apply Fujifilm's official Velvia LUT when editing. Color and sharpness stay neutral; the look comes from the LUT.",
+      "light": "log",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "f-log2 + official LUT v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "pro",
+      "settings": {
+        "profile": "f-log2",
+        "lut": "velvia",
+        "whiteBalance": "daylight",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "color": 0,
+        "sharpness": 0,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 1250,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "cinematic"
+        ],
+        "family": "cine",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "log-astia",
+      "name": "F-Log2 · Astia LUT",
+      "summary": "Record flat in F-Log2 and apply Fujifilm's official Astia LUT when editing. Color and sharpness stay neutral; the look comes from the LUT.",
+      "light": "log",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "f-log2 + official LUT v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "pro",
+      "settings": {
+        "profile": "f-log2",
+        "lut": "astia",
+        "whiteBalance": "daylight",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "color": 0,
+        "sharpness": 0,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 1250,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "cinematic"
+        ],
+        "family": "cine",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "log-classic-chrome",
+      "name": "F-Log2 · Classic Chrome LUT",
+      "summary": "Record flat in F-Log2 and apply Fujifilm's official Classic Chrome LUT when editing. Color and sharpness stay neutral; the look comes from the LUT.",
+      "light": "log",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "f-log2 + official LUT v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "pro",
+      "settings": {
+        "profile": "f-log2",
+        "lut": "classic-chrome",
+        "whiteBalance": "daylight",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "color": 0,
+        "sharpness": 0,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 1250,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "cinematic"
+        ],
+        "family": "cine",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "log-reala-ace",
+      "name": "F-Log2 · Reala Ace LUT",
+      "summary": "Record flat in F-Log2 and apply Fujifilm's official Reala Ace LUT when editing. Color and sharpness stay neutral; the look comes from the LUT.",
+      "light": "log",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "f-log2 + official LUT v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "pro",
+      "settings": {
+        "profile": "f-log2",
+        "lut": "reala-ace",
+        "whiteBalance": "daylight",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "color": 0,
+        "sharpness": 0,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 1250,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "cinematic"
+        ],
+        "family": "cine",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "log-pro-neg-std",
+      "name": "F-Log2 · Pro Neg Std LUT",
+      "summary": "Record flat in F-Log2 and apply Fujifilm's official Pro Neg Std LUT when editing. Color and sharpness stay neutral; the look comes from the LUT.",
+      "light": "log",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "f-log2 + official LUT v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "pro",
+      "settings": {
+        "profile": "f-log2",
+        "lut": "pro-neg-std",
+        "whiteBalance": "daylight",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "color": 0,
+        "sharpness": 0,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 1250,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "cinematic"
+        ],
+        "family": "cine",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "log-classic-neg",
+      "name": "F-Log2 · Classic Neg LUT",
+      "summary": "Record flat in F-Log2 and apply Fujifilm's official Classic Neg LUT when editing. Color and sharpness stay neutral; the look comes from the LUT.",
+      "light": "log",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "f-log2 + official LUT v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "pro",
+      "settings": {
+        "profile": "f-log2",
+        "lut": "classic-neg",
+        "whiteBalance": "daylight",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "color": 0,
+        "sharpness": 0,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 1250,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "cinematic"
+        ],
+        "family": "cine",
+        "kind": "color"
+      },
+      "fieldTested": false
+    },
+    {
+      "id": "log-acros",
+      "name": "F-Log2 · Acros LUT",
+      "summary": "Record flat in F-Log2 and apply Fujifilm's official Acros LUT when editing. Color and sharpness stay neutral; the look comes from the LUT.",
+      "light": "log",
+      "origin": {
+        "kind": "generated",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0",
+        "method": "f-log2 + official LUT v1",
+        "sensor": "x-trans-v"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "pro",
+      "settings": {
+        "profile": "f-log2",
+        "lut": "acros",
+        "whiteBalance": "daylight",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "color": 0,
+        "sharpness": 0,
+        "highIsoNoiseReduction": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 1250,
+          "max": 6400
+        }
+      },
+      "facets": {
+        "mood": [
+          "cinematic"
+        ],
+        "family": "cine",
+        "kind": "bw"
+      },
+      "fieldTested": false
+    }
+  ]
+}

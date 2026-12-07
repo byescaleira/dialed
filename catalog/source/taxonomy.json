@@ -1,0 +1,105 @@
+{
+  "facets": [
+    {
+      "id": "light",
+      "name": "Light",
+      "question": "What is the light like?",
+      "derivedFrom": "conditions",
+      "values": ["hard-sun", "light-cloud", "overcast", "rain-fog", "open-shade", "golden-hour", "backlight", "snow-sand", "blue-hour", "night-city", "neon-night", "indoor-warm", "window-light"],
+      "weight": 5
+    },
+    {
+      "id": "timeOfDay",
+      "name": "Time of day",
+      "question": "When?",
+      "derivedFrom": "conditions",
+      "values": ["morning", "midday", "afternoon", "golden", "blue-hour", "night"],
+      "weight": 1
+    },
+    {
+      "id": "weather",
+      "name": "Weather",
+      "question": "What is the sky doing?",
+      "derivedFrom": "conditions",
+      "values": ["clear", "partly-cloudy", "overcast", "rain", "fog", "snow"],
+      "weight": 2
+    },
+    {
+      "id": "season",
+      "name": "Season",
+      "question": "What season is it?",
+      "derivedFrom": "looks",
+      "values": ["spring", "summer", "autumn", "winter"],
+      "weight": 1
+    },
+    {
+      "id": "environment",
+      "name": "Place",
+      "question": "Where are you?",
+      "derivedFrom": "looks and conditions",
+      "values": ["city", "old-town", "coast", "mountain", "forest", "countryside", "desert", "snow-land", "interior", "nightlife"],
+      "weight": 2
+    },
+    {
+      "id": "subject",
+      "name": "Subject",
+      "question": "What are you shooting?",
+      "derivedFrom": "looks",
+      "values": ["landscape", "portrait", "street", "architecture", "food", "travel", "family", "pets", "events", "nature", "night-city"],
+      "weight": 3
+    },
+    {
+      "id": "goal",
+      "name": "Goal",
+      "question": "What are the photos for?",
+      "derivedFrom": "looks",
+      "values": ["memories", "travel-story", "portfolio", "social-feed", "documentary", "flattering-people", "experimental"],
+      "weight": 2
+    },
+    {
+      "id": "mood",
+      "name": "Mood",
+      "question": "How should it feel?",
+      "derivedFrom": "looks",
+      "values": ["vivid", "natural", "soft", "warm", "cool", "muted", "moody", "airy", "nostalgic", "cinematic", "dramatic", "clean", "experimental"],
+      "weight": 2
+    },
+    {
+      "id": "palette",
+      "name": "Color",
+      "question": "Which colors should stand out?",
+      "derivedFrom": "looks",
+      "values": ["saturated", "neutral", "warm", "cool", "teal-amber", "pastel", "earthy", "monochrome", "sepia"],
+      "weight": 1
+    },
+    {
+      "id": "era",
+      "name": "Era",
+      "question": "Which era should it recall?",
+      "derivedFrom": "looks",
+      "values": ["timeless", "modern", "2000s", "90s", "70s"],
+      "weight": 1
+    },
+    {
+      "id": "family",
+      "name": "Film family",
+      "question": "Which kind of film?",
+      "derivedFrom": "looks",
+      "values": ["slide", "negative-consumer", "negative-pro", "cine", "documentary", "faded", "airy", "moody", "bleach", "expired", "cross", "digital-clean", "bw-fine", "bw-push", "bw-tone"],
+      "weight": 1
+    },
+    {
+      "id": "kind",
+      "name": "Color or B&W",
+      "question": "Color or black and white?",
+      "derivedFrom": "film simulation",
+      "values": ["color", "bw"],
+      "weight": 3
+    }
+  ],
+  "sources": [
+    { "title": "film.recipes browse facets (Sim, Mood, Tone, Color, When, What)", "url": "https://www.film.recipes", "verified": true },
+    { "title": "Sunny 16 rule, light classes", "url": "https://en.wikipedia.org/wiki/Sunny_16_rule", "verified": true },
+    { "title": "Clear Outside, low/mid/high cloud layers", "url": "https://apps.apple.com/us/app/clear-outside/id921555752", "verified": true }
+  ]
+}

@@ -1,0 +1,28 @@
+# Público e mercado
+
+Quem compra uma Fuji, as dores reais e os concorrentes.
+
+```base
+filters:
+  and:
+    - file.inFolder("docs/research")
+    - or:
+        - 'topics.contains("audience")'
+        - 'topics.contains("market")'
+views:
+  - type: table
+    name: Público e mercado
+    sort:
+      - property: date
+        direction: DESC
+    order:
+      - file.name
+      - title
+      - date
+      - topics
+```
+
+## Pesquisas
+
+- [Quem compra a X-M5, onde trava e que conteúdo procura](../2026-12-07-fuji-audience.md)
+- [Controle da X-M5 pelo iPhone e mercado de receitas (2026-12-06)](../2026-12-06-x-m5-control-and-market.md)

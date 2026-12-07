@@ -1,0 +1,6422 @@
+{
+  "$schema": "./schema.json",
+  "schemaVersion": "3.0.0",
+  "updated": "2026-12-07",
+  "levels": [
+    {
+      "id": "beginner",
+      "name": "Beginner",
+      "promise": "Tell us what you are shooting. We set the look and the exposure.",
+      "shows": [
+        "situation-picker",
+        "weather-now",
+        "top-3-recipes",
+        "send-to-slot",
+        "one-line-why"
+      ]
+    },
+    {
+      "id": "medium",
+      "name": "Medium",
+      "promise": "Pick a recipe, nudge four sliders, fill your C1–C4.",
+      "shows": [
+        "recipe-library",
+        "macros",
+        "kit-builder",
+        "exposure-guide",
+        "constraint-warnings"
+      ]
+    },
+    {
+      "id": "pro",
+      "name": "Pro",
+      "promise": "Every parameter, every slot, and manual exposure from the phone.",
+      "shows": [
+        "all-parameters",
+        "film-simulation-dial",
+        "remote-exposure",
+        "live-view",
+        "raw-values",
+        "import-export"
+      ]
+    }
+  ],
+  "cameras": [
+    {
+      "id": "x-m5",
+      "name": "FUJIFILM X-M5",
+      "sensor": "X-Trans CMOS 4, 26.1 MP, APS-C, BSI",
+      "processor": "X-Processor 5",
+      "generation": 5,
+      "exposureModeSource": "physical-dial",
+      "customSlots": {
+        "slots": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ],
+        "modes": [
+          "photo",
+          "video"
+        ],
+        "modeSetting": "Custom Mode Setting",
+        "modeVerified": true,
+        "modeTransferVerified": false,
+        "autoUpdateSetting": "Auto Update Custom Setting",
+        "autoUpdateDefaultVerified": false
+      },
+      "filmSimulationDial": {
+        "fixed": [
+          "provia",
+          "velvia",
+          "astia",
+          "classic-chrome",
+          "reala-ace",
+          "classic-neg",
+          "nostalgic-neg",
+          "acros"
+        ],
+        "programmable": [
+          "FS1",
+          "FS2",
+          "FS3"
+        ],
+        "freePosition": "C"
+      },
+      "filmSimulations": [
+        "provia",
+        "velvia",
+        "astia",
+        "classic-chrome",
+        "reala-ace",
+        "pro-neg-hi",
+        "pro-neg-std",
+        "classic-neg",
+        "nostalgic-neg",
+        "eterna",
+        "eterna-bleach-bypass",
+        "acros",
+        "acros-ye",
+        "acros-r",
+        "acros-g",
+        "monochrome",
+        "monochrome-ye",
+        "monochrome-r",
+        "monochrome-g",
+        "sepia"
+      ],
+      "connections": {
+        "bluetooth": {
+          "status": "official",
+          "can": [
+            "pair",
+            "sync-time",
+            "sync-location",
+            "simple-shutter-release",
+            "wifi-handover"
+          ],
+          "cannot": [
+            "write-custom-slots",
+            "change-exposure",
+            "live-view"
+          ]
+        },
+        "usb": {
+          "status": "unofficial-proven",
+          "can": [
+            "write-custom-slots",
+            "read-custom-slots",
+            "backup-restore"
+          ],
+          "cannot": [
+            "iso",
+            "exposure-compensation"
+          ],
+          "cameraMode": "CONNECTION MODE › USB RAW CONV./BACKUP RESTORE",
+          "notes": "USB-C cable only (USB 2.0 or 3.0, up to 1.5 m). Proven by the Fuji X Weekly app since 2026-08-20."
+        },
+        "wifi": {
+          "status": "unofficial-to-verify",
+          "can": [
+            "live-view",
+            "step-aperture",
+            "step-shutter",
+            "step-exposure-compensation",
+            "iso",
+            "white-balance",
+            "film-simulation",
+            "shutter-release",
+            "transfer-photos"
+          ],
+          "cannot": [
+            "change-exposure-mode"
+          ],
+          "notes": "PTP/IP on 192.168.0.1, ports 55740–55742 (libfuji). Remote values follow the physical mode dial."
+        }
+      },
+      "iso": {
+        "standard": [
+          160,
+          12800
+        ],
+        "extended": [
+          80,
+          51200
+        ],
+        "stepEv": 0.3333,
+        "autoPresets": 3
+      },
+      "shutter": {
+        "mechanical": [
+          "1/4000",
+          "15min"
+        ],
+        "electronic": [
+          "1/32000",
+          "15min"
+        ],
+        "verified": true
+      },
+      "exposureCompensation": {
+        "min": -5,
+        "max": 5,
+        "stepEv": 0.3333,
+        "verified": false
+      },
+      "sources": [
+        {
+          "title": "X-M5 specifications",
+          "url": "https://fujifilm-x.com/en-gb/products/cameras/x-m5/specifications/",
+          "verified": true
+        },
+        {
+          "title": "X-M5 manual, Image Quality Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/image_quality_setting/index.html",
+          "verified": true
+        },
+        {
+          "title": "X-M5 Quick Start Guide",
+          "url": "https://fujifilm-x.com/en-gb/learning-centre/quick-start-guide-fujifilm-x-m5",
+          "verified": true
+        },
+        {
+          "title": "libfuji fujiptp.h",
+          "url": "https://github.com/petabyt/libfuji/blob/master/lib/fujiptp.h",
+          "verified": true
+        },
+        {
+          "title": "X-M5 specifications",
+          "url": "https://www.fujifilm-x.com/global/products/cameras/x-m5/specifications/",
+          "verified": true
+        },
+        {
+          "title": "X-M5 manual, AF/MF Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/af_mf_setting/",
+          "verified": true
+        },
+        {
+          "title": "X-M5 manual, Shooting Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/shooting_setting/",
+          "verified": true
+        },
+        {
+          "title": "X-M5 manual, Movie Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/movie_setting/",
+          "verified": true
+        },
+        {
+          "title": "X-M5 manual, Choosing a Shooting Mode",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/taking_photo/shooting_mode/",
+          "verified": true
+        },
+        {
+          "title": "X-M5 manual, Power Management",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_setup/power_management/",
+          "verified": true
+        }
+      ],
+      "stabilization": {
+        "photo": "lens-only",
+        "video": [
+          "ois",
+          "dis",
+          "is-boost"
+        ],
+        "notes": "No in-body stabilization. Digital IS and IS Mode Boost work only in video and crop the frame; Boost is for static framing without pans."
+      },
+      "autofocus": {
+        "modes": [
+          "AF-S",
+          "AF-C",
+          "MF"
+        ],
+        "areas": [
+          "single",
+          "zone",
+          "wide",
+          "tracking",
+          "all"
+        ],
+        "detection": [
+          "face-eye",
+          "animal",
+          "bird",
+          "car",
+          "motorcycle-bike",
+          "airplane",
+          "train"
+        ],
+        "afcPresets": 6,
+        "manualAssist": [
+          "digital-split-image",
+          "digital-microprism",
+          "focus-peak",
+          "focus-check"
+        ],
+        "notes": "Wide is the AF-S area and Tracking the AF-C area. AF-C presets SET 1–5 are fixed and SET 6 is custom."
+      },
+      "drive": {
+        "modes": [
+          "single",
+          "CL",
+          "CH",
+          "pre-shot",
+          "bracket-ae",
+          "bracket-film",
+          "bracket-dr",
+          "bracket-iso",
+          "bracket-wb",
+          "bracket-focus",
+          "multiple-exposure",
+          "interval",
+          "self-timer-2s",
+          "self-timer-10s"
+        ],
+        "mechanicalFps": [
+          8,
+          5,
+          4,
+          3
+        ],
+        "electronicFps": [
+          30,
+          20,
+          10,
+          8
+        ],
+        "flickerReduction": true,
+        "flashSync": "1/180"
+      },
+      "aspectRatios": {
+        "photo": [
+          "3:2",
+          "16:9",
+          "1:1"
+        ],
+        "video": [
+          "3:2",
+          "17:9",
+          "16:9",
+          "9:16"
+        ]
+      },
+      "video": {
+        "modes": [
+          {
+            "resolution": "6.2K",
+            "fps": [
+              29.97,
+              25,
+              24
+            ]
+          },
+          {
+            "resolution": "DCI-4K",
+            "fps": [
+              59.94,
+              50,
+              29.97,
+              25,
+              24
+            ]
+          },
+          {
+            "resolution": "4K",
+            "fps": [
+              59.94,
+              50,
+              29.97,
+              25,
+              24
+            ]
+          },
+          {
+            "resolution": "FHD",
+            "fps": [
+              59.94,
+              50,
+              29.97,
+              25,
+              24
+            ]
+          },
+          {
+            "resolution": "FHD-high-speed",
+            "fps": [
+              240,
+              200,
+              120,
+              100
+            ],
+            "notes": "Recorded at 200 Mbps and played back slower."
+          },
+          {
+            "resolution": "FHD-vertical",
+            "fps": [
+              29.97,
+              25,
+              24
+            ],
+            "notes": "1080×1920, 9:16."
+          }
+        ],
+        "profiles": [
+          {
+            "id": "film-simulation",
+            "isoMin": 160,
+            "isoMax": 12800,
+            "internal": true
+          },
+          {
+            "id": "f-log",
+            "isoMin": 640,
+            "isoMax": 12800,
+            "internal": true
+          },
+          {
+            "id": "f-log2",
+            "isoMin": 1250,
+            "isoMax": 12800,
+            "internal": true
+          },
+          {
+            "id": "hlg",
+            "isoMin": 1000,
+            "isoMax": 12800,
+            "internal": true
+          }
+        ],
+        "bitratesMbps": [
+          200,
+          100,
+          50,
+          25,
+          8
+        ],
+        "codecs": [
+          "H.265 10-bit 4:2:2 (MOV)",
+          "H.264 8-bit (MOV, MP4)"
+        ],
+        "audio": [
+          "3 built-in mics, 4 directions",
+          "3.5 mm mic input",
+          "3.5 mm headphone output"
+        ],
+        "flickerless": true,
+        "heat": "One review stopped at about 40 min in 4K/60p and the optional fan doubled it; another review says it rarely overheats. Auto Power Off Temp. HIGH records longer.",
+        "batteryMinutes": {
+          "6.2K": 45,
+          "4K": 50,
+          "FHD": 45
+        }
+      }
+    }
+  ],
+  "lenses": [
+    {
+      "id": "xc-15-45",
+      "name": "XC15-45mm F3.5-5.6 OIS PZ",
+      "maker": "Fujifilm",
+      "kind": "zoom",
+      "focalRange": [
+        15,
+        45
+      ],
+      "maxAperture": [
+        {
+          "focal": 15,
+          "f": 3.5
+        },
+        {
+          "focal": 23,
+          "f": 4.5
+        },
+        {
+          "focal": 45,
+          "f": 5.6
+        }
+      ],
+      "minAperture": 22,
+      "stabilized": true,
+      "oisStops": 3.0,
+      "autofocus": true,
+      "contacts": true,
+      "powerZoom": true,
+      "apertureRing": false,
+      "cropFactor": 1.5,
+      "weightG": 135,
+      "minFocusCm": 13,
+      "sweetSpot": 8,
+      "jpegCorrections": "yes",
+      "goodFor": [
+        "travel",
+        "landscape",
+        "street",
+        "vlog",
+        "food"
+      ],
+      "notes": "Kit lens. Slow power-zoom speed is silent for video.",
+      "sources": [
+        {
+          "title": "Fujifilm XC15-45",
+          "url": "https://fujifilm-x.com/global/products/lenses/xc15-45mmf35-56-ois-pz/",
+          "verified": true
+        },
+        {
+          "title": "Photography Blog review",
+          "url": "https://www.photographyblog.com/reviews/fujifilm_xc_15_45mm_f3_5_5_6_ois_pz_review",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "xc-35-f2",
+      "name": "XC35mm F2",
+      "maker": "Fujifilm",
+      "kind": "prime",
+      "focalRange": [
+        35,
+        35
+      ],
+      "maxAperture": [
+        {
+          "focal": 35,
+          "f": 2
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "apertureRing": false,
+      "cropFactor": 1.5,
+      "weightG": 130,
+      "jpegCorrections": "yes",
+      "goodFor": [
+        "portrait",
+        "street",
+        "food",
+        "family"
+      ],
+      "sources": [
+        {
+          "title": "Fujifilm XC35mm F2",
+          "url": "https://fujifilm-x.com/global/products/lenses/xc35mmf2/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "xf-27-f28-r-wr",
+      "name": "XF27mm F2.8 R WR",
+      "maker": "Fujifilm",
+      "kind": "pancake",
+      "focalRange": [
+        27,
+        27
+      ],
+      "maxAperture": [
+        {
+          "focal": 27,
+          "f": 2.8
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "apertureRing": true,
+      "cropFactor": 1.5,
+      "weightG": 84,
+      "jpegCorrections": "yes",
+      "goodFor": [
+        "street",
+        "travel",
+        "family"
+      ],
+      "sources": [
+        {
+          "title": "Fujifilm XF27mm F2.8 R WR",
+          "url": "https://fujifilm-x.com/global/products/lenses/xf27mmf28-r-wr/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "xf-23-f28-r-wr",
+      "name": "XF23mm F2.8 R WR",
+      "maker": "Fujifilm",
+      "kind": "pancake",
+      "focalRange": [
+        23,
+        23
+      ],
+      "maxAperture": [
+        {
+          "focal": 23,
+          "f": 2.8
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "apertureRing": true,
+      "cropFactor": 1.5,
+      "weightG": 90,
+      "minFocusCm": 20,
+      "jpegCorrections": "yes",
+      "goodFor": [
+        "street",
+        "travel",
+        "interiors",
+        "vlog"
+      ],
+      "sources": [
+        {
+          "title": "Fujifilm XF23mm F2.8 R WR",
+          "url": "https://fujifilm-x.com/global/products/lenses/xf23mmf28-r-wr/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "xf-23-f2-r-wr",
+      "name": "XF23mm F2 R WR",
+      "maker": "Fujifilm",
+      "kind": "prime",
+      "focalRange": [
+        23,
+        23
+      ],
+      "maxAperture": [
+        {
+          "focal": 23,
+          "f": 2
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "apertureRing": true,
+      "cropFactor": 1.5,
+      "weightG": 180,
+      "jpegCorrections": "yes",
+      "goodFor": [
+        "street",
+        "travel",
+        "night-city",
+        "events"
+      ],
+      "sources": [
+        {
+          "title": "Fujifilm XF23mm F2 R WR",
+          "url": "https://fujifilm-x.com/global/products/lenses/xf23mmf2-r-wr/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "xf-16-50-f28-48",
+      "name": "XF16-50mm F2.8-4.8 R LM WR",
+      "maker": "Fujifilm",
+      "kind": "zoom",
+      "focalRange": [
+        16,
+        50
+      ],
+      "maxAperture": [
+        {
+          "focal": 16,
+          "f": 2.8
+        },
+        {
+          "focal": 50,
+          "f": 4.8
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "apertureRing": true,
+      "cropFactor": 1.5,
+      "weightG": 240,
+      "minFocusCm": 24,
+      "jpegCorrections": "yes",
+      "goodFor": [
+        "travel",
+        "landscape",
+        "vlog",
+        "street"
+      ],
+      "sources": [
+        {
+          "title": "Fujifilm XF16-50mm F2.8-4.8 R LM WR",
+          "url": "https://fujifilm-x.com/global/products/lenses/xf16-50mmf28-48-r-lm-wr/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "xf-16-80-f4-ois",
+      "name": "XF16-80mm F4 R OIS WR",
+      "maker": "Fujifilm",
+      "kind": "zoom",
+      "focalRange": [
+        16,
+        80
+      ],
+      "maxAperture": [
+        {
+          "focal": 16,
+          "f": 4
+        },
+        {
+          "focal": 80,
+          "f": 4
+        }
+      ],
+      "stabilized": true,
+      "oisStops": 6.0,
+      "autofocus": true,
+      "contacts": true,
+      "apertureRing": true,
+      "cropFactor": 1.5,
+      "weightG": 440,
+      "minFocusCm": 35,
+      "jpegCorrections": "yes",
+      "goodFor": [
+        "travel",
+        "cinematic",
+        "landscape",
+        "vlog"
+      ],
+      "sources": [
+        {
+          "title": "Fujifilm XF16-80mm F4 R OIS WR",
+          "url": "https://fujifilm-x.com/global/products/lenses/xf16-80mmf4-r-ois-wr/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "xc-50-230-ois-ii",
+      "name": "XC50-230mm F4.5-6.7 OIS II",
+      "maker": "Fujifilm",
+      "kind": "zoom",
+      "focalRange": [
+        50,
+        230
+      ],
+      "maxAperture": [
+        {
+          "focal": 50,
+          "f": 4.5
+        },
+        {
+          "focal": 230,
+          "f": 6.7
+        }
+      ],
+      "stabilized": true,
+      "oisStops": 3.5,
+      "autofocus": true,
+      "contacts": true,
+      "apertureRing": false,
+      "cropFactor": 1.5,
+      "jpegCorrections": "yes",
+      "goodFor": [
+        "sports",
+        "birds",
+        "pets",
+        "vehicles"
+      ],
+      "sources": [
+        {
+          "title": "Fujifilm XC50-230mm OIS II",
+          "url": "https://fujifilm-x.com/global/products/lenses/xc50-230mmf45-67-ois-ii/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "sigma-18-50-f28",
+      "name": "Sigma 18-50mm F2.8 DC DN | C",
+      "maker": "Sigma",
+      "kind": "zoom",
+      "focalRange": [
+        18,
+        50
+      ],
+      "maxAperture": [
+        {
+          "focal": 18,
+          "f": 2.8
+        },
+        {
+          "focal": 50,
+          "f": 2.8
+        }
+      ],
+      "minAperture": 22,
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "apertureRing": false,
+      "cropFactor": 1.5,
+      "weightG": 285,
+      "minFocusCm": 12.1,
+      "sweetSpot": 5.6,
+      "jpegCorrections": "unknown",
+      "goodFor": [
+        "travel",
+        "street",
+        "night-city",
+        "events",
+        "food",
+        "vlog"
+      ],
+      "notes": "The forum favourite as a one-lens kit. Edges soft at f/2.8; sharpest f/5.6–f/8.",
+      "sources": [
+        {
+          "title": "Sigma 18-50 specifications",
+          "url": "https://www.sigma-global.com/en/lenses/c021_18_50_28/specification.html",
+          "verified": true
+        },
+        {
+          "title": "Photography Blog, sharpness",
+          "url": "https://www.photographyblog.com/reviews/sigma_18_50mm_f2_8_dc_dn_review/sharpness_4",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "sigma-10-18-f28",
+      "name": "Sigma 10-18mm F2.8 DC DN | C",
+      "maker": "Sigma",
+      "kind": "zoom",
+      "focalRange": [
+        10,
+        18
+      ],
+      "maxAperture": [
+        {
+          "focal": 10,
+          "f": 2.8
+        },
+        {
+          "focal": 18,
+          "f": 2.8
+        }
+      ],
+      "minAperture": 22,
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "apertureRing": false,
+      "cropFactor": 1.5,
+      "weightG": 250,
+      "minFocusCm": 11.6,
+      "jpegCorrections": "unknown",
+      "goodFor": [
+        "architecture",
+        "interiors",
+        "night-sky",
+        "vlog",
+        "landscape"
+      ],
+      "sources": [
+        {
+          "title": "Sigma 10-18 specifications",
+          "url": "https://www.sigma-global.com/en/lenses/c023_10_18_28/specification.html",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "viltrox-25-f17-air",
+      "name": "Viltrox AF 25mm F1.7 Air",
+      "maker": "Viltrox",
+      "kind": "prime",
+      "focalRange": [
+        25,
+        25
+      ],
+      "maxAperture": [
+        {
+          "focal": 25,
+          "f": 1.7
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "cropFactor": 1.5,
+      "weightG": 170,
+      "minFocusCm": 30,
+      "jpegCorrections": "unknown",
+      "goodFor": [
+        "street",
+        "night-city",
+        "events",
+        "food"
+      ],
+      "sources": [
+        {
+          "title": "Wex, Viltrox 25mm F1.7 Air",
+          "url": "https://www.wexphotovideo.com/viltrox-af-25mm-f1-7-air-aps-c-lens-for-fujifilm-x-3236716/",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "viltrox-35-f17-air",
+      "name": "Viltrox AF 35mm F1.7 Air",
+      "maker": "Viltrox",
+      "kind": "prime",
+      "focalRange": [
+        35,
+        35
+      ],
+      "maxAperture": [
+        {
+          "focal": 35,
+          "f": 1.7
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "cropFactor": 1.5,
+      "weightG": 170,
+      "minFocusCm": 33,
+      "jpegCorrections": "unknown",
+      "goodFor": [
+        "portrait",
+        "street",
+        "family",
+        "night-city"
+      ],
+      "sources": [
+        {
+          "title": "PetaPixel, Viltrox 35mm F1.7 Air",
+          "url": "https://petapixel.com/pixelmeter/viltrox-af-35mm-f1-7-air/",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "viltrox-56-f17",
+      "name": "Viltrox AF 56mm F1.7",
+      "maker": "Viltrox",
+      "kind": "prime",
+      "focalRange": [
+        56,
+        56
+      ],
+      "maxAperture": [
+        {
+          "focal": 56,
+          "f": 1.7
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "cropFactor": 1.5,
+      "weightG": 171,
+      "minFocusCm": 55,
+      "jpegCorrections": "unknown",
+      "goodFor": [
+        "portrait",
+        "events",
+        "concert"
+      ],
+      "sources": [
+        {
+          "title": "Adorama, Viltrox 56mm F1.7",
+          "url": "https://www.adorama.com/vt56f17fjx.html",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "ttartisan-af-27-f28",
+      "name": "TTArtisan AF 27mm F2.8",
+      "maker": "TTArtisan",
+      "kind": "pancake",
+      "focalRange": [
+        27,
+        27
+      ],
+      "maxAperture": [
+        {
+          "focal": 27,
+          "f": 2.8
+        }
+      ],
+      "minAperture": 16,
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "cropFactor": 1.5,
+      "weightG": 88,
+      "minFocusCm": 35,
+      "jpegCorrections": "unknown",
+      "goodFor": [
+        "street",
+        "travel"
+      ],
+      "sources": [
+        {
+          "title": "Adorama, TTArtisan AF 27mm F2.8",
+          "url": "https://www.adorama.com/ttaf2728xb.html",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "manual-lens",
+      "name": "Manual lens (no contacts)",
+      "maker": "Any",
+      "kind": "manual",
+      "focalRange": [
+        7,
+        300
+      ],
+      "maxAperture": [],
+      "stabilized": false,
+      "autofocus": false,
+      "contacts": false,
+      "cropFactor": 1.5,
+      "jpegCorrections": "no",
+      "notes": "Turn on Shoot Without Lens, set the real focal length in Mount Adaptor Setting (up to 6 lenses), focus with Focus Peak or Digital Split Image.",
+      "sources": [
+        {
+          "title": "X-M5 manual, AF/MF Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/af_mf_setting/",
+          "verified": true
+        },
+        {
+          "title": "X-M5 manual, Image Quality Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/image_quality_setting/",
+          "verified": true
+        },
+        {
+          "title": "X-M5 manual, Button/Dial Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_setup/button-dial_setting/",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "filmSimulations": [
+    {
+      "id": "provia",
+      "name": "PROVIA / Standard",
+      "kind": "color",
+      "filter": "none",
+      "character": "Neutral, true to life",
+      "attributes": {
+        "vividness": 3,
+        "warmth": 0,
+        "contrast": 3,
+        "skin": 3
+      }
+    },
+    {
+      "id": "velvia",
+      "name": "Velvia / Vivid",
+      "kind": "color",
+      "filter": "none",
+      "character": "Saturated, punchy skies and greens",
+      "attributes": {
+        "vividness": 5,
+        "warmth": 0,
+        "contrast": 4,
+        "skin": 1
+      }
+    },
+    {
+      "id": "astia",
+      "name": "ASTIA / Soft",
+      "kind": "color",
+      "filter": "none",
+      "character": "Soft contrast, flattering skin",
+      "attributes": {
+        "vividness": 3,
+        "warmth": 0,
+        "contrast": 2,
+        "skin": 4
+      }
+    },
+    {
+      "id": "classic-chrome",
+      "name": "CLASSIC CHROME",
+      "kind": "color",
+      "filter": "none",
+      "character": "Muted color, documentary tone",
+      "attributes": {
+        "vividness": 2,
+        "warmth": 0,
+        "contrast": 3,
+        "skin": 3
+      }
+    },
+    {
+      "id": "reala-ace",
+      "name": "REALA ACE",
+      "kind": "color",
+      "filter": "none",
+      "character": "Faithful color with hard tonality",
+      "attributes": {
+        "vividness": 3,
+        "warmth": 0,
+        "contrast": 3,
+        "skin": 4
+      }
+    },
+    {
+      "id": "pro-neg-hi",
+      "name": "PRO Neg. Hi",
+      "kind": "color",
+      "filter": "none",
+      "character": "Portrait film, a bit more contrast",
+      "attributes": {
+        "vividness": 2,
+        "warmth": 0,
+        "contrast": 3,
+        "skin": 5
+      }
+    },
+    {
+      "id": "pro-neg-std",
+      "name": "PRO Neg. Std",
+      "kind": "color",
+      "filter": "none",
+      "character": "Portrait film, soft and low contrast",
+      "attributes": {
+        "vividness": 2,
+        "warmth": 0,
+        "contrast": 1,
+        "skin": 5
+      }
+    },
+    {
+      "id": "classic-neg",
+      "name": "CLASSIC Neg.",
+      "kind": "color",
+      "filter": "none",
+      "character": "Snapshot negative, cool shadows, hard tone",
+      "attributes": {
+        "vividness": 3,
+        "warmth": -1,
+        "contrast": 4,
+        "skin": 2
+      }
+    },
+    {
+      "id": "nostalgic-neg",
+      "name": "NOSTALGIC Neg.",
+      "kind": "color",
+      "filter": "none",
+      "character": "Amber highlights, 1970s print",
+      "attributes": {
+        "vividness": 3,
+        "warmth": 2,
+        "contrast": 3,
+        "skin": 3
+      }
+    },
+    {
+      "id": "eterna",
+      "name": "ETERNA / Cinema",
+      "kind": "color",
+      "filter": "none",
+      "character": "Flat, muted, cinematic",
+      "attributes": {
+        "vividness": 1,
+        "warmth": 0,
+        "contrast": 1,
+        "skin": 3
+      }
+    },
+    {
+      "id": "eterna-bleach-bypass",
+      "name": "ETERNA BLEACH BYPASS",
+      "kind": "color",
+      "filter": "none",
+      "character": "Low saturation, high contrast",
+      "attributes": {
+        "vividness": 1,
+        "warmth": 0,
+        "contrast": 5,
+        "skin": 1
+      }
+    },
+    {
+      "id": "acros",
+      "name": "ACROS",
+      "kind": "monochrome",
+      "filter": "none",
+      "character": "Fine-grain black and white",
+      "attributes": {
+        "contrast": 3
+      }
+    },
+    {
+      "id": "acros-ye",
+      "name": "ACROS + Ye Filter",
+      "kind": "monochrome",
+      "filter": "yellow",
+      "character": "Slightly darker skies",
+      "attributes": {
+        "contrast": 3
+      }
+    },
+    {
+      "id": "acros-r",
+      "name": "ACROS + R Filter",
+      "kind": "monochrome",
+      "filter": "red",
+      "character": "Dramatic dark skies",
+      "attributes": {
+        "contrast": 4
+      }
+    },
+    {
+      "id": "acros-g",
+      "name": "ACROS + G Filter",
+      "kind": "monochrome",
+      "filter": "green",
+      "character": "Smooth skin tones in B&W",
+      "attributes": {
+        "contrast": 3
+      }
+    },
+    {
+      "id": "monochrome",
+      "name": "MONOCHROME",
+      "kind": "monochrome",
+      "filter": "none",
+      "character": "Standard black and white",
+      "attributes": {
+        "contrast": 3
+      }
+    },
+    {
+      "id": "monochrome-ye",
+      "name": "MONOCHROME + Ye Filter",
+      "kind": "monochrome",
+      "filter": "yellow",
+      "character": "Slightly darker skies",
+      "attributes": {
+        "contrast": 3
+      }
+    },
+    {
+      "id": "monochrome-r",
+      "name": "MONOCHROME + R Filter",
+      "kind": "monochrome",
+      "filter": "red",
+      "character": "Dark skies",
+      "attributes": {
+        "contrast": 4
+      }
+    },
+    {
+      "id": "monochrome-g",
+      "name": "MONOCHROME + G Filter",
+      "kind": "monochrome",
+      "filter": "green",
+      "character": "Softer skin",
+      "attributes": {
+        "contrast": 3
+      }
+    },
+    {
+      "id": "sepia",
+      "name": "SEPIA",
+      "kind": "monochrome",
+      "filter": "sepia",
+      "character": "Warm brown monochrome",
+      "attributes": {
+        "contrast": 2
+      }
+    }
+  ],
+  "parameters": [
+    {
+      "id": "filmSimulation",
+      "name": "Film Simulation",
+      "help": "The base look. Everything else fine-tunes it.",
+      "group": "look",
+      "type": "enum",
+      "values": [
+        "provia",
+        "velvia",
+        "astia",
+        "classic-chrome",
+        "reala-ace",
+        "pro-neg-hi",
+        "pro-neg-std",
+        "classic-neg",
+        "nostalgic-neg",
+        "eterna",
+        "eterna-bleach-bypass",
+        "acros",
+        "acros-ye",
+        "acros-r",
+        "acros-g",
+        "monochrome",
+        "monochrome-ye",
+        "monochrome-r",
+        "monochrome-g",
+        "sepia"
+      ],
+      "default": "provia",
+      "level": "beginner",
+      "appliesTo": "both",
+      "transfer": "custom-slot",
+      "rangeVerified": true,
+      "ptp": {
+        "code": "0xD001",
+        "kind": "property",
+        "source": "libfuji",
+        "verified": false
+      }
+    },
+    {
+      "id": "monochromaticWarmCool",
+      "name": "Monochromatic Color: Warm–Cool",
+      "group": "look",
+      "type": "number",
+      "min": -18,
+      "max": 18,
+      "step": 1,
+      "default": 0,
+      "level": "pro",
+      "appliesTo": "photo",
+      "transfer": "custom-slot",
+      "rangeVerified": false
+    },
+    {
+      "id": "monochromaticMagentaGreen",
+      "name": "Monochromatic Color: Magenta–Green",
+      "group": "look",
+      "type": "number",
+      "min": -18,
+      "max": 18,
+      "step": 1,
+      "default": 0,
+      "level": "pro",
+      "appliesTo": "photo",
+      "transfer": "custom-slot",
+      "rangeVerified": false
+    },
+    {
+      "id": "grainRoughness",
+      "name": "Grain Effect",
+      "help": "Film-like texture. Off keeps night photos clean.",
+      "group": "detail",
+      "type": "enum",
+      "values": [
+        "off",
+        "weak",
+        "strong"
+      ],
+      "default": "off",
+      "level": "medium",
+      "appliesTo": "photo",
+      "transfer": "custom-slot",
+      "rangeVerified": true,
+      "ptp": {
+        "code": "0xD023",
+        "kind": "property",
+        "source": "libfuji",
+        "verified": false
+      }
+    },
+    {
+      "id": "grainSize",
+      "name": "Grain Size",
+      "group": "detail",
+      "type": "enum",
+      "values": [
+        "small",
+        "large"
+      ],
+      "default": "small",
+      "level": "pro",
+      "appliesTo": "photo",
+      "transfer": "custom-slot",
+      "rangeVerified": true
+    },
+    {
+      "id": "colorChromeEffect",
+      "name": "Color Chrome Effect",
+      "help": "Deeper tones in very saturated colors.",
+      "group": "color",
+      "type": "enum",
+      "values": [
+        "off",
+        "weak",
+        "strong"
+      ],
+      "default": "off",
+      "level": "medium",
+      "appliesTo": "photo",
+      "transfer": "custom-slot",
+      "rangeVerified": true
+    },
+    {
+      "id": "colorChromeFxBlue",
+      "name": "Color Chrome FX Blue",
+      "help": "Richer blue skies and water.",
+      "group": "color",
+      "type": "enum",
+      "values": [
+        "off",
+        "weak",
+        "strong"
+      ],
+      "default": "off",
+      "level": "pro",
+      "appliesTo": "photo",
+      "transfer": "custom-slot",
+      "rangeVerified": true
+    },
+    {
+      "id": "whiteBalance",
+      "name": "White Balance",
+      "group": "whiteBalance",
+      "type": "enum",
+      "values": [
+        "auto",
+        "whitePriority",
+        "ambiencePriority",
+        "custom1",
+        "custom2",
+        "custom3",
+        "colorTemperature",
+        "daylight",
+        "shade",
+        "fluorescent1",
+        "fluorescent2",
+        "fluorescent3",
+        "incandescent",
+        "underwater"
+      ],
+      "default": "auto",
+      "level": "medium",
+      "appliesTo": "both",
+      "transfer": "custom-slot",
+      "rangeVerified": true
+    },
+    {
+      "id": "whiteBalanceKelvin",
+      "name": "Color Temperature",
+      "group": "whiteBalance",
+      "type": "number",
+      "min": 2500,
+      "max": 10000,
+      "step": 10,
+      "default": 5500,
+      "level": "pro",
+      "appliesTo": "both",
+      "transfer": "custom-slot",
+      "rangeVerified": true,
+      "ptp": {
+        "code": "0xD017",
+        "kind": "property",
+        "source": "libfuji",
+        "verified": false
+      }
+    },
+    {
+      "id": "whiteBalanceShiftRed",
+      "name": "WB Shift Red",
+      "group": "whiteBalance",
+      "type": "number",
+      "min": -9,
+      "max": 9,
+      "step": 1,
+      "default": 0,
+      "level": "pro",
+      "appliesTo": "both",
+      "transfer": "custom-slot",
+      "rangeVerified": false,
+      "ptp": {
+        "code": "0xD00B",
+        "kind": "property",
+        "source": "libfuji",
+        "verified": false
+      }
+    },
+    {
+      "id": "whiteBalanceShiftBlue",
+      "name": "WB Shift Blue",
+      "group": "whiteBalance",
+      "type": "number",
+      "min": -9,
+      "max": 9,
+      "step": 1,
+      "default": 0,
+      "level": "pro",
+      "appliesTo": "both",
+      "transfer": "custom-slot",
+      "rangeVerified": false,
+      "ptp": {
+        "code": "0xD00C",
+        "kind": "property",
+        "source": "libfuji",
+        "verified": false
+      }
+    },
+    {
+      "id": "dynamicRange",
+      "name": "Dynamic Range",
+      "help": "Protects bright skies. Higher values need a higher minimum ISO.",
+      "group": "tone",
+      "type": "enum",
+      "values": [
+        "auto",
+        "dr100",
+        "dr200",
+        "dr400"
+      ],
+      "default": "dr100",
+      "level": "pro",
+      "appliesTo": "both",
+      "transfer": "custom-slot",
+      "rangeVerified": true,
+      "ptp": {
+        "code": "0xD007",
+        "kind": "property",
+        "source": "libfuji",
+        "verified": false
+      }
+    },
+    {
+      "id": "dRangePriority",
+      "name": "D Range Priority",
+      "group": "tone",
+      "type": "enum",
+      "values": [
+        "off",
+        "weak",
+        "strong",
+        "auto"
+      ],
+      "default": "off",
+      "level": "pro",
+      "appliesTo": "photo",
+      "transfer": "custom-slot",
+      "rangeVerified": true
+    },
+    {
+      "id": "highlight",
+      "name": "Highlight Tone",
+      "help": "Lower keeps bright areas soft, higher makes them punchy.",
+      "group": "tone",
+      "type": "number",
+      "min": -2,
+      "max": 4,
+      "step": 0.5,
+      "default": 0,
+      "level": "pro",
+      "appliesTo": "photo",
+      "transfer": "custom-slot",
+      "rangeVerified": true,
+      "ptp": {
+        "code": "0xD320",
+        "kind": "property",
+        "source": "libfuji",
+        "verified": false
+      }
+    },
+    {
+      "id": "shadow",
+      "name": "Shadow Tone",
+      "help": "Lower opens the shadows, higher makes them deeper.",
+      "group": "tone",
+      "type": "number",
+      "min": -2,
+      "max": 4,
+      "step": 0.5,
+      "default": 0,
+      "level": "pro",
+      "appliesTo": "photo",
+      "transfer": "custom-slot",
+      "rangeVerified": true,
+      "ptp": {
+        "code": "0xD321",
+        "kind": "property",
+        "source": "libfuji",
+        "verified": false
+      }
+    },
+    {
+      "id": "color",
+      "name": "Color",
+      "group": "color",
+      "type": "number",
+      "min": -4,
+      "max": 4,
+      "step": 1,
+      "default": 0,
+      "level": "pro",
+      "appliesTo": "both",
+      "transfer": "custom-slot",
+      "rangeVerified": true
+    },
+    {
+      "id": "sharpness",
+      "name": "Sharpness",
+      "group": "detail",
+      "type": "number",
+      "min": -4,
+      "max": 4,
+      "step": 1,
+      "default": 0,
+      "level": "pro",
+      "appliesTo": "both",
+      "transfer": "custom-slot",
+      "rangeVerified": true
+    },
+    {
+      "id": "highIsoNoiseReduction",
+      "name": "High ISO NR",
+      "help": "Higher is cleaner at night but loses fine detail.",
+      "group": "detail",
+      "type": "number",
+      "min": -4,
+      "max": 4,
+      "step": 1,
+      "default": 0,
+      "level": "pro",
+      "appliesTo": "both",
+      "transfer": "custom-slot",
+      "rangeVerified": true,
+      "ptp": {
+        "code": "0xD01C",
+        "kind": "property",
+        "source": "libfuji",
+        "verified": false
+      }
+    },
+    {
+      "id": "clarity",
+      "name": "Clarity",
+      "group": "detail",
+      "type": "number",
+      "min": -5,
+      "max": 5,
+      "step": 1,
+      "default": 0,
+      "level": "pro",
+      "appliesTo": "photo",
+      "transfer": "custom-slot",
+      "rangeVerified": true
+    },
+    {
+      "id": "exposureMode",
+      "name": "Exposure Mode",
+      "help": "Set by the dial on top of the camera.",
+      "group": "exposure",
+      "type": "enum",
+      "values": [
+        "auto",
+        "P",
+        "A",
+        "S",
+        "M"
+      ],
+      "level": "beginner",
+      "appliesTo": "both",
+      "transfer": "read-only",
+      "rangeVerified": false
+    },
+    {
+      "id": "aperture",
+      "name": "Aperture",
+      "help": "Smaller f-number: more light and blurrier background.",
+      "group": "exposure",
+      "type": "stops",
+      "level": "medium",
+      "appliesTo": "both",
+      "transfer": "remote",
+      "rangeVerified": false,
+      "ptp": {
+        "code": "0x902D",
+        "kind": "operation",
+        "source": "libfuji",
+        "verified": false
+      }
+    },
+    {
+      "id": "shutterSpeed",
+      "name": "Shutter Speed",
+      "help": "Faster freezes motion, slower lets in more light.",
+      "group": "exposure",
+      "type": "stops",
+      "level": "medium",
+      "appliesTo": "photo",
+      "transfer": "remote",
+      "rangeVerified": false,
+      "ptp": {
+        "code": "0x902C",
+        "kind": "operation",
+        "source": "libfuji",
+        "verified": false
+      }
+    },
+    {
+      "id": "iso",
+      "name": "ISO",
+      "help": "Higher brightens dark scenes and adds noise.",
+      "group": "exposure",
+      "type": "stops",
+      "level": "medium",
+      "appliesTo": "both",
+      "transfer": "remote",
+      "rangeVerified": true,
+      "ptp": {
+        "code": "0xD02A",
+        "kind": "property",
+        "source": "libfuji",
+        "verified": false
+      }
+    },
+    {
+      "id": "exposureCompensation",
+      "name": "Exposure Compensation",
+      "help": "Brighter or darker than the camera thinks.",
+      "group": "exposure",
+      "type": "number",
+      "min": -5,
+      "max": 5,
+      "step": 0.3333,
+      "default": 0,
+      "level": "beginner",
+      "appliesTo": "both",
+      "transfer": "remote",
+      "rangeVerified": false,
+      "ptp": {
+        "code": "0x902E",
+        "kind": "operation",
+        "source": "libfuji",
+        "verified": false
+      }
+    }
+  ],
+  "constraints": [
+    {
+      "id": "dr200-min-iso",
+      "severity": "error",
+      "if": {
+        "dynamicRange": {
+          "eq": "dr200"
+        }
+      },
+      "then": {
+        "iso.min": {
+          "gte": 320
+        }
+      },
+      "message": "DR200 needs a minimum ISO of 320.",
+      "source": {
+        "title": "X-M5 manual, Dynamic Range",
+        "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/image_quality_setting/index.html",
+        "verified": true
+      }
+    },
+    {
+      "id": "dr400-min-iso",
+      "severity": "error",
+      "if": {
+        "dynamicRange": {
+          "eq": "dr400"
+        }
+      },
+      "then": {
+        "iso.min": {
+          "gte": 640
+        }
+      },
+      "message": "DR400 needs a minimum ISO of 640.",
+      "source": {
+        "title": "X-M5 manual, Dynamic Range",
+        "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/image_quality_setting/index.html",
+        "verified": true
+      }
+    },
+    {
+      "id": "drp-overrides-tone",
+      "severity": "warning",
+      "if": {
+        "dRangePriority": {
+          "neq": "off"
+        }
+      },
+      "then": {
+        "highlight": {
+          "eq": 0
+        },
+        "shadow": {
+          "eq": 0
+        },
+        "dynamicRange": {
+          "eq": "auto"
+        }
+      },
+      "message": "With D Range Priority on, the camera sets Tone Curve and Dynamic Range by itself.",
+      "source": {
+        "title": "X-M5 manual, D Range Priority",
+        "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/image_quality_setting/index.html",
+        "verified": true
+      }
+    },
+    {
+      "id": "monochromatic-only-bw",
+      "severity": "error",
+      "if": {
+        "filmSimulation": {
+          "notIn": [
+            "acros",
+            "acros-ye",
+            "acros-r",
+            "acros-g",
+            "monochrome",
+            "monochrome-ye",
+            "monochrome-r",
+            "monochrome-g"
+          ]
+        }
+      },
+      "then": {
+        "monochromaticWarmCool": {
+          "in": [
+            0,
+            null
+          ]
+        },
+        "monochromaticMagentaGreen": {
+          "in": [
+            0,
+            null
+          ]
+        }
+      },
+      "message": "Monochromatic Color works only with ACROS and MONOCHROME."
+    },
+    {
+      "id": "kelvin-needs-mode",
+      "severity": "error",
+      "if": {
+        "whiteBalance": {
+          "neq": "colorTemperature"
+        }
+      },
+      "then": {
+        "whiteBalanceKelvin": {
+          "eq": null
+        }
+      },
+      "message": "Set a color temperature only when White Balance is Color Temperature."
+    },
+    {
+      "id": "grain-size-needs-grain",
+      "severity": "error",
+      "if": {
+        "grainRoughness": {
+          "neq": "off"
+        }
+      },
+      "then": {
+        "grainSize": {
+          "in": [
+            "small",
+            "large"
+          ]
+        }
+      },
+      "message": "Pick a grain size when grain is on."
+    },
+    {
+      "id": "iso-max-standard",
+      "severity": "warning",
+      "if": {
+        "iso.mode": {
+          "eq": "auto"
+        }
+      },
+      "then": {
+        "iso.max": {
+          "lte": 12800
+        }
+      },
+      "message": "Above ISO 12800 the camera uses extended ISO and loses quality."
+    },
+    {
+      "id": "clarity-slows",
+      "severity": "info",
+      "if": {
+        "clarity": {
+          "neq": 0
+        }
+      },
+      "then": {
+        "clarity": {
+          "eq": 0
+        }
+      },
+      "message": "Clarity makes each photo take longer to save. Not ideal for bursts."
+    },
+    {
+      "id": "night-grain",
+      "severity": "info",
+      "if": {
+        "iso.max": {
+          "gte": 3200
+        },
+        "grainRoughness": {
+          "eq": "strong"
+        }
+      },
+      "then": {
+        "grainRoughness": {
+          "neq": "strong"
+        }
+      },
+      "message": "Strong grain on top of high-ISO noise looks very rough. Try Grain off for night."
+    }
+  ],
+  "macros": [
+    {
+      "id": "warmth",
+      "name": "Warmth",
+      "help": "Cooler on the left, warmer on the right.",
+      "min": -3,
+      "max": 3,
+      "effects": [
+        {
+          "parameter": "whiteBalanceShiftRed",
+          "perStep": 1
+        },
+        {
+          "parameter": "whiteBalanceShiftBlue",
+          "perStep": -1
+        }
+      ]
+    },
+    {
+      "id": "vividness",
+      "name": "Vividness",
+      "help": "How strong the colors are.",
+      "min": -3,
+      "max": 3,
+      "effects": [
+        {
+          "parameter": "color",
+          "perStep": 1
+        },
+        {
+          "parameter": "colorChromeEffect",
+          "table": {
+            "-3": "off",
+            "-2": "off",
+            "-1": "off",
+            "0": "keep",
+            "1": "weak",
+            "2": "strong",
+            "3": "strong"
+          }
+        }
+      ]
+    },
+    {
+      "id": "contrast",
+      "name": "Contrast",
+      "help": "Soft and airy on the left, punchy on the right.",
+      "min": -3,
+      "max": 3,
+      "effects": [
+        {
+          "parameter": "highlight",
+          "perStep": 0.5
+        },
+        {
+          "parameter": "shadow",
+          "perStep": 0.5
+        }
+      ]
+    },
+    {
+      "id": "texture",
+      "name": "Texture",
+      "help": "Clean on the left, film grain on the right.",
+      "min": 0,
+      "max": 3,
+      "effects": [
+        {
+          "parameter": "grainRoughness",
+          "table": {
+            "0": "off",
+            "1": "weak",
+            "2": "strong",
+            "3": "strong"
+          }
+        },
+        {
+          "parameter": "grainSize",
+          "table": {
+            "0": "small",
+            "1": "small",
+            "2": "small",
+            "3": "large"
+          }
+        }
+      ]
+    }
+  ],
+  "recipes": [
+    {
+      "id": "postcard-blue",
+      "name": "Postcard Blue",
+      "summary": "Deep skies and saturated greens for sunny landscapes.",
+      "origin": {
+        "kind": "original",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "filmSimulation": "velvia",
+        "grainRoughness": "off",
+        "colorChromeEffect": "strong",
+        "colorChromeFxBlue": "strong",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": -1,
+        "dynamicRange": "dr200",
+        "dRangePriority": "off",
+        "highlight": 0,
+        "shadow": 0.5,
+        "color": 3,
+        "sharpness": 1,
+        "highIsoNoiseReduction": -2,
+        "clarity": 2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200,
+          "minShutter": "1/125"
+        },
+        "exposureCompensation": [
+          -0.3333,
+          0
+        ]
+      },
+      "attributes": {
+        "vividness": 5,
+        "warmth": 0,
+        "contrast": 4,
+        "skin": 1,
+        "lowLight": 1,
+        "grain": 0
+      },
+      "tags": {
+        "light": [
+          "sun"
+        ],
+        "subject": [
+          "landscape",
+          "travel",
+          "architecture"
+        ],
+        "mood": [
+          "vivid",
+          "cool"
+        ]
+      },
+      "situations": [
+        "sunny-landscape"
+      ]
+    },
+    {
+      "id": "overcast-pop",
+      "name": "Overcast Pop",
+      "summary": "Brings color back on a gray day without blowing the sky.",
+      "origin": {
+        "kind": "original",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "filmSimulation": "velvia",
+        "grainRoughness": "weak",
+        "grainSize": "small",
+        "colorChromeEffect": "strong",
+        "colorChromeFxBlue": "off",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 2,
+        "whiteBalanceShiftBlue": -2,
+        "dynamicRange": "dr400",
+        "dRangePriority": "off",
+        "highlight": -1.5,
+        "shadow": 0.5,
+        "color": 3,
+        "sharpness": 0,
+        "highIsoNoiseReduction": -2,
+        "clarity": 2,
+        "iso": {
+          "mode": "auto",
+          "min": 640,
+          "max": 6400,
+          "minShutter": "1/60"
+        },
+        "exposureCompensation": [
+          0.3333,
+          0.6667
+        ]
+      },
+      "attributes": {
+        "vividness": 4,
+        "warmth": 1,
+        "contrast": 3,
+        "skin": 2,
+        "lowLight": 2,
+        "grain": 1
+      },
+      "tags": {
+        "light": [
+          "overcast",
+          "rain"
+        ],
+        "subject": [
+          "landscape",
+          "travel",
+          "street"
+        ],
+        "mood": [
+          "vivid",
+          "warm"
+        ]
+      },
+      "situations": [
+        "overcast-landscape"
+      ]
+    },
+    {
+      "id": "everyday-reala",
+      "name": "Everyday Reala",
+      "summary": "Honest color that works almost anywhere. A safe default.",
+      "origin": {
+        "kind": "original",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "filmSimulation": "reala-ace",
+        "grainRoughness": "off",
+        "colorChromeEffect": "weak",
+        "colorChromeFxBlue": "weak",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "dynamicRange": "auto",
+        "dRangePriority": "off",
+        "highlight": 0,
+        "shadow": 0,
+        "color": 1,
+        "sharpness": 0,
+        "highIsoNoiseReduction": -1,
+        "clarity": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400,
+          "minShutter": "1/60"
+        },
+        "exposureCompensation": [
+          0,
+          0
+        ]
+      },
+      "attributes": {
+        "vividness": 3,
+        "warmth": 0,
+        "contrast": 3,
+        "skin": 4,
+        "lowLight": 3,
+        "grain": 0
+      },
+      "tags": {
+        "light": [
+          "sun",
+          "overcast",
+          "indoor"
+        ],
+        "subject": [
+          "travel",
+          "portrait",
+          "street",
+          "food"
+        ],
+        "mood": [
+          "natural",
+          "clean"
+        ]
+      }
+    },
+    {
+      "id": "soft-skin-daylight",
+      "name": "Soft Skin Daylight",
+      "summary": "Gentle contrast and warm skin for people in daylight.",
+      "origin": {
+        "kind": "original",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "filmSimulation": "pro-neg-hi",
+        "grainRoughness": "off",
+        "colorChromeEffect": "weak",
+        "colorChromeFxBlue": "off",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -1,
+        "dynamicRange": "dr200",
+        "dRangePriority": "off",
+        "highlight": -1,
+        "shadow": -0.5,
+        "color": 1,
+        "sharpness": -1,
+        "highIsoNoiseReduction": -1,
+        "clarity": -2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 6400,
+          "minShutter": "1/125"
+        },
+        "exposureCompensation": [
+          0.3333,
+          0.3333
+        ]
+      },
+      "attributes": {
+        "vividness": 2,
+        "warmth": 1,
+        "contrast": 2,
+        "skin": 5,
+        "lowLight": 2,
+        "grain": 0
+      },
+      "tags": {
+        "light": [
+          "sun",
+          "overcast",
+          "golden"
+        ],
+        "subject": [
+          "portrait"
+        ],
+        "mood": [
+          "natural",
+          "warm"
+        ]
+      },
+      "situations": [
+        "portrait-blur"
+      ]
+    },
+    {
+      "id": "golden-print",
+      "name": "Golden Print",
+      "summary": "Amber highlights for late afternoon and golden hour.",
+      "origin": {
+        "kind": "original",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "filmSimulation": "nostalgic-neg",
+        "grainRoughness": "weak",
+        "grainSize": "small",
+        "colorChromeEffect": "strong",
+        "colorChromeFxBlue": "weak",
+        "whiteBalance": "daylight",
+        "whiteBalanceShiftRed": 2,
+        "whiteBalanceShiftBlue": -3,
+        "dynamicRange": "dr400",
+        "dRangePriority": "off",
+        "highlight": -1,
+        "shadow": 1,
+        "color": 2,
+        "sharpness": -1,
+        "highIsoNoiseReduction": -3,
+        "clarity": -1,
+        "iso": {
+          "mode": "auto",
+          "min": 640,
+          "max": 6400,
+          "minShutter": "1/60"
+        },
+        "exposureCompensation": [
+          -0.3333,
+          0
+        ]
+      },
+      "attributes": {
+        "vividness": 4,
+        "warmth": 2,
+        "contrast": 3,
+        "skin": 3,
+        "lowLight": 2,
+        "grain": 1
+      },
+      "tags": {
+        "light": [
+          "golden",
+          "sun"
+        ],
+        "subject": [
+          "landscape",
+          "portrait",
+          "travel",
+          "street"
+        ],
+        "mood": [
+          "warm",
+          "film"
+        ]
+      },
+      "situations": [
+        "golden-hour"
+      ]
+    },
+    {
+      "id": "city-lights-clean",
+      "name": "City Lights Clean",
+      "summary": "Clean night city shots with cool shadows and no added grain.",
+      "origin": {
+        "kind": "original",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "filmSimulation": "classic-neg",
+        "grainRoughness": "off",
+        "colorChromeEffect": "weak",
+        "colorChromeFxBlue": "strong",
+        "whiteBalance": "colorTemperature",
+        "whiteBalanceKelvin": 4200,
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -2,
+        "dynamicRange": "dr200",
+        "dRangePriority": "off",
+        "highlight": 0,
+        "shadow": -0.5,
+        "color": 2,
+        "sharpness": 0,
+        "highIsoNoiseReduction": 0,
+        "clarity": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 6400,
+          "minShutter": "1/30"
+        },
+        "exposureCompensation": [
+          -0.3333,
+          0
+        ]
+      },
+      "attributes": {
+        "vividness": 3,
+        "warmth": -1,
+        "contrast": 3,
+        "skin": 2,
+        "lowLight": 5,
+        "grain": 0
+      },
+      "tags": {
+        "light": [
+          "night",
+          "blue-hour"
+        ],
+        "subject": [
+          "night-city",
+          "street",
+          "architecture"
+        ],
+        "mood": [
+          "cool",
+          "film",
+          "clean"
+        ]
+      },
+      "situations": [
+        "night-city-handheld",
+        "blue-hour-city"
+      ]
+    },
+    {
+      "id": "warm-interior",
+      "name": "Warm Interior",
+      "summary": "Keeps the cozy warmth of restaurants and homes without orange skin.",
+      "origin": {
+        "kind": "original",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "beginner",
+      "settings": {
+        "filmSimulation": "reala-ace",
+        "grainRoughness": "off",
+        "colorChromeEffect": "off",
+        "colorChromeFxBlue": "off",
+        "whiteBalance": "ambiencePriority",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 1,
+        "dynamicRange": "auto",
+        "dRangePriority": "off",
+        "highlight": -0.5,
+        "shadow": 0,
+        "color": 1,
+        "sharpness": -1,
+        "highIsoNoiseReduction": 0,
+        "clarity": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 160,
+          "max": 6400,
+          "minShutter": "1/60"
+        },
+        "exposureCompensation": [
+          0,
+          0.3333
+        ]
+      },
+      "attributes": {
+        "vividness": 2,
+        "warmth": 1,
+        "contrast": 2,
+        "skin": 4,
+        "lowLight": 4,
+        "grain": 0
+      },
+      "tags": {
+        "light": [
+          "indoor",
+          "night"
+        ],
+        "subject": [
+          "food",
+          "portrait",
+          "travel"
+        ],
+        "mood": [
+          "warm",
+          "natural"
+        ]
+      },
+      "situations": [
+        "indoor-people"
+      ]
+    },
+    {
+      "id": "street-chrome",
+      "name": "Street Chrome",
+      "summary": "Muted, contrasty documentary color for walking around town.",
+      "origin": {
+        "kind": "original",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "filmSimulation": "classic-chrome",
+        "grainRoughness": "weak",
+        "grainSize": "small",
+        "colorChromeEffect": "strong",
+        "colorChromeFxBlue": "weak",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 1,
+        "whiteBalanceShiftBlue": -1,
+        "dynamicRange": "dr400",
+        "dRangePriority": "off",
+        "highlight": 0.5,
+        "shadow": 1,
+        "color": 1,
+        "sharpness": 1,
+        "highIsoNoiseReduction": -2,
+        "clarity": 1,
+        "iso": {
+          "mode": "auto",
+          "min": 640,
+          "max": 6400,
+          "minShutter": "1/250"
+        },
+        "exposureCompensation": [
+          -0.3333,
+          0
+        ]
+      },
+      "attributes": {
+        "vividness": 2,
+        "warmth": 0,
+        "contrast": 4,
+        "skin": 3,
+        "lowLight": 2,
+        "grain": 1
+      },
+      "tags": {
+        "light": [
+          "sun",
+          "overcast"
+        ],
+        "subject": [
+          "street",
+          "architecture",
+          "travel"
+        ],
+        "mood": [
+          "muted",
+          "film"
+        ]
+      },
+      "situations": [
+        "moving-subject"
+      ]
+    },
+    {
+      "id": "bleach-drama",
+      "name": "Bleach Drama",
+      "summary": "Moody, silvery color for stormy skies and old stone.",
+      "origin": {
+        "kind": "original",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "pro",
+      "settings": {
+        "filmSimulation": "eterna-bleach-bypass",
+        "grainRoughness": "strong",
+        "grainSize": "small",
+        "colorChromeEffect": "off",
+        "colorChromeFxBlue": "weak",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": -1,
+        "whiteBalanceShiftBlue": 1,
+        "dynamicRange": "dr400",
+        "dRangePriority": "off",
+        "highlight": 0,
+        "shadow": 1.5,
+        "color": 2,
+        "sharpness": 1,
+        "highIsoNoiseReduction": -3,
+        "clarity": 3,
+        "iso": {
+          "mode": "auto",
+          "min": 640,
+          "max": 3200,
+          "minShutter": "1/125"
+        },
+        "exposureCompensation": [
+          -0.3333,
+          0
+        ]
+      },
+      "attributes": {
+        "vividness": 1,
+        "warmth": -1,
+        "contrast": 5,
+        "skin": 1,
+        "lowLight": 1,
+        "grain": 3
+      },
+      "tags": {
+        "light": [
+          "overcast",
+          "rain"
+        ],
+        "subject": [
+          "architecture",
+          "street",
+          "landscape"
+        ],
+        "mood": [
+          "moody",
+          "muted",
+          "cool"
+        ]
+      }
+    },
+    {
+      "id": "silver-street",
+      "name": "Silver Street",
+      "summary": "Punchy black and white with darker skies and real grain.",
+      "origin": {
+        "kind": "original",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "filmSimulation": "acros-ye",
+        "monochromaticWarmCool": 1,
+        "monochromaticMagentaGreen": 0,
+        "grainRoughness": "strong",
+        "grainSize": "small",
+        "colorChromeEffect": "off",
+        "colorChromeFxBlue": "off",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "dynamicRange": "dr200",
+        "dRangePriority": "off",
+        "highlight": 1,
+        "shadow": 2,
+        "color": 0,
+        "sharpness": 1,
+        "highIsoNoiseReduction": -2,
+        "clarity": 2,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 3200,
+          "minShutter": "1/250"
+        },
+        "exposureCompensation": [
+          0,
+          0
+        ]
+      },
+      "attributes": {
+        "vividness": 0,
+        "warmth": 0,
+        "contrast": 5,
+        "skin": 2,
+        "lowLight": 2,
+        "grain": 4
+      },
+      "tags": {
+        "light": [
+          "sun",
+          "overcast",
+          "rain"
+        ],
+        "subject": [
+          "street",
+          "architecture"
+        ],
+        "mood": [
+          "bw",
+          "moody",
+          "film"
+        ]
+      }
+    },
+    {
+      "id": "gentle-mono",
+      "name": "Gentle Mono",
+      "summary": "Soft black and white that flatters faces.",
+      "origin": {
+        "kind": "original",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "filmSimulation": "acros-g",
+        "monochromaticWarmCool": 2,
+        "monochromaticMagentaGreen": 0,
+        "grainRoughness": "weak",
+        "grainSize": "small",
+        "colorChromeEffect": "off",
+        "colorChromeFxBlue": "off",
+        "whiteBalance": "auto",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 0,
+        "dynamicRange": "dr200",
+        "dRangePriority": "off",
+        "highlight": -1,
+        "shadow": 0.5,
+        "color": 0,
+        "sharpness": 0,
+        "highIsoNoiseReduction": -1,
+        "clarity": -1,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 6400,
+          "minShutter": "1/125"
+        },
+        "exposureCompensation": [
+          0.3333,
+          0.3333
+        ]
+      },
+      "attributes": {
+        "vividness": 0,
+        "warmth": 0,
+        "contrast": 2,
+        "skin": 5,
+        "lowLight": 3,
+        "grain": 1
+      },
+      "tags": {
+        "light": [
+          "overcast",
+          "indoor",
+          "sun"
+        ],
+        "subject": [
+          "portrait"
+        ],
+        "mood": [
+          "bw",
+          "clean"
+        ]
+      }
+    },
+    {
+      "id": "blue-hour-provia",
+      "name": "Blue Hour",
+      "summary": "Keeps the deep blue of dusk while city lights stay warm.",
+      "origin": {
+        "kind": "original",
+        "author": "byescaleira",
+        "license": "CC-BY-4.0"
+      },
+      "cameras": [
+        "x-m5"
+      ],
+      "level": "medium",
+      "settings": {
+        "filmSimulation": "provia",
+        "grainRoughness": "off",
+        "colorChromeEffect": "weak",
+        "colorChromeFxBlue": "strong",
+        "whiteBalance": "daylight",
+        "whiteBalanceShiftRed": 0,
+        "whiteBalanceShiftBlue": 1,
+        "dynamicRange": "dr200",
+        "dRangePriority": "off",
+        "highlight": -1,
+        "shadow": 0,
+        "color": 2,
+        "sharpness": 0,
+        "highIsoNoiseReduction": 0,
+        "clarity": 0,
+        "iso": {
+          "mode": "auto",
+          "min": 320,
+          "max": 6400,
+          "minShutter": "1/15"
+        },
+        "exposureCompensation": [
+          -0.6667,
+          -0.3333
+        ]
+      },
+      "attributes": {
+        "vividness": 4,
+        "warmth": -2,
+        "contrast": 3,
+        "skin": 1,
+        "lowLight": 4,
+        "grain": 0
+      },
+      "tags": {
+        "light": [
+          "blue-hour",
+          "night"
+        ],
+        "subject": [
+          "night-city",
+          "landscape",
+          "architecture"
+        ],
+        "mood": [
+          "cool",
+          "vivid",
+          "clean"
+        ]
+      },
+      "situations": [
+        "blue-hour-city"
+      ]
+    }
+  ],
+  "situations": [
+    {
+      "id": "sunny-landscape",
+      "name": "Sunny landscape",
+      "question": "Big view in bright sun?",
+      "genre": "landscape",
+      "level": "beginner",
+      "mode": "A",
+      "aperture": "f/8",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 3200,
+        "minShutter": "1/125"
+      },
+      "exposureCompensation": -0.3333,
+      "focal": "15mm",
+      "autofocus": {
+        "mode": "AF-S",
+        "area": "single",
+        "detection": "off"
+      },
+      "drive": "single",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "still",
+      "handheld": true,
+      "explain": "f/8 keeps everything sharp from front to back. A little darker protects the sky.",
+      "tips": [
+        "Keep the sun behind you or to the side.",
+        "Put the horizon on a third, not in the middle."
+      ],
+      "mistakes": [
+        "A tilted horizon: turn on the electronic level.",
+        "A white sky: dial −1/3 or −2/3."
+      ],
+      "recipes": [
+        "postcard-blue",
+        "everyday-reala",
+        "slide-vivid-hard-sun"
+      ],
+      "light": [
+        "hard-sun",
+        "light-cloud"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "Use these settings for better landscape photography",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/use-these-settings-for-better-landscape-photography/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "overcast-landscape",
+      "name": "Gray sky",
+      "question": "Cloudy and flat?",
+      "genre": "landscape",
+      "level": "beginner",
+      "mode": "A",
+      "aperture": "f/8",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 640,
+        "max": 6400,
+        "minShutter": "1/60"
+      },
+      "exposureCompensation": 0.3333,
+      "focal": "15–23mm",
+      "autofocus": {
+        "mode": "AF-S",
+        "area": "single",
+        "detection": "off"
+      },
+      "drive": "single",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "still",
+      "handheld": true,
+      "explain": "Gray light is soft, so we add color in the recipe and brighten a third of a stop.",
+      "tips": [
+        "Show less sky. Gray skies look empty.",
+        "Look for color: doors, signs, plants."
+      ],
+      "mistakes": [
+        "Too much grey sky in the frame: point lower and fill it with land."
+      ],
+      "recipes": [
+        "overcast-pop",
+        "bleach-drama",
+        "silver-street",
+        "nordic-clean-overcast"
+      ],
+      "light": [
+        "overcast"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "Use these settings for better landscape photography",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/use-these-settings-for-better-landscape-photography/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "portrait-blur",
+      "name": "Portrait",
+      "question": "A person, background soft?",
+      "genre": "portrait",
+      "level": "beginner",
+      "mode": "A",
+      "aperture": "widest",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 3200,
+        "minShutter": "1/125"
+      },
+      "exposureCompensation": 0.3333,
+      "focal": "45mm",
+      "autofocus": {
+        "mode": "AF-S",
+        "area": "single",
+        "detection": "face-eye"
+      },
+      "drive": "single",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "slow",
+      "handheld": true,
+      "explain": "Zoom all the way in and open the aperture. The farther the background, the softer it gets.",
+      "tips": [
+        "Head and shoulders: about 1.2 m away at 45 mm.",
+        "Move the person away from walls.",
+        "Focus on the eye closest to you."
+      ],
+      "mistakes": [
+        "Sharp nose, soft eyes: keep eye detection on.",
+        "Background too close: move the person away from the wall."
+      ],
+      "recipes": [
+        "soft-skin-daylight",
+        "gentle-mono",
+        "everyday-reala",
+        "portrait-soft-open-shade"
+      ],
+      "light": [
+        "open-shade",
+        "light-cloud",
+        "overcast"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "Shooting window light portraits",
+          "url": "https://www.fujifilm-x.com/en-gb/stories/shooting-window-light-portraits/",
+          "verified": true
+        },
+        {
+          "title": "Master face and eye detection AF",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/master-face-and-eye-detection-af/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "golden-hour",
+      "name": "Golden hour",
+      "question": "Low, warm sun?",
+      "genre": "landscape",
+      "level": "beginner",
+      "mode": "A",
+      "aperture": "f/5.6",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 640,
+        "max": 6400,
+        "minShutter": "1/60"
+      },
+      "exposureCompensation": -0.3333,
+      "focal": "any",
+      "autofocus": {
+        "mode": "AF-S",
+        "area": "single",
+        "detection": "face-eye"
+      },
+      "drive": "single",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "still",
+      "handheld": true,
+      "explain": "A bit darker keeps the glow rich instead of washed out.",
+      "tips": [
+        "Shoot toward the light for rim light on hair.",
+        "Golden hour lasts about 40 minutes. Start early."
+      ],
+      "mistakes": [
+        "Auto white balance cools the light: pick a warm recipe instead of fixing it later."
+      ],
+      "recipes": [
+        "golden-print",
+        "soft-skin-daylight",
+        "amber-print-golden-hour"
+      ],
+      "light": [
+        "golden-hour"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "Use these settings for better landscape photography",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/use-these-settings-for-better-landscape-photography/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "blue-hour-city",
+      "name": "Blue hour",
+      "question": "Just after sunset, lights coming on?",
+      "genre": "night-city",
+      "level": "medium",
+      "mode": "A",
+      "aperture": "widest",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 320,
+        "max": 6400,
+        "minShutter": "1/15"
+      },
+      "exposureCompensation": -0.6667,
+      "focal": "15mm",
+      "autofocus": {
+        "mode": "AF-S",
+        "area": "single",
+        "detection": "off"
+      },
+      "drive": "self-timer-2s",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "still",
+      "handheld": true,
+      "explain": "Wide and open lets in the most light. The stabilizer holds 1/15 s if you brace.",
+      "tips": [
+        "Lean on a wall and exhale before you press.",
+        "Use the 2 s self-timer to avoid shake."
+      ],
+      "mistakes": [
+        "Waiting too long: the blue lasts about 20 minutes after sunset."
+      ],
+      "recipes": [
+        "blue-hour-provia",
+        "city-lights-clean",
+        "clean-night-blue-hour"
+      ],
+      "light": [
+        "blue-hour"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "Mastering street photography at night",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/mastering-street-photography-at-night/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "night-city-handheld",
+      "name": "Night city",
+      "question": "Dark streets, no tripod?",
+      "genre": "night-city",
+      "level": "beginner",
+      "mode": "A",
+      "aperture": "widest",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 320,
+        "max": 6400,
+        "minShutter": "1/60"
+      },
+      "exposureCompensation": -0.3333,
+      "focal": "15mm",
+      "autofocus": {
+        "mode": "AF-S",
+        "area": "single",
+        "detection": "off"
+      },
+      "drive": "single",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "slow",
+      "handheld": true,
+      "explain": "Wide angle, open aperture and ISO up to 6400. 1/60 s keeps people walking by from blurring. A little darker keeps lights from burning out.",
+      "tips": [
+        "Stay at 15 mm: it lets in the most light.",
+        "Grain off and noise reduction 0 keep it clean."
+      ],
+      "mistakes": [
+        "Shutter too slow: the lens steadies the camera, not the people.",
+        "Exposing for the shadows burns out the signs."
+      ],
+      "recipes": [
+        "city-lights-clean",
+        "blue-hour-provia",
+        "clean-night-night-city",
+        "fine-grain-bw-night-city"
+      ],
+      "light": [
+        "night-city"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "Mastering street photography at night",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/mastering-street-photography-at-night/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "indoor-people",
+      "name": "Indoors",
+      "question": "Restaurant, museum or home?",
+      "genre": "family",
+      "level": "beginner",
+      "mode": "A",
+      "aperture": "widest",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 320,
+        "max": 6400,
+        "minShutter": "1/100"
+      },
+      "exposureCompensation": 0.3333,
+      "focal": "15mm",
+      "autofocus": {
+        "mode": "AF-S",
+        "area": "single",
+        "detection": "face-eye"
+      },
+      "drive": "single",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "slow",
+      "handheld": true,
+      "flash": "off",
+      "explain": "People move, so the shutter stays at 1/60 s or faster and ISO goes up instead.",
+      "tips": [
+        "Sit people facing a window.",
+        "Avoid the flash. Keep the warm light."
+      ],
+      "mistakes": [
+        "The built-in flash flattens faces: try window light first."
+      ],
+      "recipes": [
+        "warm-interior",
+        "everyday-reala",
+        "portrait-soft-indoor-warm"
+      ],
+      "light": [
+        "indoor-warm",
+        "window-light"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "Making great portraits at weddings",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/making-great-portraits-at-weddings/",
+          "verified": false
+        },
+        {
+          "title": "Master face and eye detection AF",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/master-face-and-eye-detection-af/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "moving-subject",
+      "name": "Moving subject",
+      "question": "Kids, pets, bikes, sports?",
+      "genre": "family",
+      "level": "medium",
+      "mode": "S",
+      "aperture": "auto",
+      "shutter": "1/500",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 6400
+      },
+      "exposureCompensation": 0,
+      "focal": "any",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "tracking",
+        "detection": "face-eye",
+        "afcPreset": 1
+      },
+      "drive": "CH",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "fast",
+      "handheld": true,
+      "explain": "1/500 s freezes most motion. The camera picks the aperture.",
+      "tips": [
+        "Use continuous focus (AF-C).",
+        "Shoot a short burst."
+      ],
+      "mistakes": [
+        "AF-S on a moving child: switch to AF-C.",
+        "One frame only: hold the button and pick the best."
+      ],
+      "recipes": [
+        "street-chrome",
+        "everyday-reala",
+        "everyday-neg-light-cloud"
+      ],
+      "light": [
+        "hard-sun",
+        "light-cloud",
+        "open-shade"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "Focus on the action",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/focus-on-the-action/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "long-exposure",
+      "name": "Long exposure",
+      "question": "On a tripod, want silky water or light trails?",
+      "genre": "night-city",
+      "level": "pro",
+      "mode": "M",
+      "aperture": "f/8",
+      "shutter": "2s",
+      "iso": {
+        "mode": "fixed",
+        "value": 160
+      },
+      "exposureCompensation": 0,
+      "focal": "15mm",
+      "autofocus": {
+        "mode": "MF",
+        "area": "single",
+        "detection": "off",
+        "manualAssist": "focus-peak"
+      },
+      "drive": "self-timer-2s",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "still",
+      "handheld": false,
+      "explain": "Lowest ISO and a slow shutter. The 2 s timer avoids touching the camera.",
+      "tips": [
+        "Turn the stabilizer off on a tripod.",
+        "Too bright? Close to f/11 or shorten the time."
+      ],
+      "mistakes": [
+        "Touching the camera: use the 2 s timer or the phone.",
+        "Long exposure noise reduction doubles the wait: turn it off for trails."
+      ],
+      "recipes": [
+        "blue-hour-provia",
+        "city-lights-clean",
+        "crisp-lines-night-city"
+      ],
+      "light": [
+        "night-city",
+        "blue-hour"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "Creating star trails with Fujifilm",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/creating-star-trails-with-fujifilm/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "sunset-silhouette",
+      "name": "Silhouette",
+      "question": "Person or tower against a bright sky?",
+      "genre": "landscape",
+      "level": "beginner",
+      "mode": "A",
+      "aperture": "f/8",
+      "shutter": "auto",
+      "iso": {
+        "mode": "fixed",
+        "value": 160
+      },
+      "exposureCompensation": -1,
+      "focal": "any",
+      "autofocus": {
+        "mode": "AF-S",
+        "area": "single",
+        "detection": "off"
+      },
+      "drive": "single",
+      "shutterType": "mechanical",
+      "metering": "spot",
+      "motion": "still",
+      "handheld": true,
+      "explain": "One stop darker turns the subject black against a colorful sky.",
+      "tips": [
+        "Keep a gap between the subject and other shapes."
+      ],
+      "mistakes": [
+        "Metering on the person: point at the bright sky, then recompose."
+      ],
+      "recipes": [
+        "golden-print",
+        "postcard-blue",
+        "teal-amber-backlight"
+      ],
+      "light": [
+        "golden-hour",
+        "backlight"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "Use these settings for better landscape photography",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/use-these-settings-for-better-landscape-photography/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "snow-scene",
+      "name": "Snow",
+      "question": "Bright snow everywhere?",
+      "genre": "weather",
+      "level": "beginner",
+      "mode": "A",
+      "aperture": "f/8",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 1600,
+        "minShutter": "1/250"
+      },
+      "exposureCompensation": 0.6666666666666666,
+      "focal": "15mm",
+      "autofocus": {
+        "mode": "AF-S",
+        "area": "single",
+        "detection": "off"
+      },
+      "drive": "single",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "still",
+      "handheld": true,
+      "explain": "The camera thinks snow is grey and darkens it. Brighten by 2/3 to keep it white.",
+      "tips": [
+        "Check the histogram: the peak should sit near the right edge, not touch it.",
+        "Keep spare batteries warm in a pocket."
+      ],
+      "mistakes": [
+        "Grey snow: add more exposure compensation.",
+        "Blue snow in shade: pick a warmer recipe."
+      ],
+      "recipes": [
+        "slide-natural-snow-sand",
+        "bright-airy-snow-sand",
+        "fine-grain-bw-snow-sand"
+      ],
+      "light": [
+        "snow-sand"
+      ],
+      "needsFieldTest": true
+    },
+    {
+      "id": "bright-beach",
+      "name": "Beach in sun",
+      "question": "White sand and bright sea?",
+      "genre": "weather",
+      "level": "beginner",
+      "mode": "A",
+      "aperture": "f/8",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 1600,
+        "minShutter": "1/250"
+      },
+      "exposureCompensation": 0.3333333333333333,
+      "focal": "15mm",
+      "autofocus": {
+        "mode": "AF-S",
+        "area": "single",
+        "detection": "off"
+      },
+      "drive": "single",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "still",
+      "handheld": true,
+      "explain": "Sand and water fool the meter too. A third brighter keeps skin and sand true.",
+      "tips": [
+        "Shoot with the sun at your side for texture in the waves.",
+        "Shade the screen with your hand: the X-M5 has no viewfinder."
+      ],
+      "mistakes": [
+        "Squinting at the screen and missing focus: raise screen brightness for the day."
+      ],
+      "recipes": [
+        "slide-vivid-snow-sand",
+        "true-color-snow-sand",
+        "tropical-pop-hard-sun"
+      ],
+      "light": [
+        "snow-sand",
+        "hard-sun"
+      ],
+      "needsFieldTest": true
+    },
+    {
+      "id": "misty-morning",
+      "name": "Mist and fog",
+      "question": "Soft fog over the view?",
+      "genre": "weather",
+      "level": "medium",
+      "mode": "A",
+      "aperture": "f/5.6",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 3200,
+        "minShutter": "1/60"
+      },
+      "exposureCompensation": 0.3333333333333333,
+      "focal": "23mm",
+      "autofocus": {
+        "mode": "AF-S",
+        "area": "single",
+        "detection": "off"
+      },
+      "drive": "single",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "still",
+      "handheld": true,
+      "explain": "Fog is brighter than it looks to the camera. A little more light keeps it pale, and a mid aperture keeps layers sharp.",
+      "tips": [
+        "Look for a dark shape in front: a tree or a person gives fog depth."
+      ],
+      "mistakes": [
+        "Autofocus hunting in fog: focus on something with an edge."
+      ],
+      "recipes": [
+        "nordic-clean-rain-fog",
+        "fine-grain-bw-rain-fog",
+        "moody-dark-rain-fog"
+      ],
+      "light": [
+        "rain-fog"
+      ],
+      "needsFieldTest": true
+    },
+    {
+      "id": "rainy-street",
+      "name": "Rainy street",
+      "question": "Wet streets and umbrellas?",
+      "genre": "weather",
+      "level": "medium",
+      "mode": "A",
+      "aperture": "widest",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 320,
+        "max": 6400,
+        "minShutter": "1/125"
+      },
+      "exposureCompensation": -0.3333333333333333,
+      "focal": "23mm",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "zone",
+        "detection": "off"
+      },
+      "drive": "single",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "walking",
+      "handheld": true,
+      "explain": "Reflections double the light. Darken a little to keep them bright, and 1/125 s freezes people and drops.",
+      "tips": [
+        "Shoot low, near a puddle, for the reflection.",
+        "The X-M5 is not weather-sealed: use a bag or a shower cap."
+      ],
+      "mistakes": [
+        "A drop on the lens: wipe it before every frame."
+      ],
+      "recipes": [
+        "neon-noir-rain-fog",
+        "documentary-rain-fog",
+        "pushed-bw-rain-fog"
+      ],
+      "light": [
+        "rain-fog",
+        "night-city"
+      ],
+      "needsFieldTest": true
+    },
+    {
+      "id": "window-portrait",
+      "name": "Window portrait",
+      "question": "Someone by a window?",
+      "genre": "portrait",
+      "level": "beginner",
+      "mode": "A",
+      "aperture": "widest",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 3200,
+        "minShutter": "1/125"
+      },
+      "exposureCompensation": 0.3333333333333333,
+      "focal": "45mm",
+      "autofocus": {
+        "mode": "AF-S",
+        "area": "single",
+        "detection": "face-eye"
+      },
+      "drive": "single",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "slow",
+      "handheld": true,
+      "explain": "Side light from a window shapes the face. Zoom in, open up, and keep 1/125 s so a small move stays sharp.",
+      "tips": [
+        "Turn the face toward the window until both eyes catch light.",
+        "A white sheet on the other side fills the shadow."
+      ],
+      "mistakes": [
+        "Standing between the window and the person: you block the light."
+      ],
+      "recipes": [
+        "portrait-soft-window-light",
+        "portrait-warm-window-light",
+        "soft-silver-window-light"
+      ],
+      "light": [
+        "window-light"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "Shooting window light portraits",
+          "url": "https://www.fujifilm-x.com/en-gb/stories/shooting-window-light-portraits/",
+          "verified": true
+        },
+        {
+          "title": "Master face and eye detection AF",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/master-face-and-eye-detection-af/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "backlit-portrait",
+      "name": "Backlit portrait",
+      "question": "Sun behind the person?",
+      "genre": "portrait",
+      "level": "medium",
+      "mode": "A",
+      "aperture": "widest",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 3200,
+        "minShutter": "1/250"
+      },
+      "exposureCompensation": 0.6666666666666666,
+      "focal": "45mm",
+      "autofocus": {
+        "mode": "AF-S",
+        "area": "single",
+        "detection": "face-eye"
+      },
+      "drive": "single",
+      "shutterType": "mechanical",
+      "metering": "center",
+      "motion": "slow",
+      "handheld": true,
+      "explain": "The bright background darkens the face. Brighten by 2/3 and let the hair glow.",
+      "tips": [
+        "Hide the sun behind the head for a rim of light.",
+        "Fill flash helps when the face stays dark."
+      ],
+      "mistakes": [
+        "A silhouette by accident: add exposure compensation or use the fill flash."
+      ],
+      "recipes": [
+        "portrait-soft-backlight",
+        "pastel-airy-backlight",
+        "portrait-warm-backlight"
+      ],
+      "light": [
+        "backlight",
+        "golden-hour"
+      ],
+      "needsFieldTest": true
+    },
+    {
+      "id": "group-photo",
+      "name": "Group photo",
+      "question": "Everyone together, including you?",
+      "genre": "family",
+      "level": "beginner",
+      "mode": "A",
+      "aperture": "f/5.6",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 6400,
+        "minShutter": "1/125"
+      },
+      "exposureCompensation": 0,
+      "focal": "23mm",
+      "autofocus": {
+        "mode": "AF-S",
+        "area": "wide",
+        "detection": "face-eye"
+      },
+      "drive": "self-timer-10s",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "slow",
+      "handheld": false,
+      "explain": "f/5.6 keeps two rows sharp. The 10 s timer gives you time to join.",
+      "tips": [
+        "Put tall people at the back and the camera at eye level.",
+        "Take three: someone always blinks."
+      ],
+      "mistakes": [
+        "f/2 on a group: the back row goes soft."
+      ],
+      "recipes": [
+        "everyday-neg-light-cloud",
+        "true-color-open-shade",
+        "everyday-reala"
+      ],
+      "light": [
+        "open-shade",
+        "light-cloud",
+        "indoor-warm"
+      ],
+      "needsFieldTest": true
+    },
+    {
+      "id": "street-day",
+      "name": "Street by day",
+      "question": "Walking around town in daylight?",
+      "genre": "street",
+      "level": "medium",
+      "mode": "A",
+      "aperture": "f/8",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 3200,
+        "minShutter": "1/250"
+      },
+      "exposureCompensation": -0.3333333333333333,
+      "focal": "23mm",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "zone",
+        "detection": "off"
+      },
+      "drive": "single",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "walking",
+      "handheld": true,
+      "explain": "f/8 keeps most of the street sharp, so you can shoot fast. 1/250 s freezes people walking.",
+      "tips": [
+        "Find good light and wait for someone to walk into it.",
+        "Shoot from the hip with the tilting screen."
+      ],
+      "mistakes": [
+        "Missing the moment while changing settings: set it once, then shoot."
+      ],
+      "recipes": [
+        "documentary-hard-sun",
+        "street-chrome",
+        "fine-grain-bw-hard-sun",
+        "snapshot-90s-light-cloud"
+      ],
+      "light": [
+        "hard-sun",
+        "light-cloud",
+        "overcast"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "Mastering street photography at night",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/mastering-street-photography-at-night/",
+          "verified": true
+        },
+        {
+          "title": "Camera Lookout, X-M5 photography settings",
+          "url": "https://cameralookout.com/fujifilm-x-m5-photography-settings/",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "travel-landmark",
+      "name": "Landmark",
+      "question": "A famous building or view?",
+      "genre": "travel",
+      "level": "beginner",
+      "mode": "A",
+      "aperture": "f/8",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 3200,
+        "minShutter": "1/60"
+      },
+      "exposureCompensation": -0.3333333333333333,
+      "focal": "15mm",
+      "autofocus": {
+        "mode": "AF-S",
+        "area": "single",
+        "detection": "off"
+      },
+      "drive": "single",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "still",
+      "handheld": true,
+      "explain": "Wide and at f/8, the whole building is sharp. Turn on the grid to keep lines straight.",
+      "tips": [
+        "Step back and hold the camera level to avoid falling buildings.",
+        "Arrive early: fewer people, softer light."
+      ],
+      "mistakes": [
+        "Tilting the camera up: the building leans backward."
+      ],
+      "recipes": [
+        "mediterranean-stone-hard-sun",
+        "slide-natural-light-cloud",
+        "crisp-lines-hard-sun"
+      ],
+      "light": [
+        "hard-sun",
+        "light-cloud",
+        "golden-hour"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "Use these settings for better landscape photography",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/use-these-settings-for-better-landscape-photography/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "architecture-lines",
+      "name": "Architecture",
+      "question": "Lines, shapes and facades?",
+      "genre": "architecture",
+      "level": "medium",
+      "mode": "A",
+      "aperture": "f/8",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 3200,
+        "minShutter": "1/60"
+      },
+      "exposureCompensation": 0,
+      "focal": "15mm",
+      "autofocus": {
+        "mode": "AF-S",
+        "area": "single",
+        "detection": "off"
+      },
+      "drive": "single",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "still",
+      "handheld": true,
+      "explain": "Sharp from front to back, level and square. Overcast light shows texture without hard shadows.",
+      "tips": [
+        "Use the 9 or 24 grid and the electronic level.",
+        "Black and white with a red filter makes the sky dramatic."
+      ],
+      "mistakes": [
+        "Cropping later to straighten loses resolution: level it in the camera."
+      ],
+      "recipes": [
+        "crisp-lines-overcast",
+        "red-sky-bw-hard-sun",
+        "northern-slide-hard-sun"
+      ],
+      "light": [
+        "overcast",
+        "hard-sun",
+        "light-cloud"
+      ],
+      "needsFieldTest": true
+    },
+    {
+      "id": "interiors-low-light",
+      "name": "Church or museum",
+      "question": "A dim interior, no flash allowed?",
+      "genre": "interiors",
+      "level": "medium",
+      "mode": "A",
+      "aperture": "widest",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 320,
+        "max": 6400,
+        "minShutter": "1/15"
+      },
+      "exposureCompensation": 0,
+      "focal": "15mm",
+      "autofocus": {
+        "mode": "AF-S",
+        "area": "single",
+        "detection": "off"
+      },
+      "drive": "single",
+      "shutterType": "electronic",
+      "metering": "multi",
+      "motion": "still",
+      "handheld": true,
+      "flash": "off",
+      "explain": "Stay wide, open up and brace yourself. The electronic shutter is silent in quiet places.",
+      "tips": [
+        "Lean on a pillar and exhale before you press.",
+        "Stained glass is bright: darken a little to keep its color."
+      ],
+      "mistakes": [
+        "Flickering lights with the electronic shutter: switch back to mechanical if bands appear."
+      ],
+      "recipes": [
+        "true-color-indoor-warm",
+        "clean-night-indoor-warm",
+        "moody-dark-indoor-warm"
+      ],
+      "light": [
+        "indoor-warm"
+      ],
+      "needsFieldTest": true
+    },
+    {
+      "id": "neon-street",
+      "name": "Neon street",
+      "question": "Signs and colored lights at night?",
+      "genre": "night-city",
+      "level": "medium",
+      "mode": "A",
+      "aperture": "widest",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 320,
+        "max": 6400,
+        "minShutter": "1/60"
+      },
+      "exposureCompensation": -0.6666666666666666,
+      "focal": "23mm",
+      "autofocus": {
+        "mode": "AF-S",
+        "area": "single",
+        "detection": "off"
+      },
+      "drive": "single",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "slow",
+      "handheld": true,
+      "explain": "Neon is brighter than it looks. Darken by 2/3 and the colors stay rich instead of white.",
+      "tips": [
+        "Rain or a wet street doubles the color.",
+        "Frame a person under a sign."
+      ],
+      "mistakes": [
+        "Exposing for the dark street: the signs turn into white blobs."
+      ],
+      "recipes": [
+        "neon-noir-neon-night",
+        "tungsten-cine-neon-night",
+        "teal-amber-neon-night",
+        "clean-night-neon-night"
+      ],
+      "light": [
+        "neon-night"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "Mastering street photography at night",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/mastering-street-photography-at-night/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "travel-market",
+      "name": "Market",
+      "question": "A busy market or bazaar?",
+      "genre": "travel",
+      "level": "beginner",
+      "mode": "A",
+      "aperture": "f/4",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 320,
+        "max": 6400,
+        "minShutter": "1/125"
+      },
+      "exposureCompensation": 0,
+      "focal": "23mm",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "zone",
+        "detection": "off"
+      },
+      "drive": "single",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "walking",
+      "handheld": true,
+      "explain": "Mixed light and moving people: a mid aperture and 1/125 s keep faces and stalls sharp.",
+      "tips": [
+        "Ask before photographing people up close.",
+        "Get close to the colors: fruit, spices, fabric."
+      ],
+      "mistakes": [
+        "Shooting from far away: step in, details tell the story."
+      ],
+      "recipes": [
+        "snapshot-90s-overcast",
+        "documentary-open-shade",
+        "drugstore-warm-open-shade"
+      ],
+      "light": [
+        "open-shade",
+        "overcast",
+        "indoor-warm"
+      ],
+      "needsFieldTest": true
+    },
+    {
+      "id": "kids-playing",
+      "name": "Kids playing",
+      "question": "Children running around?",
+      "genre": "family",
+      "level": "beginner",
+      "mode": "A",
+      "aperture": "widest",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 320,
+        "max": 6400,
+        "minShutter": "1/500"
+      },
+      "exposureCompensation": 0,
+      "focal": "23mm",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "tracking",
+        "detection": "face-eye",
+        "afcPreset": 1
+      },
+      "drive": "CH",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "fast",
+      "handheld": true,
+      "explain": "Fast children need 1/500 s and continuous focus that follows their face.",
+      "tips": [
+        "Get down to their eye level.",
+        "Hold the button through the action and keep the best frame."
+      ],
+      "mistakes": [
+        "AF-S on a moving child: switch to AF-C.",
+        "Shooting from adult height."
+      ],
+      "recipes": [
+        "everyday-neg-light-cloud",
+        "portrait-soft-open-shade",
+        "drugstore-warm-light-cloud"
+      ],
+      "light": [
+        "light-cloud",
+        "open-shade",
+        "hard-sun"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "Focus on the action",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/focus-on-the-action/",
+          "verified": true
+        },
+        {
+          "title": "Quick Start Guide X-T50 (subject detection)",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/quick-start-guide-fujifilm-x-t50/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "pets-indoor",
+      "name": "Pet at home",
+      "question": "Your cat or dog inside?",
+      "genre": "pets",
+      "level": "beginner",
+      "mode": "A",
+      "aperture": "widest",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 320,
+        "max": 6400,
+        "minShutter": "1/250"
+      },
+      "exposureCompensation": 0,
+      "focal": "23mm",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "tracking",
+        "detection": "animal"
+      },
+      "drive": "CL",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "walking",
+      "handheld": true,
+      "flash": "off",
+      "explain": "Animal detection finds the eye. 1/250 s handles a turning head without raising ISO too far.",
+      "tips": [
+        "Use a toy above the camera to get their attention.",
+        "Window light beats the flash for fur."
+      ],
+      "mistakes": [
+        "Focus on the ear: try single point on the eye, then turn detection back on."
+      ],
+      "recipes": [
+        "everyday-neg-indoor-warm",
+        "portrait-warm-indoor-warm",
+        "true-color-indoor-warm"
+      ],
+      "light": [
+        "indoor-warm",
+        "window-light"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "Quick Start Guide X-T50 (subject detection)",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/quick-start-guide-fujifilm-x-t50/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "dog-running",
+      "name": "Dog running",
+      "question": "A dog running toward you?",
+      "genre": "pets",
+      "level": "medium",
+      "mode": "S",
+      "aperture": "auto",
+      "shutter": "1/1000",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 6400
+      },
+      "exposureCompensation": 0,
+      "focal": "45mm",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "tracking",
+        "detection": "animal",
+        "afcPreset": 3
+      },
+      "drive": "CH",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "fast",
+      "handheld": true,
+      "explain": "1/1000 s freezes legs and ears. Animal detection plus tracking keeps up with a dog coming at you.",
+      "tips": [
+        "Pre-focus on the spot where the dog will be.",
+        "Shoot a burst and keep the frame with paws off the ground."
+      ],
+      "mistakes": [
+        "Shutter priority in shade pushes ISO high: find the sun."
+      ],
+      "recipes": [
+        "true-color-light-cloud",
+        "everyday-neg-hard-sun",
+        "slide-natural-hard-sun"
+      ],
+      "light": [
+        "hard-sun",
+        "light-cloud"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "Focus on the action",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/focus-on-the-action/",
+          "verified": true
+        },
+        {
+          "title": "Quick Start Guide X-T50 (subject detection)",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/quick-start-guide-fujifilm-x-t50/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "sports-field",
+      "name": "Field sports",
+      "question": "A match or race outdoors?",
+      "genre": "sports",
+      "level": "medium",
+      "mode": "S",
+      "aperture": "auto",
+      "shutter": "1/1000",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 6400
+      },
+      "exposureCompensation": 0,
+      "focal": "45mm",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "zone",
+        "detection": "off",
+        "afcPreset": 2
+      },
+      "drive": "CH",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "fast",
+      "handheld": true,
+      "explain": "1/1000 s stops the action. Zone AF with the ignore-obstacles preset holds the player when others cross.",
+      "tips": [
+        "Pre-focus where the play will happen: AF-S on that spot, then wait.",
+        "The long kit end is short for sports: get close to the line."
+      ],
+      "mistakes": [
+        "Tracking sensitivity too high in a crowd: focus jumps between players."
+      ],
+      "recipes": [
+        "true-color-hard-sun",
+        "slide-natural-light-cloud",
+        "documentary-hard-sun"
+      ],
+      "light": [
+        "hard-sun",
+        "light-cloud",
+        "overcast"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "Focus on the action",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/focus-on-the-action/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "cycling-panning",
+      "name": "Panning",
+      "question": "A cyclist or car passing by, blurred background?",
+      "genre": "sports",
+      "level": "pro",
+      "mode": "S",
+      "aperture": "auto",
+      "shutter": "1/60",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 3200
+      },
+      "exposureCompensation": 0,
+      "focal": "23mm",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "tracking",
+        "detection": "off"
+      },
+      "drive": "CH",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "slow",
+      "handheld": true,
+      "explain": "Follow the subject with your whole body at 1/60 s: the subject stays sharp and the background streaks.",
+      "tips": [
+        "Start turning before it passes and keep turning after the shot.",
+        "Try 1/30 once 1/60 works."
+      ],
+      "mistakes": [
+        "Stopping the swing when you press: keep moving."
+      ],
+      "recipes": [
+        "documentary-light-cloud",
+        "daylight-cine-hard-sun",
+        "pushed-bw-hard-sun"
+      ],
+      "light": [
+        "hard-sun",
+        "light-cloud",
+        "overcast"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "Fujifilm X Stories, panning",
+          "url": "http://www.fujifilm-x.com/en-us/stories/intermediate-month-3-motion-12-panning/",
+          "verified": false
+        },
+        {
+          "title": "Focus on the action",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/focus-on-the-action/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "birds-perched",
+      "name": "Bird on a branch",
+      "question": "A bird sitting still?",
+      "genre": "birds",
+      "level": "medium",
+      "mode": "A",
+      "aperture": "widest",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 320,
+        "max": 6400,
+        "minShutter": "1/500"
+      },
+      "exposureCompensation": 0,
+      "focal": "45mm",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "single",
+        "detection": "bird"
+      },
+      "drive": "CL",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "fast",
+      "handheld": true,
+      "explain": "Bird detection finds the eye, and a small AF area avoids the branches. 1/500 s catches a sudden move.",
+      "tips": [
+        "A longer lens (XC50-230) helps a lot.",
+        "Approach slowly and stay low."
+      ],
+      "mistakes": [
+        "A wide AF area focuses on leaves in front."
+      ],
+      "recipes": [
+        "true-color-light-cloud",
+        "forest-deep-overcast",
+        "slide-natural-overcast"
+      ],
+      "light": [
+        "light-cloud",
+        "overcast",
+        "open-shade"
+      ],
+      "needsFieldTest": true,
+      "sources": [
+        {
+          "title": "Camera Lookout, X-S20 settings for wildlife and birds",
+          "url": "https://cameralookout.com/best-fujifilm-x-s20-settings-for-wildlife-and-birds/",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "birds-flight",
+      "name": "Bird in flight",
+      "question": "Birds flying overhead?",
+      "genre": "birds",
+      "level": "pro",
+      "mode": "S",
+      "aperture": "auto",
+      "shutter": "1/2000",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 6400
+      },
+      "exposureCompensation": 0.3333333333333333,
+      "focal": "45mm",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "zone",
+        "detection": "bird",
+        "afcPreset": 5
+      },
+      "drive": "CH",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "very-fast",
+      "handheld": true,
+      "explain": "1/2000 s freezes the wings. Mechanical shutter avoids bent wings from the electronic one.",
+      "tips": [
+        "Against the sky, add 1/3 so the bird is not a silhouette.",
+        "Track the bird before you press."
+      ],
+      "mistakes": [
+        "Electronic shutter on fast wings: they look bent."
+      ],
+      "recipes": [
+        "true-color-light-cloud",
+        "slide-natural-hard-sun",
+        "fine-grain-bw-light-cloud"
+      ],
+      "light": [
+        "light-cloud",
+        "hard-sun"
+      ],
+      "needsFieldTest": true,
+      "sources": [
+        {
+          "title": "Camera Lookout, X-S20 settings for wildlife and birds",
+          "url": "https://cameralookout.com/best-fujifilm-x-s20-settings-for-wildlife-and-birds/",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "motorsport",
+      "name": "Cars and bikes",
+      "question": "Cars or motorbikes racing past?",
+      "genre": "vehicles",
+      "level": "medium",
+      "mode": "S",
+      "aperture": "auto",
+      "shutter": "1/1000",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 6400
+      },
+      "exposureCompensation": 0,
+      "focal": "45mm",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "tracking",
+        "detection": "car",
+        "afcPreset": 3
+      },
+      "drive": "CH",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "fast",
+      "handheld": true,
+      "explain": "Car detection locks on the vehicle. 1/1000 s freezes it; switch to panning to show speed.",
+      "tips": [
+        "Change detection to motorcycle/bike for two wheels."
+      ],
+      "mistakes": [
+        "Frozen wheels look parked: try panning at 1/125."
+      ],
+      "recipes": [
+        "crisp-lines-hard-sun",
+        "teal-amber-hard-sun",
+        "daylight-cine-hard-sun"
+      ],
+      "light": [
+        "hard-sun",
+        "light-cloud"
+      ],
+      "needsFieldTest": true
+    },
+    {
+      "id": "plane-spotting",
+      "name": "Planes",
+      "question": "Planes taking off or flying over?",
+      "genre": "vehicles",
+      "level": "medium",
+      "mode": "S",
+      "aperture": "auto",
+      "shutter": "1/1000",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 3200
+      },
+      "exposureCompensation": 0.3333333333333333,
+      "focal": "45mm",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "zone",
+        "detection": "airplane"
+      },
+      "drive": "CH",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "fast",
+      "handheld": true,
+      "explain": "Airplane detection finds the plane against the sky. Add 1/3 so the sky does not darken it.",
+      "tips": [
+        "For propellers, slow to 1/250 so the blades blur."
+      ],
+      "mistakes": [
+        "Frozen propellers look broken: slow the shutter."
+      ],
+      "recipes": [
+        "slide-natural-hard-sun",
+        "northern-slide-light-cloud",
+        "crisp-lines-light-cloud"
+      ],
+      "light": [
+        "hard-sun",
+        "light-cloud"
+      ],
+      "needsFieldTest": true
+    },
+    {
+      "id": "concert-stage",
+      "name": "Concert",
+      "question": "A band on stage?",
+      "genre": "concert",
+      "level": "pro",
+      "mode": "M",
+      "aperture": "widest",
+      "shutter": "1/250",
+      "iso": {
+        "mode": "auto",
+        "min": 1600,
+        "max": 12800
+      },
+      "exposureCompensation": 0,
+      "focal": "45mm",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "zone",
+        "detection": "off"
+      },
+      "drive": "CH",
+      "shutterType": "mechanical",
+      "metering": "spot",
+      "motion": "walking",
+      "handheld": true,
+      "flash": "off",
+      "whiteBalanceHint": "Do not chase stage colors: record RAW + JPEG and fix later if needed.",
+      "explain": "Manual 1/250 s at the widest aperture, ISO floating. Spot metering on a face ignores the dark stage.",
+      "tips": [
+        "Shoot during the first three songs, when the light is best.",
+        "Wait for the moment the singer looks up."
+      ],
+      "mistakes": [
+        "Flash: it is banned and flattens the scene.",
+        "Face detection when the musician turns away."
+      ],
+      "recipes": [
+        "neon-noir-neon-night",
+        "pushed-bw-neon-night",
+        "tungsten-cine-neon-night"
+      ],
+      "light": [
+        "neon-night"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "How to photograph live music",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/how-to-photograph-live-music/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "event-indoor",
+      "name": "Party or wedding",
+      "question": "Indoor celebration, people moving?",
+      "genre": "events",
+      "level": "medium",
+      "mode": "A",
+      "aperture": "widest",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 320,
+        "max": 6400,
+        "minShutter": "1/100"
+      },
+      "exposureCompensation": 0,
+      "focal": "23mm",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "tracking",
+        "detection": "face-eye"
+      },
+      "drive": "CL",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "slow",
+      "handheld": true,
+      "flash": "off",
+      "explain": "Open aperture, 1/100 s and eye detection keep faces sharp in warm room light.",
+      "tips": [
+        "Stand near the light source, not behind the guests.",
+        "Shoot the hands, the rings, the details."
+      ],
+      "mistakes": [
+        "Shutter too slow for dancing: raise to 1/250."
+      ],
+      "recipes": [
+        "portrait-soft-indoor-warm",
+        "everyday-neg-indoor-warm",
+        "soft-silver-indoor-warm"
+      ],
+      "light": [
+        "indoor-warm"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "Making great portraits at weddings",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/making-great-portraits-at-weddings/",
+          "verified": false
+        },
+        {
+          "title": "Master face and eye detection AF",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/master-face-and-eye-detection-af/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "restaurant-dinner",
+      "name": "Dinner table",
+      "question": "Food at a restaurant at night?",
+      "genre": "food",
+      "level": "beginner",
+      "mode": "A",
+      "aperture": "widest",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 320,
+        "max": 6400,
+        "minShutter": "1/30"
+      },
+      "exposureCompensation": 0.3333333333333333,
+      "focal": "23mm",
+      "autofocus": {
+        "mode": "AF-S",
+        "area": "single",
+        "detection": "off"
+      },
+      "drive": "single",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "still",
+      "handheld": true,
+      "flash": "off",
+      "explain": "Open up and let the warm light in. A third brighter keeps the plate appetizing.",
+      "tips": [
+        "Shoot at 45° for most plates, from above for flat ones.",
+        "Move the candle closer, not the flash."
+      ],
+      "mistakes": [
+        "Flash at the table: harsh and rude."
+      ],
+      "recipes": [
+        "fresh-table-indoor-warm",
+        "drugstore-warm-indoor-warm",
+        "amber-print-indoor-warm"
+      ],
+      "light": [
+        "indoor-warm"
+      ],
+      "needsFieldTest": true,
+      "sources": [
+        {
+          "title": "Fujifilm US, food photos with the X-M5",
+          "url": "https://shopusa.fujifilm-x.com/discover/how-to-create-instagram-worthy-food-photos-with-fujifilm-x-m5/",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "food-window",
+      "name": "Food by the window",
+      "question": "A dish in daylight?",
+      "genre": "food",
+      "level": "beginner",
+      "mode": "A",
+      "aperture": "widest",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 3200,
+        "minShutter": "1/60"
+      },
+      "exposureCompensation": 0.3333333333333333,
+      "focal": "45mm",
+      "autofocus": {
+        "mode": "AF-S",
+        "area": "single",
+        "detection": "off"
+      },
+      "drive": "single",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "still",
+      "handheld": true,
+      "explain": "Side light from a window shows texture. Zoom in and open up for a soft background.",
+      "tips": [
+        "Put the light behind or beside the plate, never behind you.",
+        "Fresh herbs and steam bring it to life."
+      ],
+      "mistakes": [
+        "Overhead room lights mixed with daylight: turn them off."
+      ],
+      "recipes": [
+        "fresh-table-window-light",
+        "bright-airy-window-light",
+        "nordic-clean-window-light"
+      ],
+      "light": [
+        "window-light"
+      ],
+      "needsFieldTest": true,
+      "sources": [
+        {
+          "title": "Fujifilm US, food photos with the X-M5",
+          "url": "https://shopusa.fujifilm-x.com/discover/how-to-create-instagram-worthy-food-photos-with-fujifilm-x-m5/",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "product-flatlay",
+      "name": "Product or flat lay",
+      "question": "Objects on a table, shot from above?",
+      "genre": "product",
+      "level": "medium",
+      "mode": "A",
+      "aperture": "f/8",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 1600,
+        "minShutter": "1/60"
+      },
+      "exposureCompensation": 0.6666666666666666,
+      "focal": "23mm",
+      "autofocus": {
+        "mode": "AF-S",
+        "area": "single",
+        "detection": "off"
+      },
+      "drive": "self-timer-2s",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "still",
+      "handheld": true,
+      "aspectRatio": "1:1",
+      "explain": "f/8 keeps everything flat and sharp. A white background needs 2/3 more light to stay white.",
+      "tips": [
+        "Square format fits shop listings and feeds.",
+        "A sheet of white card bounces light into the shadows."
+      ],
+      "mistakes": [
+        "Grey background: add exposure compensation, not ISO."
+      ],
+      "recipes": [
+        "true-color-window-light",
+        "nordic-clean-window-light",
+        "bright-airy-window-light"
+      ],
+      "light": [
+        "window-light",
+        "overcast"
+      ],
+      "needsFieldTest": true
+    },
+    {
+      "id": "flowers-close",
+      "name": "Flower close-up",
+      "question": "A flower or small detail up close?",
+      "genre": "close-up",
+      "level": "medium",
+      "mode": "A",
+      "aperture": "f/5.6",
+      "shutter": "auto",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 3200,
+        "minShutter": "1/125"
+      },
+      "exposureCompensation": 0,
+      "focal": "15mm",
+      "autofocus": {
+        "mode": "AF-S",
+        "area": "single",
+        "detection": "off",
+        "manualAssist": "focus-check"
+      },
+      "drive": "single",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "slow",
+      "handheld": true,
+      "explain": "The kit lens focuses closest at 15 mm. f/5.6 gives a little depth, and 1/125 s beats the breeze.",
+      "tips": [
+        "Rock gently back and forth and shoot when it is sharp.",
+        "Overcast light is softer on petals."
+      ],
+      "mistakes": [
+        "f/16 to get everything sharp: depth stays thin and diffraction softens it."
+      ],
+      "recipes": [
+        "pastel-airy-open-shade",
+        "slide-vivid-overcast",
+        "forest-deep-open-shade"
+      ],
+      "light": [
+        "open-shade",
+        "overcast",
+        "light-cloud"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "Close focus tips for sharper macro",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/close-focus-tips-for-sharper-macro/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "star-trails",
+      "name": "Star trails",
+      "question": "Stars circling the sky, camera on a tripod?",
+      "genre": "night-sky",
+      "level": "pro",
+      "mode": "M",
+      "aperture": "f/4",
+      "shutter": "30s",
+      "iso": {
+        "mode": "fixed",
+        "value": 800
+      },
+      "exposureCompensation": 0,
+      "focal": "15mm",
+      "autofocus": {
+        "mode": "MF",
+        "area": "single",
+        "detection": "off",
+        "manualAssist": "focus-peak"
+      },
+      "drive": "interval",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "still",
+      "handheld": false,
+      "explain": "Many 30 s frames, stacked later. Focus by hand on a bright star and keep ISO at 1600 or lower.",
+      "tips": [
+        "Interval timer: 1 s gap, 240 frames.",
+        "Point at the pole star for circles."
+      ],
+      "mistakes": [
+        "Long exposure noise reduction on: gaps appear in the trails.",
+        "The moon in the frame washes out the stars."
+      ],
+      "recipes": [
+        "clean-night-night-city",
+        "true-color-night-city",
+        "fine-grain-bw-night-city"
+      ],
+      "light": [
+        "night-city"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "Creating star trails with Fujifilm",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/creating-star-trails-with-fujifilm/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "milky-way",
+      "name": "Milky Way",
+      "question": "A dark sky far from the city?",
+      "genre": "night-sky",
+      "level": "pro",
+      "mode": "M",
+      "aperture": "widest",
+      "shutter": "20s",
+      "iso": {
+        "mode": "fixed",
+        "value": 3200
+      },
+      "exposureCompensation": 0,
+      "focal": "15mm",
+      "autofocus": {
+        "mode": "MF",
+        "area": "single",
+        "detection": "off",
+        "manualAssist": "focus-check"
+      },
+      "drive": "self-timer-2s",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "still",
+      "handheld": false,
+      "explain": "Wide open at 15 mm, 20 s before stars start to trail, ISO 3200. Best near the new moon.",
+      "tips": [
+        "Zoom in on a bright star with Focus Check to focus.",
+        "Shoot RAW too: the sky needs editing."
+      ],
+      "mistakes": [
+        "Autofocus in the dark: it hunts. Use manual focus."
+      ],
+      "recipes": [
+        "clean-night-night-city",
+        "true-color-night-city"
+      ],
+      "light": [
+        "night-city"
+      ],
+      "needsFieldTest": true,
+      "sources": [
+        {
+          "title": "Shoot the Milky Way with a Fujifilm X Series camera",
+          "url": "https://ianlauerastro.com/blogs/astrophotography-tutorials/shoot-the-milky-way-with-a-fujifilm-x-series-camera",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "fireworks",
+      "name": "Fireworks",
+      "question": "Fireworks over the city?",
+      "genre": "night-sky",
+      "level": "medium",
+      "mode": "M",
+      "aperture": "f/8",
+      "shutter": "2s",
+      "iso": {
+        "mode": "fixed",
+        "value": 160
+      },
+      "exposureCompensation": 0,
+      "focal": "23mm",
+      "autofocus": {
+        "mode": "MF",
+        "area": "single",
+        "detection": "off",
+        "manualAssist": "focus-peak"
+      },
+      "drive": "single",
+      "shutterType": "mechanical",
+      "metering": "multi",
+      "motion": "still",
+      "handheld": false,
+      "explain": "Low ISO, f/8 and 2 s draw each burst as lines. Focus on the first burst and leave it.",
+      "tips": [
+        "Include a building for scale.",
+        "Too bright? Close to f/11."
+      ],
+      "mistakes": [
+        "Autofocus between bursts: it hunts in the dark sky."
+      ],
+      "recipes": [
+        "clean-night-night-city",
+        "teal-amber-night-city",
+        "true-color-night-city"
+      ],
+      "light": [
+        "night-city"
+      ],
+      "needsFieldTest": true
+    }
+  ],
+  "scoring": {
+    "inputs": [
+      {
+        "id": "cloudCover",
+        "type": "number",
+        "unit": "%",
+        "from": "Open-Meteo hourly cloud_cover"
+      },
+      {
+        "id": "precipitation",
+        "type": "number",
+        "unit": "mm",
+        "from": "Open-Meteo hourly precipitation"
+      },
+      {
+        "id": "phase",
+        "type": "enum",
+        "values": [
+          "day",
+          "golden",
+          "blue-hour",
+          "night"
+        ],
+        "from": "Sun elevation from Open-Meteo sunrise and sunset"
+      },
+      {
+        "id": "indoor",
+        "type": "boolean",
+        "from": "User answer"
+      },
+      {
+        "id": "subject",
+        "type": "enum",
+        "values": [
+          "landscape",
+          "portrait",
+          "street",
+          "architecture",
+          "food",
+          "night-city",
+          "travel"
+        ],
+        "from": "User answer or situation"
+      },
+      {
+        "id": "taste",
+        "type": "enum",
+        "values": [
+          "vivid",
+          "natural",
+          "film",
+          "bw"
+        ],
+        "from": "User profile"
+      }
+    ],
+    "rules": [
+      {
+        "id": "night-needs-clean",
+        "if": {
+          "phase": {
+            "eq": "night"
+          }
+        },
+        "tags": {
+          "night": 3
+        },
+        "attributes": {
+          "lowLight": 2,
+          "grain": -1
+        },
+        "reason": "It is dark, so recipes that stay clean at high ISO come first."
+      },
+      {
+        "id": "blue-hour",
+        "if": {
+          "phase": {
+            "eq": "blue-hour"
+          }
+        },
+        "tags": {
+          "blue-hour": 3,
+          "night": 1
+        },
+        "attributes": {
+          "lowLight": 1
+        },
+        "reason": "Blue hour: recipes that keep the deep blue sky."
+      },
+      {
+        "id": "golden",
+        "if": {
+          "phase": {
+            "eq": "golden"
+          }
+        },
+        "tags": {
+          "golden": 3
+        },
+        "attributes": {
+          "warmth": 1
+        },
+        "reason": "Golden hour: warm recipes make the most of it."
+      },
+      {
+        "id": "gray-sky",
+        "if": {
+          "phase": {
+            "eq": "day"
+          },
+          "cloudCover": {
+            "gte": 70
+          }
+        },
+        "tags": {
+          "overcast": 3
+        },
+        "attributes": {
+          "vividness": 1,
+          "contrast": 0.5
+        },
+        "reason": "The sky is gray, so recipes that add color and contrast win."
+      },
+      {
+        "id": "clear-sky",
+        "if": {
+          "phase": {
+            "eq": "day"
+          },
+          "cloudCover": {
+            "lte": 30
+          }
+        },
+        "tags": {
+          "sun": 3
+        },
+        "reason": "Clear sky: recipes built for hard sun."
+      },
+      {
+        "id": "rain",
+        "if": {
+          "precipitation": {
+            "gte": 0.2
+          }
+        },
+        "tags": {
+          "rain": 2
+        },
+        "attributes": {
+          "contrast": 0.5
+        },
+        "reason": "Rain: moody and contrasty recipes fit."
+      },
+      {
+        "id": "indoor",
+        "if": {
+          "indoor": {
+            "eq": true
+          }
+        },
+        "tags": {
+          "indoor": 4
+        },
+        "attributes": {
+          "lowLight": 1
+        },
+        "reason": "Indoors: recipes that handle warm, dim light."
+      },
+      {
+        "id": "people",
+        "if": {
+          "subject": {
+            "eq": "portrait"
+          }
+        },
+        "tags": {
+          "portrait": 3
+        },
+        "attributes": {
+          "skin": 2,
+          "vividness": -0.5
+        },
+        "reason": "There is a person, so skin tones matter more than saturation."
+      },
+      {
+        "id": "landscape",
+        "if": {
+          "subject": {
+            "in": [
+              "landscape",
+              "travel"
+            ]
+          }
+        },
+        "tags": {
+          "landscape": 2,
+          "travel": 1
+        },
+        "attributes": {
+          "vividness": 0.5
+        },
+        "reason": "Landscape: color and depth come first."
+      },
+      {
+        "id": "street",
+        "if": {
+          "subject": {
+            "in": [
+              "street",
+              "architecture"
+            ]
+          }
+        },
+        "tags": {
+          "street": 2,
+          "architecture": 2
+        },
+        "attributes": {
+          "contrast": 0.5
+        },
+        "reason": "Street and buildings: contrast and texture help."
+      },
+      {
+        "id": "night-city",
+        "if": {
+          "subject": {
+            "eq": "night-city"
+          }
+        },
+        "tags": {
+          "night-city": 3
+        },
+        "attributes": {
+          "lowLight": 1
+        },
+        "reason": "City at night."
+      },
+      {
+        "id": "taste-vivid",
+        "if": {
+          "taste": {
+            "eq": "vivid"
+          }
+        },
+        "tags": {
+          "vivid": 2
+        },
+        "attributes": {
+          "vividness": 1
+        },
+        "reason": "You like vivid colors."
+      },
+      {
+        "id": "taste-film",
+        "if": {
+          "taste": {
+            "eq": "film"
+          }
+        },
+        "tags": {
+          "film": 2
+        },
+        "attributes": {
+          "grain": 0.5
+        },
+        "reason": "You like a film look."
+      },
+      {
+        "id": "taste-bw",
+        "if": {
+          "taste": {
+            "eq": "bw"
+          }
+        },
+        "tags": {
+          "bw": 3
+        },
+        "reason": "You like black and white."
+      },
+      {
+        "id": "taste-natural",
+        "if": {
+          "taste": {
+            "eq": "natural"
+          }
+        },
+        "tags": {
+          "natural": 2,
+          "clean": 1
+        },
+        "reason": "You like natural color."
+      }
+    ],
+    "formula": "score = Σ over matching rules ( Σ tag weight if the recipe has the tag + Σ attribute weight × recipe attribute / 5 ). Ties break by recipe level (beginner first for Beginner users). Show the top 3 with the reasons of the two rules that added the most."
+  },
+  "kits": [
+    {
+      "id": "travel-four",
+      "name": "Travel four",
+      "summary": "Day, night, people and black and white, one turn of the dial apart.",
+      "camera": "x-m5",
+      "slots": [
+        {
+          "slot": "C1",
+          "target": "photo",
+          "recipe": "overcast-pop",
+          "use": "Day, any sky"
+        },
+        {
+          "slot": "C2",
+          "target": "photo",
+          "recipe": "city-lights-clean",
+          "use": "Night and indoors"
+        },
+        {
+          "slot": "C3",
+          "target": "photo",
+          "recipe": "soft-skin-daylight",
+          "use": "People"
+        },
+        {
+          "slot": "C4",
+          "target": "photo",
+          "recipe": "silver-street",
+          "use": "Black and white"
+        }
+      ]
+    },
+    {
+      "id": "photo-video-split",
+      "name": "Photo and video",
+      "summary": "Two photo looks and two video looks. C3 and C4 are set to Movie in Custom Mode Setting.",
+      "camera": "x-m5",
+      "slots": [
+        {
+          "slot": "C1",
+          "target": "photo",
+          "recipe": "postcard-blue",
+          "use": "Day photo"
+        },
+        {
+          "slot": "C2",
+          "target": "photo",
+          "recipe": "city-lights-clean",
+          "use": "Night photo"
+        },
+        {
+          "slot": "C3",
+          "target": "video",
+          "recipe": "video-slide-natural-day",
+          "use": "Day video"
+        },
+        {
+          "slot": "C4",
+          "target": "video",
+          "recipe": "video-clean-night-low-light",
+          "use": "Low-light video"
+        }
+      ]
+    },
+    {
+      "id": "creator",
+      "name": "Creator",
+      "camera": "x-m5",
+      "summary": "One photo look and three video looks, from daylight to F-Log2.",
+      "slots": [
+        {
+          "slot": "C1",
+          "target": "photo",
+          "recipe": "true-color-light-cloud",
+          "use": "Photos, any light"
+        },
+        {
+          "slot": "C2",
+          "target": "video",
+          "recipe": "video-daylight-cine-day",
+          "use": "Day video, film look"
+        },
+        {
+          "slot": "C3",
+          "target": "video",
+          "recipe": "video-tungsten-cine-low-light",
+          "use": "Night and indoor video"
+        },
+        {
+          "slot": "C4",
+          "target": "video",
+          "recipe": "log-eterna",
+          "use": "F-Log2 for grading"
+        }
+      ]
+    },
+    {
+      "id": "night-out",
+      "name": "Night out",
+      "camera": "x-m5",
+      "summary": "Three night photo looks and one night video look.",
+      "slots": [
+        {
+          "slot": "C1",
+          "target": "photo",
+          "recipe": "clean-night-night-city",
+          "use": "Clean night color"
+        },
+        {
+          "slot": "C2",
+          "target": "photo",
+          "recipe": "neon-noir-neon-night",
+          "use": "Neon"
+        },
+        {
+          "slot": "C3",
+          "target": "photo",
+          "recipe": "pushed-bw-night-city",
+          "use": "Night black and white"
+        },
+        {
+          "slot": "C4",
+          "target": "video",
+          "recipe": "video-clean-night-low-light",
+          "use": "Night video"
+        }
+      ]
+    }
+  ],
+  "exposureRules": {
+    "handheld": {
+      "factor": 1.5,
+      "oisCredit": 0.5,
+      "explain": "Slowest safe handheld time is 1/(focal × 1.5), because the X-M5 has no in-body stabilization. A stabilized lens earns half of its rated stops, since ratings are measured in ideal conditions. The subject's motion can ask for a faster time."
+    },
+    "motion": {
+      "still": "none",
+      "slow": "1/60",
+      "walking": "1/125",
+      "fast": "1/500",
+      "very-fast": "1/2000"
+    },
+    "sources": [
+      {
+        "title": "Mastering street photography at night",
+        "url": "https://www.fujifilm-x.com/en-gb/learning-centre/mastering-street-photography-at-night/",
+        "verified": true
+      },
+      {
+        "title": "Window light portraits",
+        "url": "https://www.fujifilm-x.com/en-gb/stories/shooting-window-light-portraits/",
+        "verified": true
+      },
+      {
+        "title": "Camera Lookout, birds with X-S20",
+        "url": "https://cameralookout.com/best-fujifilm-x-s20-settings-for-wildlife-and-birds/",
+        "verified": false
+      }
+    ]
+  },
+  "videoRules": {
+    "regions": {
+      "hz50": {
+        "mains": 50,
+        "flickerSafeShutter": [
+          "1/50",
+          "1/100"
+        ],
+        "countries": [
+          "ES",
+          "PT",
+          "FR",
+          "DE",
+          "IT",
+          "GB",
+          "IE",
+          "NL",
+          "BE",
+          "CH",
+          "AT",
+          "SE",
+          "NO",
+          "DK",
+          "FI",
+          "PL",
+          "CZ",
+          "GR",
+          "AR",
+          "CL",
+          "UY",
+          "AU",
+          "NZ",
+          "CN",
+          "HK",
+          "IN",
+          "ZA",
+          "RU",
+          "TR"
+        ]
+      },
+      "hz60": {
+        "mains": 60,
+        "flickerSafeShutter": [
+          "1/60",
+          "1/120"
+        ],
+        "countries": [
+          "US",
+          "CA",
+          "MX",
+          "BR",
+          "CO",
+          "PE",
+          "EC",
+          "VE",
+          "KR",
+          "TW",
+          "PH",
+          "SA"
+        ]
+      }
+    },
+    "defaultRegion": "hz50",
+    "regionFrom": "Device region. Japan is split (east 50 Hz, west 60 Hz), so the app asks. The person can always change it in Settings.",
+    "shutter": {
+      "180-degree": "1 / (2 × frame rate), snapped to the region's flicker-safe value: 25p → 1/50, 50p → 1/100, 29.97p → 1/60, 59.94p → 1/120.",
+      "flicker-safe": "The region's first flicker-safe value, for LED and fluorescent rooms; fine-tune with Flickerless S.S. Setting if bands remain.",
+      "fast": "1/250 or faster, for high-speed capture and action; accepts choppier motion."
+    },
+    "lutSource": {
+      "title": "Fujifilm LUT downloads",
+      "url": "https://fujifilm-x.com/global/support/download/lut/",
+      "verified": true
+    },
+    "sources": [
+      {
+        "title": "DIYPhotography, 180 degree shutter rule",
+        "url": "https://www.diyphotography.net/?p=309010",
+        "verified": false
+      },
+      {
+        "title": "Sony support, flicker in 50 Hz regions",
+        "url": "https://www.sony.co.in/electronics/support/compact-cameras-zv-series/zv-1f/articles/00122281",
+        "verified": true
+      },
+      {
+        "title": "Mains electricity by country",
+        "url": "https://en.wikipedia.org/wiki/Mains_electricity_by_country",
+        "verified": false
+      },
+      {
+        "title": "X-M5 manual, Movie Setting",
+        "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/movie_setting/",
+        "verified": true
+      }
+    ]
+  },
+  "videoSituations": [
+    {
+      "id": "vlog-walking",
+      "name": "Walking vlog",
+      "question": "Talking to the camera while you walk?",
+      "genre": "vlog",
+      "level": "beginner",
+      "profile": "film-simulation",
+      "mode": "A",
+      "aperture": "widest",
+      "resolution": "4K",
+      "aspectRatio": "16:9",
+      "frameRate": {
+        "hz50": 25,
+        "hz60": 29.97
+      },
+      "shutterRule": "180-degree",
+      "bitrateMbps": 100,
+      "codec": "H.265 10-bit",
+      "stabilization": "ois-dis",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "tracking",
+        "detection": "face-eye"
+      },
+      "audio": {
+        "source": "internal",
+        "direction": "front",
+        "windCut": true
+      },
+      "nd": "if-sunny",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 6400
+      },
+      "exposureCompensation": 0,
+      "warnings": [
+        "crop",
+        "af-hunting"
+      ],
+      "explain": "Digital stabilization smooths your steps but crops the frame, so stay at 15 mm. The shutter follows the frame rate to keep motion natural.",
+      "tips": [
+        "Hold the camera at arm's length, slightly above eye level.",
+        "Wind cut on outdoors; a furry windshield on the mic is better."
+      ],
+      "mistakes": [
+        "IS Mode Boost while walking: it is for still framing and fights your steps."
+      ],
+      "recipes": [
+        "video-true-color-day",
+        "video-everyday-neg-day",
+        "video-daylight-cine-day"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "X-M5 manual, Movie Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/movie_setting/",
+          "verified": true
+        },
+        {
+          "title": "Quick Start Guide X-M5",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/quick-start-guide-fujifilm-x-m5/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "talking-head",
+      "name": "Talking head",
+      "question": "Sitting and talking to the camera?",
+      "genre": "vlog",
+      "level": "beginner",
+      "profile": "film-simulation",
+      "mode": "A",
+      "aperture": "widest",
+      "resolution": "4K",
+      "aspectRatio": "16:9",
+      "frameRate": {
+        "hz50": 25,
+        "hz60": 29.97
+      },
+      "shutterRule": "180-degree",
+      "bitrateMbps": 100,
+      "codec": "H.265 10-bit",
+      "stabilization": "ois",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "tracking",
+        "detection": "face-eye"
+      },
+      "audio": {
+        "source": "internal",
+        "direction": "front"
+      },
+      "nd": "none",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 6400
+      },
+      "exposureCompensation": 0,
+      "warnings": [
+        "heat"
+      ],
+      "explain": "On a desk or tripod you need no digital crop. The Vlog dial's Background Defocus opens the lens for a soft background.",
+      "tips": [
+        "Face a window; the light should hit you, not the lens.",
+        "Turn on Auto Power Off Temp. HIGH for long takes."
+      ],
+      "mistakes": [
+        "Sitting with a bright window behind you: your face goes dark."
+      ],
+      "recipes": [
+        "video-portrait-soft-day",
+        "video-bright-airy-day",
+        "video-portrait-warm-low-light"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "X-M5 manual, Movie Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/movie_setting/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "interview",
+      "name": "Interview",
+      "question": "Filming someone answering questions?",
+      "genre": "events",
+      "level": "medium",
+      "profile": "film-simulation",
+      "mode": "A",
+      "aperture": "widest",
+      "resolution": "4K",
+      "aspectRatio": "16:9",
+      "frameRate": {
+        "hz50": 25,
+        "hz60": 29.97
+      },
+      "shutterRule": "180-degree",
+      "bitrateMbps": 100,
+      "codec": "H.265 10-bit",
+      "stabilization": "ois",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "tracking",
+        "detection": "face-eye"
+      },
+      "audio": {
+        "source": "external"
+      },
+      "nd": "none",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 6400
+      },
+      "exposureCompensation": 0,
+      "warnings": [
+        "heat"
+      ],
+      "explain": "An external microphone near the person beats any built-in mic. Lock the frame and let eye detection hold focus.",
+      "tips": [
+        "Put the person a third into the frame, looking across it.",
+        "Monitor sound with headphones on the 3.5 mm output."
+      ],
+      "mistakes": [
+        "Room echo: add soft things around, or move the mic closer."
+      ],
+      "recipes": [
+        "video-portrait-soft-day",
+        "video-everyday-neg-low-light",
+        "video-true-color-low-light"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "X-M5 manual, Movie Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/movie_setting/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "travel-broll",
+      "name": "Travel B-roll",
+      "question": "Short clips of places for a travel video?",
+      "genre": "travel",
+      "level": "beginner",
+      "profile": "film-simulation",
+      "mode": "A",
+      "aperture": "f/5.6",
+      "resolution": "4K",
+      "aspectRatio": "16:9",
+      "frameRate": {
+        "hz50": 50,
+        "hz60": 59.94
+      },
+      "shutterRule": "180-degree",
+      "bitrateMbps": 100,
+      "codec": "H.265 10-bit",
+      "stabilization": "ois-dis-boost",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "wide",
+        "detection": "off"
+      },
+      "audio": {
+        "source": "internal",
+        "direction": "surround",
+        "windCut": true
+      },
+      "nd": "if-sunny",
+      "iso": {
+        "mode": "auto",
+        "min": 320,
+        "max": 3200
+      },
+      "exposureCompensation": 0,
+      "warnings": [
+        "heat",
+        "battery"
+      ],
+      "explain": "50p lets you slow clips to half speed later. IS Mode Boost holds still shots steady; keep each clip about 5 seconds.",
+      "tips": [
+        "Film details, wide shots and people: three angles per place.",
+        "A variable ND keeps 1/100 s in the sun."
+      ],
+      "mistakes": [
+        "Panning fast with Boost on: turn it off for pans."
+      ],
+      "recipes": [
+        "video-daylight-cine-day",
+        "video-mediterranean-stone-day",
+        "video-slide-natural-day"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "X-M5 manual, Movie Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/movie_setting/",
+          "verified": true
+        },
+        {
+          "title": "DIYPhotography, 180 degree shutter rule",
+          "url": "https://www.diyphotography.net/?p=309010",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "vertical-reels",
+      "name": "Vertical for Reels",
+      "question": "Short vertical clips for Reels or TikTok?",
+      "genre": "social",
+      "level": "beginner",
+      "profile": "film-simulation",
+      "mode": "A",
+      "aperture": "widest",
+      "resolution": "FHD-vertical",
+      "aspectRatio": "9:16",
+      "frameRate": {
+        "hz50": 25,
+        "hz60": 29.97
+      },
+      "shutterRule": "180-degree",
+      "bitrateMbps": 50,
+      "codec": "H.265 10-bit",
+      "stabilization": "ois-dis",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "tracking",
+        "detection": "face-eye"
+      },
+      "audio": {
+        "source": "internal",
+        "direction": "front",
+        "windCut": true
+      },
+      "nd": "if-sunny",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 6400
+      },
+      "exposureCompensation": 0,
+      "warnings": [
+        "crop"
+      ],
+      "explain": "Native 9:16 in Full HD, ready to post. On the Vlog dial position the short movie mode stops at 15 s, 30 s or 1 min.",
+      "tips": [
+        "Use 25 or 8 Mbps to send clips to the phone faster.",
+        "Frame the face in the upper third: captions cover the bottom."
+      ],
+      "mistakes": [
+        "Filming horizontal and cropping later: you lose most of the frame."
+      ],
+      "recipes": [
+        "video-tropical-pop-day",
+        "video-everyday-neg-day",
+        "video-drugstore-warm-day"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "X-M5 manual, Movie Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/movie_setting/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "slow-motion",
+      "name": "Slow motion",
+      "question": "Water, hair, a jump in slow motion?",
+      "genre": "social",
+      "level": "medium",
+      "profile": "film-simulation",
+      "mode": "S",
+      "aperture": "auto",
+      "resolution": "FHD-high-speed",
+      "aspectRatio": "16:9",
+      "frameRate": {
+        "hz50": 100,
+        "hz60": 120
+      },
+      "playbackRate": {
+        "hz50": 25,
+        "hz60": 29.97
+      },
+      "shutterRule": "180-degree",
+      "bitrateMbps": 200,
+      "codec": "H.265 10-bit",
+      "stabilization": "ois",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "tracking",
+        "detection": "off"
+      },
+      "audio": {
+        "source": "none"
+      },
+      "nd": "none",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 6400
+      },
+      "exposureCompensation": 0,
+      "warnings": [
+        "af-hunting"
+      ],
+      "explain": "Filmed at 100 or 120 fps and played back at normal speed: four times slower. It needs lots of light for the fast shutter.",
+      "tips": [
+        "Shoot in daylight; indoors the clip gets noisy.",
+        "Fix focus on the spot where the action happens."
+      ],
+      "mistakes": [
+        "Expecting sound: high-speed clips record none."
+      ],
+      "recipes": [
+        "video-true-color-day",
+        "video-slide-vivid-day"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "X-M5 manual, Movie Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/movie_setting/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "night-city-video",
+      "name": "City at night",
+      "question": "Filming streets and lights at night?",
+      "genre": "night-city",
+      "level": "medium",
+      "profile": "film-simulation",
+      "mode": "A",
+      "aperture": "widest",
+      "resolution": "4K",
+      "aspectRatio": "16:9",
+      "frameRate": {
+        "hz50": 25,
+        "hz60": 29.97
+      },
+      "shutterRule": "180-degree",
+      "bitrateMbps": 100,
+      "codec": "H.265 10-bit",
+      "stabilization": "ois-dis",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "wide",
+        "detection": "off"
+      },
+      "audio": {
+        "source": "internal",
+        "direction": "surround"
+      },
+      "nd": "none",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 6400
+      },
+      "exposureCompensation": -0.3333333333333333,
+      "warnings": [
+        "af-hunting"
+      ],
+      "explain": "Wide open with ISO up to 6400 and DR100, which lets ISO stay low. A little darker keeps the lights rich.",
+      "tips": [
+        "Lean on something and move slowly.",
+        "Neon and wet streets give the most color."
+      ],
+      "mistakes": [
+        "Slowing the shutter below 1/50 for light: motion turns smeary."
+      ],
+      "recipes": [
+        "video-clean-night-low-light",
+        "video-tungsten-cine-low-light",
+        "video-neon-noir-low-light"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "X-M5 manual, Movie Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/movie_setting/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "indoor-led",
+      "name": "Indoors under LED",
+      "question": "Filming in a room with LED or fluorescent light?",
+      "genre": "interiors",
+      "level": "medium",
+      "profile": "film-simulation",
+      "mode": "A",
+      "aperture": "widest",
+      "resolution": "4K",
+      "aspectRatio": "16:9",
+      "frameRate": {
+        "hz50": 25,
+        "hz60": 29.97
+      },
+      "shutterRule": "flicker-safe",
+      "bitrateMbps": 100,
+      "codec": "H.265 10-bit",
+      "stabilization": "ois",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "tracking",
+        "detection": "face-eye"
+      },
+      "audio": {
+        "source": "internal",
+        "direction": "front"
+      },
+      "nd": "none",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 6400
+      },
+      "exposureCompensation": 0,
+      "explain": "Artificial light pulses with the mains. A shutter matched to 50 or 60 Hz removes the bands.",
+      "tips": [
+        "If bands remain, fine-tune with Flickerless S.S. Setting."
+      ],
+      "mistakes": [
+        "1/60 s in a 50 Hz country: dark bands roll through the frame."
+      ],
+      "recipes": [
+        "video-true-color-low-light",
+        "video-portrait-warm-low-light",
+        "video-amber-print-low-light"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "X-M5 manual, Movie Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/movie_setting/",
+          "verified": true
+        },
+        {
+          "title": "Sony support, flicker in 50 Hz regions",
+          "url": "https://www.sony.co.in/electronics/support/compact-cameras-zv-series/zv-1f/articles/00122281",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "sunset-video",
+      "name": "Sunset",
+      "question": "Filming the sun going down?",
+      "genre": "landscape",
+      "level": "beginner",
+      "profile": "film-simulation",
+      "mode": "A",
+      "aperture": "f/8",
+      "resolution": "4K",
+      "aspectRatio": "16:9",
+      "frameRate": {
+        "hz50": 25,
+        "hz60": 29.97
+      },
+      "shutterRule": "180-degree",
+      "bitrateMbps": 100,
+      "codec": "H.265 10-bit",
+      "stabilization": "ois-dis-boost",
+      "autofocus": {
+        "mode": "AF-S",
+        "area": "single",
+        "detection": "off"
+      },
+      "audio": {
+        "source": "internal",
+        "direction": "surround",
+        "windCut": true
+      },
+      "nd": "if-sunny",
+      "iso": {
+        "mode": "auto",
+        "min": 320,
+        "max": 3200
+      },
+      "exposureCompensation": -0.3333333333333333,
+      "explain": "Hold still with IS Mode Boost and let the light change. A little darker keeps the sky's color.",
+      "tips": [
+        "Start before the sun touches the horizon.",
+        "Lock exposure so it does not pump as the light drops."
+      ],
+      "mistakes": [
+        "Auto white balance cools the sunset: use a warm look."
+      ],
+      "recipes": [
+        "video-amber-print-day",
+        "video-teal-amber-day",
+        "video-daylight-cine-day"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "X-M5 manual, Movie Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/movie_setting/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "food-video",
+      "name": "Food clips",
+      "question": "Cooking or a dish being served?",
+      "genre": "food",
+      "level": "beginner",
+      "profile": "film-simulation",
+      "mode": "A",
+      "aperture": "widest",
+      "resolution": "4K",
+      "aspectRatio": "16:9",
+      "frameRate": {
+        "hz50": 50,
+        "hz60": 59.94
+      },
+      "shutterRule": "180-degree",
+      "bitrateMbps": 100,
+      "codec": "H.265 10-bit",
+      "stabilization": "ois",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "single",
+        "detection": "off"
+      },
+      "audio": {
+        "source": "internal",
+        "direction": "front"
+      },
+      "nd": "none",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 6400
+      },
+      "exposureCompensation": 0,
+      "explain": "50p lets a pour or a sauce drop play back slower. Single-point AF stays on the plate.",
+      "tips": [
+        "Film from 45° and from above.",
+        "Sizzle sounds sell: keep the mic close."
+      ],
+      "mistakes": [
+        "Mixed window and kitchen light: turn one of them off."
+      ],
+      "recipes": [
+        "video-fresh-table-day",
+        "video-fresh-table-low-light",
+        "video-drugstore-warm-low-light"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "X-M5 manual, Movie Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/movie_setting/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "cinematic-flog2",
+      "name": "Cinematic in F-Log2",
+      "question": "Shooting to color grade later?",
+      "genre": "cinematic",
+      "level": "pro",
+      "profile": "f-log2",
+      "mode": "M",
+      "aperture": "f/2.8",
+      "resolution": "6.2K",
+      "aspectRatio": "3:2",
+      "frameRate": {
+        "hz50": 25,
+        "hz60": 24
+      },
+      "shutterRule": "180-degree",
+      "bitrateMbps": 200,
+      "codec": "H.265 10-bit",
+      "stabilization": "ois",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "tracking",
+        "detection": "face-eye"
+      },
+      "audio": {
+        "source": "external"
+      },
+      "nd": "required",
+      "iso": {
+        "mode": "auto",
+        "min": 1250,
+        "max": 6400
+      },
+      "exposureCompensation": 0,
+      "warnings": [
+        "heat",
+        "battery",
+        "rolling-shutter"
+      ],
+      "explain": "F-Log2 keeps the most dynamic range, but starts at ISO 1250, so daylight needs an ND filter. The look comes later from Fujifilm's LUT.",
+      "tips": [
+        "Turn on F-Log View Assist to see a normal image.",
+        "Lock white balance so every clip matches.",
+        "Use a V30 card or faster."
+      ],
+      "mistakes": [
+        "No ND in the sun: the shutter jumps far above 1/50.",
+        "Forgetting the LUT: the clip looks grey."
+      ],
+      "recipes": [
+        "log-eterna",
+        "log-classic-chrome",
+        "log-reala-ace"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "X-M5 manual, Movie Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/movie_setting/",
+          "verified": true
+        },
+        {
+          "title": "Fujifilm LUT downloads",
+          "url": "https://fujifilm-x.com/global/support/download/lut/",
+          "verified": true
+        },
+        {
+          "title": "Camera Lookout, X-M5 F-Log2 filmmaking setup",
+          "url": "https://cameralookout.com/fujifilm-x-m5-f-log2-filmmaking-setup/",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "cinematic-simulation",
+      "name": "Cinematic, no editing",
+      "question": "A film look straight out of the camera?",
+      "genre": "cinematic",
+      "level": "medium",
+      "profile": "film-simulation",
+      "mode": "A",
+      "aperture": "widest",
+      "resolution": "DCI-4K",
+      "aspectRatio": "17:9",
+      "frameRate": {
+        "hz50": 25,
+        "hz60": 24
+      },
+      "shutterRule": "180-degree",
+      "bitrateMbps": 100,
+      "codec": "H.265 10-bit",
+      "stabilization": "ois",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "tracking",
+        "detection": "face-eye"
+      },
+      "audio": {
+        "source": "internal",
+        "direction": "front"
+      },
+      "nd": "if-sunny",
+      "iso": {
+        "mode": "auto",
+        "min": 320,
+        "max": 6400
+      },
+      "exposureCompensation": 0,
+      "explain": "Eterna's soft colors and rich shadows give a film look with no grading. 17:9 DCI framing adds to it.",
+      "tips": [
+        "Move the camera slowly or not at all.",
+        "Underexpose a third for mood."
+      ],
+      "mistakes": [
+        "High sharpness: video looks harsh. These looks keep it low."
+      ],
+      "recipes": [
+        "video-daylight-cine-day",
+        "video-tungsten-cine-low-light",
+        "video-teal-amber-day"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "Quick Start Guide X-M5",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/quick-start-guide-fujifilm-x-m5/",
+          "verified": true
+        },
+        {
+          "title": "Basic settings for video",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/basic-settings-for-video/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "family-moments",
+      "name": "Family moments",
+      "question": "Kids, birthdays, everyday life?",
+      "genre": "family",
+      "level": "beginner",
+      "profile": "film-simulation",
+      "mode": "A",
+      "aperture": "widest",
+      "resolution": "4K",
+      "aspectRatio": "16:9",
+      "frameRate": {
+        "hz50": 25,
+        "hz60": 29.97
+      },
+      "shutterRule": "180-degree",
+      "bitrateMbps": 50,
+      "codec": "H.265 10-bit",
+      "stabilization": "ois-dis",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "tracking",
+        "detection": "face-eye"
+      },
+      "audio": {
+        "source": "internal",
+        "direction": "surround"
+      },
+      "nd": "none",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 6400
+      },
+      "exposureCompensation": 0,
+      "warnings": [
+        "af-hunting"
+      ],
+      "explain": "Eye detection follows the kids, digital stabilization smooths your hands, and 50 Mbps keeps files light.",
+      "tips": [
+        "Get down to their height.",
+        "Short clips are easier to watch than one long take."
+      ],
+      "mistakes": [
+        "Zooming during the clip: walk closer instead."
+      ],
+      "recipes": [
+        "video-everyday-neg-day",
+        "video-everyday-neg-low-light",
+        "video-portrait-soft-day"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "X-M5 manual, Movie Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/movie_setting/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "concert-video",
+      "name": "Concert clip",
+      "question": "A song from the crowd?",
+      "genre": "concert",
+      "level": "medium",
+      "profile": "film-simulation",
+      "mode": "A",
+      "aperture": "widest",
+      "resolution": "4K",
+      "aspectRatio": "16:9",
+      "frameRate": {
+        "hz50": 25,
+        "hz60": 29.97
+      },
+      "shutterRule": "flicker-safe",
+      "bitrateMbps": 100,
+      "codec": "H.265 10-bit",
+      "stabilization": "ois-dis",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "zone",
+        "detection": "off"
+      },
+      "audio": {
+        "source": "internal",
+        "direction": "front"
+      },
+      "nd": "none",
+      "iso": {
+        "mode": "auto",
+        "min": 800,
+        "max": 12800
+      },
+      "exposureCompensation": -0.6666666666666666,
+      "warnings": [
+        "af-hunting"
+      ],
+      "explain": "Stage LEDs flicker, so the shutter matches the mains. Darken by 2/3 to keep the light colors rich.",
+      "tips": [
+        "Lower the mic level: concerts clip easily."
+      ],
+      "mistakes": [
+        "Face detection with the singer turned away: zone AF holds better."
+      ],
+      "recipes": [
+        "video-neon-noir-low-light",
+        "video-tungsten-cine-low-light"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "X-M5 manual, Movie Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/movie_setting/",
+          "verified": true
+        },
+        {
+          "title": "How to photograph live music",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/how-to-photograph-live-music/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "black-and-white-video",
+      "name": "Black and white",
+      "question": "A timeless black and white clip?",
+      "genre": "cinematic",
+      "level": "medium",
+      "profile": "film-simulation",
+      "mode": "A",
+      "aperture": "widest",
+      "resolution": "4K",
+      "aspectRatio": "16:9",
+      "frameRate": {
+        "hz50": 25,
+        "hz60": 24
+      },
+      "shutterRule": "180-degree",
+      "bitrateMbps": 100,
+      "codec": "H.265 10-bit",
+      "stabilization": "ois",
+      "autofocus": {
+        "mode": "AF-C",
+        "area": "tracking",
+        "detection": "face-eye"
+      },
+      "audio": {
+        "source": "internal",
+        "direction": "front"
+      },
+      "nd": "if-sunny",
+      "iso": {
+        "mode": "auto",
+        "min": 160,
+        "max": 6400
+      },
+      "exposureCompensation": 0,
+      "explain": "Acros in video gives clean, deep black and white. Hard side light works best.",
+      "tips": [
+        "Look for contrast: light against dark."
+      ],
+      "mistakes": [
+        "Flat light: black and white turns grey."
+      ],
+      "recipes": [
+        "video-fine-grain-bw-day",
+        "video-pushed-bw-low-light"
+      ],
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "X-M5 manual, Movie Setting",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/menu_shooting/movie_setting/",
+          "verified": true
+        }
+      ]
+    }
+  ]
+}

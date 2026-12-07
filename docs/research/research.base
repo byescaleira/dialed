@@ -1,0 +1,49 @@
+filters:
+  and:
+    - file.inFolder("docs/research")
+    - 'file.ext == "md"'
+    - 'kind == "report" || kind == "notes"'
+    - not:
+        - file.inFolder("docs/research/_templates")
+
+properties:
+  note.title:
+    displayName: Pesquisa
+  note.date:
+    displayName: Data
+  note.kind:
+    displayName: Tipo
+  note.topics:
+    displayName: Temas
+  note.cameras:
+    displayName: Câmeras
+  note.language:
+    displayName: Idioma
+
+views:
+  - type: table
+    name: Todas
+    sort:
+      - property: date
+        direction: DESC
+    order:
+      - file.name
+      - title
+      - date
+      - topics
+      - cameras
+      - kind
+      - language
+  - type: table
+    name: Por tipo
+    groupBy:
+      property: kind
+      direction: ASC
+    sort:
+      - property: date
+        direction: DESC
+    order:
+      - file.name
+      - title
+      - date
+      - topics

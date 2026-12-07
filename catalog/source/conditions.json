@@ -1,0 +1,118 @@
+{
+  "deltaSyntax": {
+    "+n / -n": "add to a number, then clamp to the parameter range",
+    "=v": "set the value",
+    ">=v": "raise to at least v (numbers, or the off < weak < strong and dr100 < dr200 < dr400 ladders)",
+    "<=v": "lower to at most v"
+  },
+  "conditions": [
+    {
+      "id": "hard-sun", "name": "Hard sun", "sunny16": "f/16",
+      "timeOfDay": ["morning", "midday", "afternoon"], "weather": ["clear"], "environment": [],
+      "adaptation": "Tuned for hard sun: softer highlights, open shadows, deeper blue sky.",
+      "deltas": { "highlight": "-0.5", "shadow": "-0.5", "colorChromeFxBlue": ">=weak", "dynamicRange": ">=dr200" },
+      "iso": { "max": 3200, "minShutter": "1/250" }, "exposureCompensation": [-0.3333, 0]
+    },
+    {
+      "id": "light-cloud", "name": "Bright clouds", "sunny16": "f/11",
+      "timeOfDay": ["morning", "midday", "afternoon"], "weather": ["partly-cloudy"], "environment": [],
+      "adaptation": "Tuned for bright, broken clouds: the look as designed, with room for the sky.",
+      "deltas": { "dynamicRange": ">=dr200" },
+      "iso": { "max": 3200, "minShutter": "1/125" }, "exposureCompensation": [0, 0]
+    },
+    {
+      "id": "overcast", "name": "Gray sky", "sunny16": "f/8",
+      "timeOfDay": ["morning", "midday", "afternoon"], "weather": ["overcast"], "environment": [],
+      "adaptation": "Tuned for gray skies: more color and contrast, a warmer white, a protected sky.",
+      "deltas": { "color": "+1", "highlight": "-0.5", "shadow": "+0.5", "colorChromeEffect": ">=weak", "whiteBalanceShiftRed": "+1", "whiteBalanceShiftBlue": "-1", "dynamicRange": "=dr400" },
+      "iso": { "max": 6400, "minShutter": "1/60" }, "exposureCompensation": [0.3333, 0.6667]
+    },
+    {
+      "id": "rain-fog", "name": "Rain and fog", "sunny16": "f/5.6",
+      "timeOfDay": ["morning", "midday", "afternoon"], "weather": ["rain", "fog"], "environment": [],
+      "adaptation": "Tuned for rain and fog: keeps the mood cool, adds bite, brightens the haze.",
+      "deltas": { "shadow": "+0.5", "clarity": "+1", "whiteBalanceShiftBlue": "+1", "dynamicRange": "=dr400" },
+      "iso": { "max": 6400, "minShutter": "1/60" }, "exposureCompensation": [0.3333, 0.6667]
+    },
+    {
+      "id": "open-shade", "name": "Open shade", "sunny16": "f/4",
+      "timeOfDay": ["morning", "midday", "afternoon"], "weather": ["clear", "partly-cloudy"], "environment": [],
+      "adaptation": "Tuned for open shade: warms the blue cast and lifts faces.",
+      "deltas": { "whiteBalanceShiftRed": "+1", "whiteBalanceShiftBlue": "-1", "highlight": "-0.5", "dynamicRange": ">=dr200" },
+      "iso": { "max": 6400, "minShutter": "1/125" }, "exposureCompensation": [0.3333, 0.3333]
+    },
+    {
+      "id": "golden-hour", "name": "Golden hour",
+      "timeOfDay": ["golden"], "weather": ["clear", "partly-cloudy"], "environment": [],
+      "adaptation": "Tuned for golden hour: daylight white keeps the glow, highlights stay rich.",
+      "deltas": { "whiteBalance": "=daylight", "whiteBalanceShiftRed": "+1", "highlight": "-0.5", "dynamicRange": "=dr400" },
+      "iso": { "max": 6400, "minShutter": "1/60" }, "exposureCompensation": [-0.3333, 0]
+    },
+    {
+      "id": "backlight", "name": "Backlight", "sunny16": "+1 stop",
+      "timeOfDay": ["morning", "afternoon", "golden"], "weather": ["clear", "partly-cloudy"], "environment": [],
+      "adaptation": "Tuned for backlight: brighter exposure, open shadows, a held sky.",
+      "deltas": { "highlight": "-1", "shadow": "-1", "dynamicRange": "=dr400" },
+      "iso": { "max": 6400, "minShutter": "1/125" }, "exposureCompensation": [0.6667, 1]
+    },
+    {
+      "id": "snow-sand", "name": "Snow and sand", "sunny16": "f/22",
+      "timeOfDay": ["morning", "midday", "afternoon"], "weather": ["clear", "snow"], "environment": ["snow-land", "coast"],
+      "adaptation": "Tuned for snow and sand: brighter so white stays white, highlights protected.",
+      "deltas": { "highlight": "-1", "dynamicRange": "=dr400" },
+      "iso": { "max": 3200, "minShutter": "1/250" }, "exposureCompensation": [0.6667, 1]
+    },
+    {
+      "id": "blue-hour", "name": "Blue hour",
+      "timeOfDay": ["blue-hour"], "weather": ["clear", "partly-cloudy", "overcast"], "environment": [],
+      "adaptation": "Tuned for blue hour: daylight white keeps the blue, clean at high ISO.",
+      "deltas": { "whiteBalance": "=daylight", "whiteBalanceShiftBlue": "+1", "grainRoughness": "<=weak", "highIsoNoiseReduction": ">=0", "highlight": "-0.5", "dynamicRange": "=dr200" },
+      "iso": { "max": 6400, "minShutter": "1/15" }, "exposureCompensation": [-0.6667, -0.3333]
+    },
+    {
+      "id": "night-city", "name": "Night city",
+      "timeOfDay": ["night"], "weather": ["clear", "partly-cloudy", "overcast", "rain"], "environment": ["city", "old-town"],
+      "adaptation": "Tuned for night streets: no added grain, clean noise, lights kept from burning out.",
+      "deltas": { "grainRoughness": "=off", "highIsoNoiseReduction": ">=0", "sharpness": "<=0", "clarity": "=0", "highlight": "-0.5", "dynamicRange": "=dr200" },
+      "iso": { "max": 6400, "minShutter": "1/30" }, "exposureCompensation": [-0.3333, 0]
+    },
+    {
+      "id": "neon-night", "name": "Neon night",
+      "timeOfDay": ["night"], "weather": ["clear", "partly-cloudy", "overcast", "rain"], "environment": ["nightlife", "city"],
+      "adaptation": "Tuned for neon and colored light: richer color, clean shadows, no added grain.",
+      "deltas": { "grainRoughness": "=off", "highIsoNoiseReduction": ">=0", "clarity": "=0", "color": "+1", "colorChromeFxBlue": ">=weak", "dynamicRange": "=dr200" },
+      "iso": { "max": 6400, "minShutter": "1/30" }, "exposureCompensation": [-0.3333, 0]
+    },
+    {
+      "id": "indoor-warm", "name": "Warm interior",
+      "timeOfDay": ["afternoon", "night"], "weather": [], "environment": ["interior"],
+      "adaptation": "Tuned for warm indoor light: keeps the cozy tone, light grain, clean noise.",
+      "deltas": { "whiteBalance": "=ambiencePriority", "grainRoughness": "<=weak", "highIsoNoiseReduction": ">=0", "dynamicRange": "=auto" },
+      "iso": { "max": 6400, "minShutter": "1/60" }, "exposureCompensation": [0.3333, 0.3333]
+    },
+    {
+      "id": "window-light", "name": "Window light",
+      "timeOfDay": ["morning", "midday", "afternoon"], "weather": [], "environment": ["interior"],
+      "adaptation": "Tuned for window light: soft contrast, held highlights, a touch brighter.",
+      "deltas": { "highlight": "-0.5", "shadow": "-0.5", "dynamicRange": ">=dr200" },
+      "iso": { "max": 6400, "minShutter": "1/125" }, "exposureCompensation": [0.3333, 0.6667]
+    }
+  ],
+  "lightResolver": [
+    { "if": { "indoor": { "eq": true }, "phase": { "in": ["night", "blue-hour"] } }, "light": "indoor-warm" },
+    { "if": { "indoor": { "eq": true } }, "light": "window-light" },
+    { "if": { "phase": { "eq": "night" }, "environment": { "eq": "nightlife" } }, "light": "neon-night" },
+    { "if": { "phase": { "eq": "night" } }, "light": "night-city" },
+    { "if": { "phase": { "eq": "blue-hour" } }, "light": "blue-hour" },
+    { "if": { "snowDepth": { "gte": 0.05 } }, "light": "snow-sand" },
+    { "if": { "environment": { "in": ["coast", "desert"] }, "cloudCover": { "lte": 30 }, "phase": { "eq": "day" } }, "light": "snow-sand" },
+    { "if": { "precipitation": { "gte": 0.2 } }, "light": "rain-fog" },
+    { "if": { "visibility": { "lte": 2000 } }, "light": "rain-fog" },
+    { "if": { "phase": { "eq": "golden" }, "facingSun": { "eq": true } }, "light": "backlight" },
+    { "if": { "phase": { "eq": "golden" } }, "light": "golden-hour" },
+    { "if": { "cloudCover": { "gte": 70 } }, "light": "overcast" },
+    { "if": { "cloudCover": { "lte": 30 }, "inShade": { "eq": true } }, "light": "open-shade" },
+    { "if": { "cloudCover": { "lte": 30 } }, "light": "hard-sun" },
+    { "if": {}, "light": "light-cloud" }
+  ]
+}

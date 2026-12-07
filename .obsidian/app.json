@@ -1,0 +1,11 @@
+{
+  "useMarkdownLinks": true,
+  "newLinkFormat": "relative",
+  "attachmentFolderPath": "docs/research/attachments",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "docs/research",
+  "showFrontmatter": true,
+  "userIgnoreFilters": [
+    "catalog/generated/"
+  ]
+}

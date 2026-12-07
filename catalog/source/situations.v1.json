@@ -1,0 +1,285 @@
+[
+  {
+    "id": "sunny-landscape",
+    "name": "Sunny landscape",
+    "question": "Big view in bright sun?",
+    "mode": "A",
+    "aperture": "f/8",
+    "shutter": "auto",
+    "iso": {
+      "mode": "auto",
+      "min": 160,
+      "max": 3200,
+      "minShutter": "1/125"
+    },
+    "exposureCompensation": -0.3333,
+    "focal": "15mm",
+    "explain": "f/8 keeps everything sharp from front to back. A little darker protects the sky.",
+    "tips": [
+      "Keep the sun behind you or to the side.",
+      "Put the horizon on a third, not in the middle."
+    ],
+    "recipes": [
+      "postcard-blue",
+      "everyday-reala"
+    ],
+    "light": [
+      "sun"
+    ]
+  },
+  {
+    "id": "overcast-landscape",
+    "name": "Gray sky",
+    "question": "Cloudy and flat?",
+    "mode": "A",
+    "aperture": "f/8",
+    "shutter": "auto",
+    "iso": {
+      "mode": "auto",
+      "min": 640,
+      "max": 6400,
+      "minShutter": "1/60"
+    },
+    "exposureCompensation": 0.3333,
+    "focal": "15–23mm",
+    "explain": "Gray light is soft, so we add color in the recipe and brighten a third of a stop.",
+    "tips": [
+      "Show less sky. Gray skies look empty.",
+      "Look for color: doors, signs, plants."
+    ],
+    "recipes": [
+      "overcast-pop",
+      "bleach-drama",
+      "silver-street"
+    ],
+    "light": [
+      "overcast",
+      "rain"
+    ]
+  },
+  {
+    "id": "portrait-blur",
+    "name": "Portrait",
+    "question": "A person, background soft?",
+    "mode": "A",
+    "aperture": "widest",
+    "shutter": "auto",
+    "iso": {
+      "mode": "auto",
+      "min": 160,
+      "max": 6400,
+      "minShutter": "1/125"
+    },
+    "exposureCompensation": 0.3333,
+    "focal": "45mm",
+    "explain": "Zoom all the way in and open the aperture. The farther the background, the softer it gets.",
+    "tips": [
+      "Head and shoulders: about 1.2 m away at 45 mm.",
+      "Move the person away from walls.",
+      "Focus on the eye closest to you."
+    ],
+    "recipes": [
+      "soft-skin-daylight",
+      "gentle-mono",
+      "everyday-reala"
+    ],
+    "light": [
+      "sun",
+      "overcast",
+      "golden"
+    ]
+  },
+  {
+    "id": "golden-hour",
+    "name": "Golden hour",
+    "question": "Low, warm sun?",
+    "mode": "A",
+    "aperture": "f/5.6",
+    "shutter": "auto",
+    "iso": {
+      "mode": "auto",
+      "min": 640,
+      "max": 6400,
+      "minShutter": "1/60"
+    },
+    "exposureCompensation": -0.3333,
+    "focal": "any",
+    "explain": "A bit darker keeps the glow rich instead of washed out.",
+    "tips": [
+      "Shoot toward the light for rim light on hair.",
+      "Golden hour lasts about 40 minutes. Start early."
+    ],
+    "recipes": [
+      "golden-print",
+      "soft-skin-daylight"
+    ],
+    "light": [
+      "golden"
+    ]
+  },
+  {
+    "id": "blue-hour-city",
+    "name": "Blue hour",
+    "question": "Just after sunset, lights coming on?",
+    "mode": "A",
+    "aperture": "widest",
+    "shutter": "auto",
+    "iso": {
+      "mode": "auto",
+      "min": 320,
+      "max": 6400,
+      "minShutter": "1/15"
+    },
+    "exposureCompensation": -0.6667,
+    "focal": "15mm",
+    "explain": "Wide and open lets in the most light. The stabilizer holds 1/15 s if you brace.",
+    "tips": [
+      "Lean on a wall and exhale before you press.",
+      "Use the 2 s self-timer to avoid shake."
+    ],
+    "recipes": [
+      "blue-hour-provia",
+      "city-lights-clean"
+    ],
+    "light": [
+      "blue-hour"
+    ]
+  },
+  {
+    "id": "night-city-handheld",
+    "name": "Night city",
+    "question": "Dark streets, no tripod?",
+    "mode": "A",
+    "aperture": "widest",
+    "shutter": "auto",
+    "iso": {
+      "mode": "auto",
+      "min": 320,
+      "max": 6400,
+      "minShutter": "1/30"
+    },
+    "exposureCompensation": -0.3333,
+    "focal": "15mm",
+    "explain": "Wide angle, open aperture and ISO up to 6400. A little darker keeps lights from burning out.",
+    "tips": [
+      "Stay at 15 mm: it lets in the most light.",
+      "Grain off and noise reduction 0 keep it clean."
+    ],
+    "recipes": [
+      "city-lights-clean",
+      "blue-hour-provia"
+    ],
+    "light": [
+      "night"
+    ]
+  },
+  {
+    "id": "indoor-people",
+    "name": "Indoors",
+    "question": "Restaurant, museum or home?",
+    "mode": "A",
+    "aperture": "widest",
+    "shutter": "auto",
+    "iso": {
+      "mode": "auto",
+      "min": 160,
+      "max": 6400,
+      "minShutter": "1/60"
+    },
+    "exposureCompensation": 0.3333,
+    "focal": "15mm",
+    "explain": "People move, so the shutter stays at 1/60 s or faster and ISO goes up instead.",
+    "tips": [
+      "Sit people facing a window.",
+      "Avoid the flash. Keep the warm light."
+    ],
+    "recipes": [
+      "warm-interior",
+      "everyday-reala"
+    ],
+    "light": [
+      "indoor"
+    ]
+  },
+  {
+    "id": "moving-subject",
+    "name": "Moving subject",
+    "question": "Kids, pets, bikes, sports?",
+    "mode": "S",
+    "aperture": "auto",
+    "shutter": "1/500",
+    "iso": {
+      "mode": "auto",
+      "min": 160,
+      "max": 6400
+    },
+    "exposureCompensation": 0,
+    "focal": "any",
+    "explain": "1/500 s freezes most motion. The camera picks the aperture.",
+    "tips": [
+      "Use continuous focus (AF-C).",
+      "Shoot a short burst."
+    ],
+    "recipes": [
+      "street-chrome",
+      "everyday-reala"
+    ],
+    "light": [
+      "sun",
+      "overcast"
+    ]
+  },
+  {
+    "id": "long-exposure",
+    "name": "Long exposure",
+    "question": "On a tripod, want silky water or light trails?",
+    "mode": "M",
+    "aperture": "f/8",
+    "shutter": "2s",
+    "iso": {
+      "mode": "fixed",
+      "value": 160
+    },
+    "exposureCompensation": 0,
+    "focal": "15mm",
+    "explain": "Lowest ISO and a slow shutter. The 2 s timer avoids touching the camera.",
+    "tips": [
+      "Turn the stabilizer off on a tripod.",
+      "Too bright? Close to f/11 or shorten the time."
+    ],
+    "recipes": [
+      "blue-hour-provia",
+      "city-lights-clean"
+    ],
+    "light": [
+      "night",
+      "blue-hour"
+    ]
+  },
+  {
+    "id": "sunset-silhouette",
+    "name": "Silhouette",
+    "question": "Person or tower against a bright sky?",
+    "mode": "A",
+    "aperture": "f/8",
+    "shutter": "auto",
+    "iso": {
+      "mode": "fixed",
+      "value": 160
+    },
+    "exposureCompensation": -1,
+    "focal": "any",
+    "explain": "One stop darker turns the subject black against a colorful sky.",
+    "tips": [
+      "Keep a gap between the subject and other shapes."
+    ],
+    "recipes": [
+      "golden-print",
+      "postcard-blue"
+    ],
+    "light": [
+      "golden",
+      "sun"
+    ]
+  }
+]
