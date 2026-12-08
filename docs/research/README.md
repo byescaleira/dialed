@@ -17,7 +17,7 @@ Regras:
 
 | Data | Pesquisa | Decisão que destrava |
 | --- | --- | --- |
-| 2026-12-05 | [Configurar a X-M5: bancos, foto, vídeo e webcam](2026-12-05-x-m5-setup.md) | O plano C1–C4 (foto de dia, foto de noite, vídeo de dia, vídeo com pouca luz) e a webcam; notas em [notes/2026-12-05-x-m5-setup/](notes/2026-12-05-x-m5-setup/) |
+| 2026-12-05 | [Configurar a X-M5: bancos, foto, vídeo e webcam](2026-12-05-x-m5-setup.md) | O plano C1–C4 (foto de dia, foto de noite, vídeo de dia, vídeo com pouca luz) e a webcam; notas em [notes/2026-12-05-x-m5-setup/](notes/2026-12-05-x-m5-setup/) e a [lista curta de looks](notes/2026-12-05-looks-shortlist.md) |
 | 2026-12-05 | [Lentes e acessórios](2026-12-05-x-m5-lenses-and-accessories.md) | Que lente e que filtro comprar depois da lente do kit |
 | 2026-12-05 | [Técnicas criativas](2026-12-05-x-m5-creative-techniques.md) | Que técnicas em alta cabem na X-M5 e em qual banco |
 | 2026-12-06 | [Controle da X-M5 e mercado](2026-12-06-x-m5-control-and-market.md) | O que o app consegue mudar na câmera, e por qual canal |
