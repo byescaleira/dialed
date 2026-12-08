@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import json
+import math
 import re
 import sys
 from pathlib import Path
@@ -18,6 +19,10 @@ def resolve(schema, root):
 
 
 def is_type(value, kind):
+    if isinstance(kind, list):
+        return any(is_type(value, option) for option in kind)
+    if kind == "null":
+        return value is None
     if kind == "integer":
         return isinstance(value, int) and not isinstance(value, bool)
     if kind == "number":
@@ -44,6 +49,8 @@ def validate(value, schema, root, path, errors):
             errors.append(f"{path}: {value} < {schema['minimum']}")
         if "maximum" in schema and value > schema["maximum"]:
             errors.append(f"{path}: {value} > {schema['maximum']}")
+        if "exclusiveMinimum" in schema and value <= schema["exclusiveMinimum"]:
+            errors.append(f"{path}: {value} <= {schema['exclusiveMinimum']}")
     if isinstance(value, list):
         if len(value) < schema.get("minItems", 0):
             errors.append(f"{path}: fewer than {schema['minItems']} items")
@@ -359,6 +366,125 @@ def check_hardware(catalog, errors, notes):
                 line = f"{name}: [{constraint['id']}] {constraint['message']}"
                 (errors if constraint["severity"] == "error" else notes).append(line if constraint["severity"] == "error" else f"{constraint['severity']}: {line}")
 
+def nd_stops(ev100, aperture, iso, target):
+    measured = aperture ** 2 / 2 ** (ev100 + math.log2(iso / 100))
+    return math.log2(target / measured)
+
+
+def check_gear(catalog, errors, notes):
+    camera = catalog["cameras"][0]
+    lenses = {lens["id"]: lens for lens in catalog["lenses"]}
+    filters = {item["id"]: item for item in catalog["filters"]}
+    flashes = {item["id"]: item for item in catalog["flashes"]}
+    rules = catalog["gearRules"]
+    light_values = next(facet["values"] for facet in json.loads((ROOT / "source" / "taxonomy.json").read_text())["facets"] if facet["id"] == "light")
+
+    for item in catalog["filters"]:
+        name = f"filter {item['id']}"
+        if item["type"] == "nd-fixed":
+            if "stops" not in item or "stopsRange" in item:
+                errors.append(f"{name}: a fixed ND has stops, not a range")
+            else:
+                if "density" in item and abs(item["density"] / 0.3 - item["stops"]) > 0.05:
+                    errors.append(f"{name}: density {item['density']} is not {item['stops']} stops")
+                if "factor" in item and abs(math.log2(item["factor"]) - item["stops"]) > 0.05:
+                    errors.append(f"{name}: factor {item['factor']} is not {item['stops']} stops")
+        if item["type"].startswith("nd-variable"):
+            low, high = item.get("stopsRange", [0, 0])
+            if "stopsRange" not in item or low >= high:
+                errors.append(f"{name}: a variable ND needs a rising stops range")
+            if not item["needsFieldTest"]:
+                errors.append(f"{name}: a variable ND needs a field test for the X pattern and colour")
+        if (item["mount"] == "any") == ("threadMm" in item):
+            errors.append(f"{name}: a thread size goes with a screw or magnetic mount, never with any")
+
+    def denominator(text):
+        return int(text.split("/")[1])
+
+    for item in catalog["flashes"]:
+        name = f"flash {item['id']}"
+        if "hssMax" in item and item.get("hss") is not True:
+            errors.append(f"{name}: hssMax without hss")
+        if item["head"] == "fixed" and "zoomMm" in item:
+            errors.append(f"{name}: a fixed head has no zoom")
+        if "zoomMm" in item and "guideNumberAtMm" in item and not item["zoomMm"][0] <= item["guideNumberAtMm"] <= item["zoomMm"][1]:
+            errors.append(f"{name}: guide number measured outside the zoom range")
+        if "powerMin" in item and denominator(item["powerMin"]) & (denominator(item["powerMin"]) - 1):
+            errors.append(f"{name}: minimum power {item['powerMin']} is not a power of two")
+        if item["xm5Compatibility"] == "confirmed" and not any(source.get("verified") for source in item["sources"]):
+            errors.append(f"{name}: confirmed compatibility needs a verified source")
+
+    reach = rules["flashReach"]
+    if reach["syncSpeed"] != camera["drive"]["flashSync"]:
+        errors.append(f"gearRules: sync speed {reach['syncSpeed']} differs from the camera's {camera['drive']['flashSync']}")
+    if abs(reach["halfPowerFactor"] - 2 ** -0.5) > 0.001:
+        errors.append("gearRules: half power divides the reach by √2")
+
+    scene = {entry["light"]: entry for entry in catalog["exposureRules"].get("sceneEv", [])}
+    for light in light_values:
+        if light not in scene:
+            errors.append(f"exposureRules.sceneEv: no EV for light {light}")
+    for light, entry in scene.items():
+        if light not in light_values:
+            errors.append(f"exposureRules.sceneEv: light {light} not in taxonomy")
+        if entry["ev100"][0] > entry["ev100"][1]:
+            errors.append(f"exposureRules.sceneEv: {light} range reversed")
+
+    protocols = {item["id"]: item for item in catalog["measurementProtocols"]}
+    if len(protocols) != len(catalog["measurementProtocols"]):
+        errors.append("measurementProtocols: duplicate id")
+    for item in catalog["measurementProtocols"]:
+        if item["sourced"] and not item.get("sources"):
+            errors.append(f"protocol {item['id']}: sourced without sources")
+    collections = {"lens": lenses, "filter": filters, "flash": flashes, "camera": {cam["id"]: cam for cam in catalog["cameras"]}}
+    for item in catalog["measurements"]:
+        name = f"measurement {item['id']}"
+        protocol = protocols.get(item["protocol"])
+        if protocol is None:
+            errors.append(f"{name}: unknown protocol {item['protocol']}")
+        elif protocol["subject"] != item["subject"]["kind"] or protocol["unit"] != item["unit"]:
+            errors.append(f"{name}: subject or unit differs from protocol {protocol['id']}")
+        if item["subject"]["id"] not in collections[item["subject"]["kind"]]:
+            errors.append(f"{name}: unknown {item['subject']['kind']} {item['subject']['id']}")
+        for kind in ["camera", "lens", "filter", "flash"]:
+            if kind in item and item[kind] not in collections[kind]:
+                errors.append(f"{name}: unknown {kind} {item[kind]}")
+
+    def fits(lens, item):
+        return item["mount"] == "any" or ("filterThreadMm" in lens and item["threadMm"] >= lens["filterThreadMm"])
+
+    for item in catalog["filters"]:
+        if item["mount"] != "any":
+            direct = [lens["id"] for lens in catalog["lenses"] if lens.get("filterThreadMm") == item["threadMm"]]
+            stepped = [lens["id"] for lens in catalog["lenses"] if fits(lens, item) and lens.get("filterThreadMm") != item["threadMm"]]
+            notes.append(f"info: filter {item['id']}: fits {', '.join(direct) or 'no lens'} directly; with a step-up ring {', '.join(stepped) or 'none'}")
+    missing = [lens["id"] for lens in catalog["lenses"] if lens["kind"] != "manual" and "filterThreadMm" not in lens]
+    if missing:
+        notes.append(f"info: lenses without a verified filter thread: {', '.join(missing)}")
+
+    kit_lens = lenses["xc-15-45"]
+    widest = min(point["f"] for point in kit_lens["maxAperture"])
+    variable = max(item["stopsRange"][1] for item in catalog["filters"] if item["type"] == "nd-variable")
+    sun = scene["hard-sun"]["ev100"][1]
+    profiles = {profile["id"]: profile for profile in camera["video"]["profiles"]}
+    flicker = catalog["videoRules"]["regions"]["hz50"]["flickerSafeShutter"]
+    for situation in catalog["videoSituations"]:
+        if situation["nd"] == "none" or situation["aperture"] == "auto":
+            continue
+        name = f"video situation {situation['id']}"
+        aperture = widest if situation["aperture"] == "widest" else float(situation["aperture"].split("/")[1])
+        if aperture < widest:
+            notes.append(f"info: {name}: f/{aperture:g} is wider than the kit lens opens; it stops at f/{widest:g}")
+            aperture = widest
+        fps = situation["frameRate"]["hz50"]
+        target = {"180-degree": 1 / (2 * fps), "flicker-safe": seconds(flicker[0]), "fast": 1 / 250}[situation["shutterRule"]]
+        iso = max(situation["iso"]["min"], profiles[situation["profile"]]["isoMin"])
+        stops = nd_stops(sun, aperture, iso, target)
+        if stops <= 0:
+            errors.append(f"{name}: marked nd {situation['nd']} but needs no ND in full sun")
+        level = "warning" if stops > variable + rules["ndStops"]["toleranceStops"] else "info"
+        notes.append(f"{level}: {name}: needs {stops:.1f} stops of ND in full sun at f/{aperture:g}, ISO {iso}, 1/{round(1 / target)} with the kit lens (variable ND tops out at {variable:g})")
+
 
 def check_generated(generated, errors, video=False):
     facets = {facet["id"]: set(facet["values"]) for facet in json.loads((ROOT / "source" / "taxonomy.json").read_text())["facets"]}
@@ -401,11 +527,12 @@ if not errors:
     catalog["videoRecipes"] = video
     check_semantics(catalog, errors, notes)
     check_hardware(catalog, errors, notes)
+    check_gear(catalog, errors, notes)
     catalog["recipes"] = catalog["recipes"][:authored]
 for note in notes:
     if not note.startswith("info:") or "--verbose" in sys.argv:
         print(note)
 for error in errors:
     print(f"error: {error}")
-print(f"{len(catalog['recipes'])} authored + {len(generated)} generated photo recipes, {len(video)} video recipes, {len(catalog['situations'])} photo situations, {len(catalog['videoSituations'])} video situations, {len(catalog['lenses'])} lenses, {len(catalog['kits'])} kits, {len(notes)} notes, {len(errors)} errors")
+print(f"{len(catalog['recipes'])} authored + {len(generated)} generated photo recipes, {len(video)} video recipes, {len(catalog['situations'])} photo situations, {len(catalog['videoSituations'])} video situations, {len(catalog['lenses'])} lenses, {len(catalog['filters'])} filters, {len(catalog['flashes'])} flashes, {len(catalog['measurementProtocols'])} measurement protocols, {len(catalog['measurements'])} measurements, {len(catalog['kits'])} kits, {len(notes)} notes, {len(errors)} errors")
 sys.exit(1 if errors else 0)
