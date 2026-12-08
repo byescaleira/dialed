@@ -24,5 +24,6 @@ views:
 
 ## Pesquisas
 
+- [Público da X-M5 fora do Japão: comunidades, mercado e apps concorrentes](../2026-12-08-fuji-audience-communities.md)
 - [Quem compra a X-M5, onde trava e que conteúdo procura](../2026-12-07-fuji-audience.md)
 - [Controle da X-M5 pelo iPhone e mercado de receitas (2026-12-06)](../2026-12-06-x-m5-control-and-market.md)

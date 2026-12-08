@@ -32,3 +32,4 @@ Regras:
 | 2026-12-08 | [Flashes para Fuji X pequenas](2026-12-08-flashes.md) | Os campos de flash no catálogo, o alcance pelo número-guia e o HSS |
 | 2026-12-08 | [Como medir o equipamento](2026-12-08-measuring-gear.md) | O protocolo de medição caseira e o bloco de medições no catálogo |
 | 2026-12-08 | [Lentes Fuji X: fichas técnicas](2026-12-08-fuji-x-lenses.md) | Rosca de filtro, foco mínimo e ampliação das lentes do catálogo |
+| 2026-12-08 | [Público fora do Japão: comunidades, mercado e apps](2026-12-08-fuji-audience-communities.md) | O diferencial frente aos apps de receita que já gravam na câmera, a conexão como prioridade e o teste de Bluetooth na fase 1 |
