@@ -22,6 +22,7 @@ language: pt-BR
 
 1. **Gravar receita na X-M5 é por USB-C com PTP.** Dois apps fazem isso hoje e listam a X-M5: o Fuji X Weekly (desde 2026-08-20) e o FujiShare, em beta, que relê cada ajuste depois de gravar e salva um ponto de restauração antes (alta).
 2. **Por Bluetooth, nenhuma fonte aberta mostra gravação de receita.** Os projetos de engenharia reversa do Bluetooth da Fujifilm (furble, libfuji) cobrem pareamento, disparo, foco e GPS, não ajustes (média: ausência de evidência). Isso contradiz o Fuji Recipes, que cita gravação por Bluetooth na X-M5 ([pesquisa de público](2026-12-08-fuji-audience-communities.md)); fica como ponto a investigar, não como caminho do Dialed.
+   - **Atualização (2026-12-08, 2ª rodada):** o Fuji Recipes v1.22 passou a listar a X-M5 para ler e instalar receitas por Bluetooth, e o Huginn (beta) também anuncia envio por Bluetooth. O anúncio foi conferido, o mecanismo não. Ver [Conversar com a câmera](2026-12-08-camera-link-features.md).
 3. **Os códigos PTP dos ajustes principais estão no libgphoto2 e no libfuji**, mas a codificação dos valores e o endereçamento de cada banco C1–C4 não estão em nenhuma fonte aberta (alta para os códigos, conferidos no ptp.h).
 4. **A X-M5 tem 4 bancos, C1 a C4** (alta, manual conferido). O texto do Fuji X Weekly fala em C1–C7, C1–C6 ou C1–C4 conforme o modelo.
 5. **Faixas do manual conferidas:** Highlight e Shadow de −2 a +4, Color e Sharpness de −4 a +4, Clarity de −5 a +5, High ISO NR de −4 a +4 (alta). O catálogo já usa essas faixas.

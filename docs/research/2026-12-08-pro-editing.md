@@ -41,7 +41,7 @@ Pergunta: como editar uma foto com método profissional (máscaras, cor, ilumina
 3. **Para manter o look Fujifilm**, o ponto de partida é o perfil Camera Matching (Provia, Velvia, Classic Chrome…), não o Adobe Color (média). Esses perfis são aproximações da Adobe, e o look de filme se completa com:
    - grão (tamanho e rugosidade);
    - preto levantado na curva;
-   - halação, que o Lightroom não faz nativamente.
+   - halação, que chegou ao Lightroom em novembro de 2026: a ferramenta Glow (Classic 16.0 e Lightroom 10.0) tem o estilo Halation e aceita máscara (alta, conferido).
 4. **Luz se esculpe na edição** com dodge & burn: em micro (poros) e macro (formas), por pincel de exposição ou por camada cinza em Luz Suave (média). O Relight por IA do Photoshop entrou em beta em setembro de 2026, com até 3 luzes e 30 créditos generativos por uso (média, conferido).
 5. **Ética e exportação:**
    - **Fotojornalismo e concursos** (World Press Photo, Reuters) aceitam só tom, cor, recorte e limpeza; remover ou acrescentar conteúdo é proibido (média-alta).
@@ -54,11 +54,15 @@ Pergunta: como editar uma foto com método profissional (máscaras, cor, ilumina
 | Afirmação | Confiança | Fonte (URL e data) |
 | --- | --- | --- |
 | A Adobe diz que os ajustes do Develop podem ser feitos em qualquer ordem, mas é comum seguir de cima para baixo. | média | [Adobe, editar no Develop](https://helpx.adobe.com/lightroom-classic/desktop/help/applying-adjustments-develop-module-basic.html), acesso 2026-12-08 |
+| O balanço de branco vem cedo porque muda todas as cores e a exposição percebida; a exposição vem logo depois, para dar um ponto de partida equilibrado. | média-baixa (uma fonte de software) | [Zoner, 5 ajustes primeiro](https://learn.zoner.com/5-adjustments-to-make-first-in-every-photo/), 2026-03-10 |
+| Num fluxo RAW linear, balanço de branco e exposição são multiplicativos, e a ordem entre os dois pesa pouco. | baixa | [discuss.pixls.us](https://discuss.pixls.us/t/order-of-wb-and-exposure-adjustments/4904), acesso 2026-12-08 |
 | Ordem recomendada em post da comunidade Adobe: limpeza, correções globais, depois locais. Uma revisão propõe Denoise primeiro. | média | [Adobe Community, ordem das edições](https://community.adobe.com/t5/lightroom-classic-discussions/p-recommended-order-of-edits-lr-amp-cr/m-p/14046636), acesso 2026-12-08 |
 | A Adobe recomenda aplicar o Denoise antes das máscaras de IA e do Remove. | média | [Adobe, Enhance](https://helpx.adobe.com/lightroom-classic/desktop/process-and-develop-photos/enhance-details.html), acesso 2026-12-08 |
 | Sync Settings e copiar e colar levam ajustes a uma série; Match Total Exposures iguala a exposição pelos metadados. | alta | [Adobe, opções do Develop](https://helpx.adobe.com/lightroom/help/develop-module-options.html), acesso 2026-12-08 |
 | No darktable, o demosaico padrão do X-Trans é o Markesteijn 1-pass. O 3-pass é um pouco melhor e mais lento, e o VNG gera mais artefatos. | alta | [Manual do darktable, demosaic](https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/demosaic/), acesso 2026-12-08 |
 | Uma página da Adobe cita X-Trans no Raw Details e no Denoise; outra lista "Fujifilm (Non X-Trans)". | média | [Adobe, Enhance no Lightroom](https://helpx.adobe.com/lightroom/desktop/edit-photos/enhance-details.html), acesso 2026-12-08 |
+| Com o Raw Details (Lightroom Classic 14.4), não é mais preciso nitidez especial contra os "worms" do X-Trans. Em sensores de 26 MP, como o da X-M5, eles ficam menos visíveis, mas ainda existem e aumentam quanto mais se edita. O autor recomenda ligar o Raw Details em todo arquivo Fuji. | média (conferida) | [Thomas Fitzgerald, X-Trans no Lightroom em 2025](https://blog.thomasfitzgeraldphotography.com/blog/2025/7/the-best-way-to-process-fujifilm-x-trans-files-in-lightroom-in-2025), 2025-07-01 |
+| Usuários relatam artefatos em blocos em céus azuis em RAF no Lightroom (2025–2026). | baixa | [Adobe Community, suporte X-Trans](https://community.adobe.com/t5/lightroom-classic-discussions/p-improved-fuji-x-trans-support/m-p/15478821), 2025–2026 |
 
 ### Máscaras
 
@@ -78,8 +82,12 @@ Pergunta: como editar uma foto com método profissional (máscaras, cor, ilumina
 | A ferramenta Skin Tone do Capture One parte de uma pele de referência e usa Uniformity para aproximar matiz, saturação e luminosidade. | média | [Capture One, Skin Tone](https://support.captureone.com/hc/en-us/articles/360002596077), acesso 2026-12-08 |
 | O soft proof da Adobe é documentado para impressão, não para a web. | média | [Adobe, FAQ de cor](https://helpx.adobe.com/lightroom-classic/kb/color-faq.html), acesso 2026-12-08 |
 | Grão maior imita filme de ISO alto e deve ser julgado a 100%. Subir o ponto inferior da curva levanta os pretos. | média | [PetaPixel, grão de filme](https://petapixel.com/2025/09/19/how-to-emulate-film-grain-in-your-digital-photos/), 2025-09-19 |
-| O Lightroom não faz halação nativamente; há um pedido de recurso aberto. | média | [Adobe Community, halação](https://community.adobe.com/t5/idea-lightroom-classic/p:-polychromatic-film-grain-and-halation/idi-p/12433537), acesso 2026-12-08 |
+| O Glow do Lightroom Classic 16.0 e do Lightroom 10.0 (2026-11-10) tem cinco estilos: Bloom, Diffusion, Halation, Motion e Streak. Ele vale na foto toda ou por máscara, e só a quantidade muda por máscara. | alta (conferida) | [Newsshooter, Lightroom Classic 16.0](https://www.newsshooter.com/2026/11/10/adobe-releases-lightroom-classic-16-0-and-lightroom-10-0-glow-vectorscope-ai-depth-masks-and-tethering-on-lightroom-desktop/), 2026-11-10 |
+| O Lightroom para iOS ganhou o Glow na versão 12.0 (2026-11-03), com dez presets. | alta (conferida) | [Adobe, novidades do Lightroom iOS](https://lightroom.adobe.com/news/ios), 2026-11-03 |
+| O Dehancer descreve a halação como brilho vermelho-alaranjado em volta de luzes e bordas de alto contraste, e recomenda usá-la junto com o bloom. | média | [Dehancer, halação](https://www.dehancer.com/learn/article/halation), acesso 2026-12-08 |
+| No darktable, a halação sai do módulo Spektrafilm (manual 5.8) ou de bloom com cor e máscara paramétrica. | média | [Manual do darktable, Spektrafilm](https://docs.darktable.org/usermanual/5.8/en/module-reference/processing-modules/spektrafilm/), acesso 2026-12-08 |
 | Segundo a Fujifilm, o Classic Chrome é contido, com magenta suprimido e sombras frias. | média | [Fujifilm, Classic Chrome](https://www.fujifilm-x.com/en-gb/stories/film-simulation-classic-chrome/), acesso 2026-12-08 |
+| Método publicado para um look Fuji no Lightroom: perfil estilo Fuji primeiro, depois realces e ponto branco mais baixos, sombras e pretos levantados para desbotar, curva, menos saturação conforme o contraste sobe, e grão pequeno e áspero. Não há receita confiável de Classic Chrome ou Classic Neg com valores. | média | [Fstoppers, cor Fuji no Lightroom](https://fstoppers.com/gear/how-get-fuji-color-any-camera-lightroom-profiles-716979), 2025-11-12 |
 | Os perfis Camera Matching são aproximações da Adobe, e a importação costuma cair em Adobe Color. | média-baixa | [Photography Life, cores Fuji no Lightroom](https://photographylife.com/how-to-get-accurate-fuji-colors-in-lightroom/amp), acesso 2026-12-08 |
 
 ### Luz, retoque e ética
@@ -100,8 +108,11 @@ Pergunta: como editar uma foto com método profissional (máscaras, cor, ilumina
 | Afirmação | Confiança | Fonte (URL e data) |
 | --- | --- | --- |
 | O Denoise do Lightroom no iPad exige iPad Pro ou Air com chip M e 8 GB de RAM. A página não fala de iPhone. | alta | [Adobe, Denoise no iPad](https://helpx.adobe.com/lightroom/mobile/adjust-light-and-color/reduce-noise-in-photos-on-ipad-using-denoise.html), 2026-08-04 |
+| As notas do Lightroom iOS marcam o Denoise (11.5, 2026-08-03) como só iPad. A máscara de pessoas por IA (12.0) também saiu no iPad. | alta (conferida) | [Adobe, novidades do Lightroom iOS](https://lightroom.adobe.com/news/ios), 2026-11-03 |
 | O Capture One no iPad tem camadas, pincel, gradiente e máscara por IA (desde a 2.7). | média | [Capture One, iPad](https://support.captureone.com/hc/en-us/articles/8235665407517), acesso 2026-12-08 |
 | O Photomator seleciona céu, sujeito e fundo, e tem máscaras de gradiente e pincel, níveis e curvas. | média | [App Store, Photomator](https://apps.apple.com/gb/app/photomator/id1444636541), acesso 2026-12-08 |
+| O Darkroom tem máscaras por IA (sujeito, primeiro plano, fundo, céu, profundidade), máscaras de pele, cabelo e dentes em retratos, gradiente, faixa de cor e de luminância, curvas e RAW. Em 2022, as máscaras pediam o Darkroom+. | média (página de 2022) | [Darkroom, máscaras](https://darkroom.co/masks), 2022-04 |
+| O Reference Mode do iPad Pro (M4 de 11" e 13", e 12,9" de 5ª e 6ª geração) mira o branco D65 e desliga os ajustes dinâmicos da tela (True Tone, Night Shift, brilho automático). O brilho máximo fica em 1.000 nits HDR e 100 nits SDR. | alta (conferida) | [Apple, Reference Mode](https://support.apple.com/111792), 2025-09-15 |
 
 ### Exportação
 
@@ -141,11 +152,15 @@ A divisão em níveis é síntese própria a partir da ordem dos cursos e da doc
 - **"Antes de editar, acerte na câmera"**: o app aponta que balanço de branco, DR e realces e sombras da receita poupam passos 4 a 7. Esse é o diferencial de um app de câmera.
 - **Cartões de ética** nas situações de rua e documental: o que é aceitável editar para concursos e imprensa.
 - **Exportação pronta para redes** nos guias de [Da X-M5 ao iPhone](2026-12-08-after-the-shot-iphone.md): sRGB, 1080 px de largura, 4:5.
+- **Dica fixa para RAF no Lightroom:** ligar o Raw Details em todo arquivo antes de editar.
+- **Halação como passo opcional do look de filme:** o Glow com estilo Halation e máscara, no nível intermediário.
+- **Editar no iPad Pro com Reference Mode**, para quem tem o modelo, como nota do nível avançado.
 
 ## O que não trazer
 
 - **Tutoriais longos de Photoshop** (separação de frequências, retoque de pele) dentro do app: link para a fonte, não conteúdo próprio.
 - **Prometer que o perfil da Adobe é igual à câmera:** a própria Adobe trata como aproximação.
+- **Ensinar Denoise no iPhone:** no Lightroom ele é só do iPad.
 - **Ensinar HDR com gain map no nível iniciante:** o envio pelo navegador falha e muitos apps mostram errado.
 
 ## Contradições
@@ -155,12 +170,13 @@ A divisão em níveis é síntese própria a partir da ordem dos cursos e da doc
 - **Exportar em P3 ou sRGB:** P3 mostra melhor em telas calibradas; sRGB é mais seguro em apps sem gerenciamento de cor.
 - **Tamanho no Instagram:** 4:5 na ajuda oficial; 3:4 em blogs.
 - **Relight:** uma fonte disse versão principal em novembro de 2026; a conferência achou o beta de setembro e a versão 28.0 sem data confirmada.
+- **Ordem entre balanço de branco e exposição:** uma fonte diz balanço primeiro; outra diz que, em RAW linear, a ordem pesa pouco.
+- **Darkroom:** em 2022 as máscaras pediam assinatura; resumos da página atual dizem que o plano só é exigido na exportação.
 
 ## O que não foi pesquisado
 
-- Uma fonte primária que explique por que balanço de branco e exposição vêm antes da cor.
-- Receita testada para chegar ao Classic Chrome ou ao Classic Neg a partir do Adobe Color.
-- Máscaras e curvas do Darkroom; Denoise e máscaras de IA do Lightroom no iPhone.
-- O artefato "minhoca" do X-Trans no Lightroom atual, que pede teste com RAF real.
-- Currículos oficiais da Adobe e da Capture One por nível.
-- Limites de calibração e de tela no iPad.
+- Uma fonte de referência forte (Cambridge in Colour, livro) para a ordem do fluxo: as páginas abertas deram 403.
+- Receita com valores para Classic Chrome ou Classic Neg a partir dos perfis da Adobe. Só há método genérico.
+- HSL e preço atual do Darkroom.
+- Teste de 2026 do "worm" do X-Trans com o Raw Details.
+- Currículos oficiais por nível. Os cursos grátis do Capture One não têm níveis, e a página da Adobe deu 403.
