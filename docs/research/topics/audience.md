@@ -24,6 +24,7 @@ views:
 
 ## Pesquisas
 
+- [Integrações, compartilhamento e experiências: o que os apps de foto fazem e o que vale aqui](../2026-12-08-integrations-sharing.md)
 - [Loja, marca e garantia: o que pode barrar ou complicar o Dialed](../2026-12-08-store-brand-warranty.md)
 - [Outras Fujis: quais corpos o catálogo pode cobrir e como converter receitas IV → V](../2026-12-08-other-fujis.md)
 - [Público da X-M5 fora do Japão: comunidades, mercado e apps concorrentes](../2026-12-08-fuji-audience-communities.md)

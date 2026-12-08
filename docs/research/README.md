@@ -4,7 +4,7 @@ Cada pesquisa responde uma pergunta que destrava uma decisão do app. Toda afirm
 
 O repositório inteiro é um vault do Obsidian: abra a raiz dele como vault. Os links são Markdown relativos, então também funcionam no GitHub.
 
-- **Por tema:** [Foto](topics/photo.md) · [Vídeo](topics/video.md) · [Receitas](topics/recipes.md) · [Lentes](topics/lenses.md) · [Filtros, flash e medição](topics/gear.md) · [Bancos e controle](topics/custom-banks.md) · [Público e mercado](topics/audience.md) · [O app](topics/app.md)
+- **Por tema:** [Foto](topics/photo.md) · [Vídeo](topics/video.md) · [Receitas](topics/recipes.md) · [Lentes](topics/lenses.md) · [Filtros, flash e medição](topics/gear.md) · [Bancos e controle](topics/custom-banks.md) · [Público e mercado](topics/audience.md) · [Edição](topics/editing.md) · [O app](topics/app.md)
 - **Tabela filtrável:** [research.base](research.base) (Obsidian Bases), que lê `title`, `date`, `kind`, `cameras`, `topics` e `language` do cabeçalho de cada nota.
 - **Pesquisa nova:** use o modelo [_templates/research.md](_templates/research.md) e preencha o cabeçalho. `cameras` aceita outras Fujis (`x-t50`, `x100vi`…), para o vault crescer além da X-M5.
 
@@ -39,3 +39,7 @@ Regras:
 | 2026-12-08 | [Da X-M5 ao iPhone](2026-12-08-after-the-shot-iphone.md) | Os guias de importar por cabo, RAW no iPhone, F-Log2 no iPad e exportar para redes |
 | 2026-12-08 | [Lacunas de equipamento](2026-12-08-gear-gaps.md) | Roscas e lâminas que faltavam, polarizador e black mist no catálogo, status dos Godox |
 | 2026-12-08 | [Loja, marca e garantia](2026-12-08-store-brand-warranty.md) | Nome e ícone sem marca, aviso de garantia antes de gravar, checklist de privacidade |
+| 2026-12-08 | [Conversar com a câmera](2026-12-08-camera-link-features.md) | O que cada canal (Bluetooth, Wi-Fi, USB-C) permite, o fluxo "preparar a saída" e a compatibilidade por firmware |
+| 2026-12-08 | [Integrações e compartilhamento](2026-12-08-integrations-sharing.md) | Receita como arquivo, QR e cartão, App Intents e Controles, sem feed na 1.0 |
+| 2026-12-08 | [Software de edição e MCP](2026-12-08-editing-software-mcp.md) | Exportar preset e LUT, ler a receita do arquivo, nada de GPL no app, App Intents no lugar de MCP |
+| 2026-12-08 | [Editar como profissional](2026-12-08-pro-editing.md) | Os guias de edição por nível e a nota "como editar mantendo este look" |
