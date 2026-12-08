@@ -4,7 +4,7 @@ Cada pesquisa responde uma pergunta que destrava uma decisão do app. Toda afirm
 
 O repositório inteiro é um vault do Obsidian: abra a raiz dele como vault. Os links são Markdown relativos, então também funcionam no GitHub.
 
-- **Por tema:** [Foto](topics/photo.md) · [Vídeo](topics/video.md) · [Receitas](topics/recipes.md) · [Lentes](topics/lenses.md) · [Bancos e controle](topics/custom-banks.md) · [Público e mercado](topics/audience.md) · [O app](topics/app.md)
+- **Por tema:** [Foto](topics/photo.md) · [Vídeo](topics/video.md) · [Receitas](topics/recipes.md) · [Lentes](topics/lenses.md) · [Filtros, flash e medição](topics/gear.md) · [Bancos e controle](topics/custom-banks.md) · [Público e mercado](topics/audience.md) · [O app](topics/app.md)
 - **Tabela filtrável:** [research.base](research.base) (Obsidian Bases), que lê `title`, `date`, `kind`, `cameras`, `topics` e `language` do cabeçalho de cada nota.
 - **Pesquisa nova:** use o modelo [_templates/research.md](_templates/research.md) e preencha o cabeçalho. `cameras` aceita outras Fujis (`x-t50`, `x100vi`…), para o vault crescer além da X-M5.
 
@@ -28,3 +28,7 @@ Regras:
 | 2026-12-07 | [Público da X-M5](2026-12-07-fuji-audience.md) | A ordem do conteúdo pelas 10 dores reais e o tom dos textos |
 | 2026-12-07 | [Ensinar dentro do app](2026-12-07-teaching-in-app.md) | Dicas no lugar do controle, cartões por nível e simulador, sem curso |
 | 2026-12-07 | [Depois do clique](2026-12-07-after-the-shot.md) | Orientar em vez de transferir na 1.0, e os guias de XApp, RAW, LUT e redes |
+| 2026-12-08 | [Filtros para Fuji X](2026-12-08-filters.md) | A conta do ND por situação, o ND variável e os anéis adaptadores no catálogo |
+| 2026-12-08 | [Flashes para Fuji X pequenas](2026-12-08-flashes.md) | Os campos de flash no catálogo, o alcance pelo número-guia e o HSS |
+| 2026-12-08 | [Como medir o equipamento](2026-12-08-measuring-gear.md) | O protocolo de medição caseira e o bloco de medições no catálogo |
+| 2026-12-08 | [Lentes Fuji X: fichas técnicas](2026-12-08-fuji-x-lenses.md) | Rosca de filtro, foco mínimo e ampliação das lentes do catálogo |
