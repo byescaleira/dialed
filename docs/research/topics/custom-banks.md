@@ -24,6 +24,8 @@ views:
 
 ## Pesquisas
 
+- [Protocolo e faixas da X-M5 sem testar na câmera: PTP, bancos e Bluetooth](../2026-12-08-protocol-and-ranges.md)
+- [Loja, marca e garantia: o que pode barrar ou complicar o Dialed](../2026-12-08-store-brand-warranty.md)
 - [Fujifilm X-M5: Custom Settings Banks (Photo and Video), Fast Switching, and Related Limits](../notes/2026-12-05-x-m5-setup/custom-settings-mechanics.md)
 - [Controle da X-M5 pelo iPhone e mercado de receitas (2026-12-06)](../2026-12-06-x-m5-control-and-market.md)
 - [Transforme a X-M5 em seis câmeras prontas](../2026-12-05-x-m5-setup.md)

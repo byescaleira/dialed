@@ -26,6 +26,9 @@ views:
 
 ## Pesquisas
 
+- [Da X-M5 ao iPhone: importar, editar e publicar, com o que está confirmado](../2026-12-08-after-the-shot-iphone.md)
+- [Loja, marca e garantia: o que pode barrar ou complicar o Dialed](../2026-12-08-store-brand-warranty.md)
+- [Protocolo e faixas da X-M5 sem testar na câmera: PTP, bancos e Bluetooth](../2026-12-08-protocol-and-ranges.md)
 - [Público da X-M5 fora do Japão: comunidades, mercado e apps concorrentes](../2026-12-08-fuji-audience-communities.md)
 - [Como ensinar fotografia e vídeo dentro do app, sem virar curso](../2026-12-07-teaching-in-app.md)
 - [Depois do clique: transferir, converter, editar e publicar](../2026-12-07-after-the-shot.md)
