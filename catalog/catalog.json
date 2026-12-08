@@ -487,9 +487,16 @@
           "title": "Photography Blog review",
           "url": "https://www.photographyblog.com/reviews/fujifilm_xc_15_45mm_f3_5_5_6_ois_pz_review",
           "verified": true
+        },
+        {
+          "title": "Fujifilm XC15-45 specifications",
+          "url": "https://www.fujifilm-x.com/en-us/products/lenses/xc15-45mmf35-56-ois-pz/specifications/",
+          "verified": true
         }
       ],
-      "filterThreadMm": 52
+      "filterThreadMm": 52,
+      "magnification": 0.24,
+      "blades": 7
     },
     {
       "id": "xc-35-f2",
@@ -524,8 +531,17 @@
           "title": "Fujifilm XC35mm F2",
           "url": "https://fujifilm-x.com/global/products/lenses/xc35mmf2/",
           "verified": true
+        },
+        {
+          "title": "Fujifilm XC35mmF2 specifications",
+          "url": "https://www.fujifilm-x.com/en-us/products/lenses/xc35mmf2/specifications/",
+          "verified": true
         }
-      ]
+      ],
+      "filterThreadMm": 43,
+      "minFocusCm": 35,
+      "magnification": 0.14,
+      "blades": 9
     },
     {
       "id": "xf-27-f28-r-wr",
@@ -559,8 +575,17 @@
           "title": "Fujifilm XF27mm F2.8 R WR",
           "url": "https://fujifilm-x.com/global/products/lenses/xf27mmf28-r-wr/",
           "verified": true
+        },
+        {
+          "title": "Fujifilm XF27mmF2.8 R WR specifications",
+          "url": "https://www.fujifilm-x.com/en-us/products/lenses/xf27mmf28-r-wr/specifications/",
+          "verified": true
         }
-      ]
+      ],
+      "filterThreadMm": 39,
+      "minFocusCm": 34,
+      "magnification": 0.1,
+      "blades": 7
     },
     {
       "id": "xf-23-f28-r-wr",
@@ -596,8 +621,16 @@
           "title": "Fujifilm XF23mm F2.8 R WR",
           "url": "https://fujifilm-x.com/global/products/lenses/xf23mmf28-r-wr/",
           "verified": true
+        },
+        {
+          "title": "Fujifilm XF23mmF2.8 R WR specifications",
+          "url": "https://www.fujifilm-x.com/en-us/products/lenses/xf23mmf28-r-wr/specifications/",
+          "verified": true
         }
-      ]
+      ],
+      "filterThreadMm": 39,
+      "magnification": 0.15,
+      "blades": 11
     },
     {
       "id": "xf-23-f2-r-wr",
@@ -632,8 +665,17 @@
           "title": "Fujifilm XF23mm F2 R WR",
           "url": "https://fujifilm-x.com/global/products/lenses/xf23mmf2-r-wr/",
           "verified": true
+        },
+        {
+          "title": "Fujifilm XF23mmF2 R WR specifications",
+          "url": "https://www.fujifilm-x.com/en-us/products/lenses/xf23mmf2-r-wr/specifications/",
+          "verified": true
         }
-      ]
+      ],
+      "filterThreadMm": 43,
+      "minFocusCm": 22,
+      "magnification": 0.13,
+      "blades": 9
     },
     {
       "id": "xf-16-50-f28-48",
@@ -716,9 +758,16 @@
           "title": "Fujifilm XF16-80mm F4 R OIS WR",
           "url": "https://fujifilm-x.com/global/products/lenses/xf16-80mmf4-r-ois-wr/",
           "verified": true
+        },
+        {
+          "title": "Fujifilm XF16-80 specifications",
+          "url": "https://www.fujifilm-x.com/en-us/products/lenses/xf16-80mmf4-r-ois-wr/specifications/",
+          "verified": true
         }
       ],
-      "filterThreadMm": 72
+      "filterThreadMm": 72,
+      "magnification": 0.25,
+      "blades": 9
     },
     {
       "id": "xc-50-230-ois-ii",
@@ -757,8 +806,17 @@
           "title": "Fujifilm XC50-230mm OIS II",
           "url": "https://fujifilm-x.com/global/products/lenses/xc50-230mmf45-67-ois-ii/",
           "verified": true
+        },
+        {
+          "title": "Fujifilm XC50-230 II specifications",
+          "url": "https://www.fujifilm-x.com/en-us/products/lenses/xc50-230mmf45-67-ois-ii/specifications/",
+          "verified": true
         }
-      ]
+      ],
+      "filterThreadMm": 58,
+      "minFocusCm": 110,
+      "magnification": 0.2,
+      "blades": 7
     },
     {
       "id": "sigma-18-50-f28",
@@ -853,7 +911,10 @@
           "url": "https://www.sigma-global.com/en/lenses/c023_10_18_28/specification.html",
           "verified": true
         }
-      ]
+      ],
+      "filterThreadMm": 67,
+      "magnification": 0.25,
+      "blades": 7
     },
     {
       "id": "viltrox-25-f17-air",
@@ -888,8 +949,16 @@
           "title": "Wex, Viltrox 25mm F1.7 Air",
           "url": "https://www.wexphotovideo.com/viltrox-af-25mm-f1-7-air-aps-c-lens-for-fujifilm-x-3236716/",
           "verified": false
+        },
+        {
+          "title": "OpticalLimits, Viltrox 25mm F1.7 review",
+          "url": "https://opticallimits.com/fujifilm/viltrox-25mm-f-1-7-xf-review",
+          "verified": true
         }
-      ]
+      ],
+      "filterThreadMm": 52,
+      "magnification": 0.11,
+      "blades": 9
     },
     {
       "id": "viltrox-35-f17-air",
@@ -924,8 +993,16 @@
           "title": "PetaPixel, Viltrox 35mm F1.7 Air",
           "url": "https://petapixel.com/pixelmeter/viltrox-af-35mm-f1-7-air/",
           "verified": false
+        },
+        {
+          "title": "Lenstip, Viltrox AF 35 mm f/1.7 Air specifications",
+          "url": "https://www.lenstip.com/2195-Viltrox_AF_35_mm_f_1.7_Air-lens_specifications.html",
+          "verified": true
         }
-      ]
+      ],
+      "filterThreadMm": 52,
+      "magnification": 0.13,
+      "blades": 9
     },
     {
       "id": "viltrox-56-f17",
@@ -959,8 +1036,16 @@
           "title": "Adorama, Viltrox 56mm F1.7",
           "url": "https://www.adorama.com/vt56f17fjx.html",
           "verified": false
+        },
+        {
+          "title": "Lenstip, Viltrox AF 56 mm f/1.7 Air specifications",
+          "url": "https://www.lenstip.com/2122-Viltrox_AF_56_mm_f_1.7_Air-lens_specifications.html",
+          "verified": true
         }
-      ]
+      ],
+      "filterThreadMm": 52,
+      "magnification": 0.11,
+      "blades": 9
     },
     {
       "id": "ttartisan-af-27-f28",
@@ -994,8 +1079,15 @@
           "title": "Adorama, TTArtisan AF 27mm F2.8",
           "url": "https://www.adorama.com/ttaf2728xb.html",
           "verified": false
+        },
+        {
+          "title": "Sans Mirror, TTArtisan AF 27mm f/2.8",
+          "url": "https://www.sansmirror.com/lenses/lens-database/other-lens-makers-autofocus/ttartisans/ttartisans-27mm-f28-xf.html",
+          "verified": true
         }
-      ]
+      ],
+      "filterThreadMm": 39,
+      "blades": 7
     },
     {
       "id": "xf-50-f2-r-wr",
@@ -1378,14 +1470,15 @@
       ],
       "sources": [
         {
-          "title": "Dialed research, Fuji X lenses (search summary)",
-          "url": "https://github.com/byescaleira/dialed/blob/main/docs/research/2026-12-08-fuji-x-lenses.md",
-          "verified": false
+          "title": "Fujifilm XF30mm Macro specifications",
+          "url": "https://www.fujifilm-x.com/en-us/products/lenses/xf30mmf28-r-lm-wr-macro/specifications/",
+          "verified": true
         }
       ],
       "apertureRing": true,
       "minAperture": 22,
-      "notes": "1:1 at 10 cm. Specifications came from a search summary, not the page itself."
+      "notes": "1:1 at 10 cm. Specifications came from a search summary, not the page itself.",
+      "blades": 9
     },
     {
       "id": "xf-8-f35-r-wr",
@@ -1714,6 +1807,11 @@
           "title": "Fujifilm XF18-55mmF2.8-4 R LM OIS specifications",
           "url": "https://www.fujifilm-x.com/global/products/lenses/xf18-55mmf28-4-r-lm-ois/specifications/",
           "verified": true
+        },
+        {
+          "title": "Fujifilm XF18-55 specifications (en-ph)",
+          "url": "https://www.fujifilm-x.com/en-ph/products/lenses/xf18-55mmf28-4-r-lm-ois/specifications",
+          "verified": true
         }
       ]
     },
@@ -1954,6 +2052,54 @@
         {
           "title": "K&F, variable ND X pattern",
           "url": "https://www.kfconcept.com/blog/variable-nd-filter-x-pattern",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "generic-cpl",
+      "name": "Circular polarizer",
+      "type": "cpl",
+      "stopsRange": [
+        1,
+        2
+      ],
+      "mount": "any",
+      "notes": "Loss depends on the model and on the angle to the light: about 1 stop for high-transmission glass, up to 2 for standard. Strongest at 90° from the sun; uneven skies on wide angles.",
+      "needsFieldTest": true,
+      "sources": [
+        {
+          "title": "The-Digital-Picture, circular polarizer tests",
+          "url": "https://the-digital-picture.com/Reviews/Circular-Polarizer-Filters.aspx",
+          "verified": true
+        },
+        {
+          "title": "Fstoppers, B+W XS-Pro Kaesemann review",
+          "url": "https://fstoppers.com/originals/fstoppers-reviews-bw-xs-pro-kaesemann-high-transmission-circular-polarizer-mrc-197923",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "generic-black-mist-1-8",
+      "name": "Black mist 1/8",
+      "type": "diffusion",
+      "stopsRange": [
+        0,
+        0.3333
+      ],
+      "mount": "any",
+      "notes": "Softens highlights and keeps skin detail; 1/4 spreads highlights more and lowers contrast further. Subtle in low light.",
+      "needsFieldTest": true,
+      "sources": [
+        {
+          "title": "K&F Concept, black mist filter guide",
+          "url": "https://www.kfconcept.com/learning-center/black-mist-filter-guide",
+          "verified": true
+        },
+        {
+          "title": "Hoya, Black Mist 1/4",
+          "url": "https://hoyafilter.com/product/craft_sq100_black_mist_1_4",
           "verified": true
         }
       ]
@@ -2635,7 +2781,13 @@
       "level": "pro",
       "appliesTo": "photo",
       "transfer": "custom-slot",
-      "rangeVerified": true
+      "rangeVerified": true,
+      "ptp": {
+        "code": "0xD030",
+        "kind": "property",
+        "source": "libgphoto2",
+        "verified": false
+      }
     },
     {
       "id": "whiteBalance",
@@ -2868,7 +3020,13 @@
       "level": "pro",
       "appliesTo": "photo",
       "transfer": "custom-slot",
-      "rangeVerified": true
+      "rangeVerified": true,
+      "ptp": {
+        "code": "0xD032",
+        "kind": "property",
+        "source": "libgphoto2",
+        "verified": false
+      }
     },
     {
       "id": "exposureMode",

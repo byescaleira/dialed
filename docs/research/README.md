@@ -32,3 +32,10 @@ Regras:
 | 2026-12-08 | [Flashes para Fuji X pequenas](2026-12-08-flashes.md) | Os campos de flash no catálogo, o alcance pelo número-guia e o HSS |
 | 2026-12-08 | [Como medir o equipamento](2026-12-08-measuring-gear.md) | O protocolo de medição caseira e o bloco de medições no catálogo |
 | 2026-12-08 | [Lentes Fuji X: fichas técnicas](2026-12-08-fuji-x-lenses.md) | Rosca de filtro, foco mínimo e ampliação das lentes do catálogo |
+| 2026-12-08 | [Público fora do Japão: comunidades, mercado e apps](2026-12-08-fuji-audience-communities.md) | O diferencial frente aos apps de receita que já gravam na câmera, a conexão como prioridade e o teste de Bluetooth na fase 1 |
+| 2026-12-08 | [Protocolo e faixas sem testar na câmera](2026-12-08-protocol-and-ranges.md) | USB-C como único canal de gravação, backup e leitura de volta, e os códigos PTP no catálogo |
+| 2026-12-08 | [Outras Fujis e a conversão IV → V](2026-12-08-other-fujis.md) | Que corpos o catálogo cobre depois da 1.0 e a importação de receitas antigas |
+| 2026-12-08 | [Gêneros que faltavam, bateria, calor e webcam](2026-12-08-genres-video-webcam.md) | Situações de produto, interiores, neve, praia e chuva; avisos de bateria e calor; o guia de webcam |
+| 2026-12-08 | [Da X-M5 ao iPhone](2026-12-08-after-the-shot-iphone.md) | Os guias de importar por cabo, RAW no iPhone, F-Log2 no iPad e exportar para redes |
+| 2026-12-08 | [Lacunas de equipamento](2026-12-08-gear-gaps.md) | Roscas e lâminas que faltavam, polarizador e black mist no catálogo, status dos Godox |
+| 2026-12-08 | [Loja, marca e garantia](2026-12-08-store-brand-warranty.md) | Nome e ícone sem marca, aviso de garantia antes de gravar, checklist de privacidade |
