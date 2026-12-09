@@ -1,7 +1,7 @@
 {
   "$schema": "./schema.json",
-  "schemaVersion": "3.0.0",
-  "updated": "2026-12-07",
+  "schemaVersion": "4.0.0",
+  "updated": "2026-12-08",
   "levels": [
     {
       "id": "beginner",
@@ -487,8 +487,16 @@
           "title": "Photography Blog review",
           "url": "https://www.photographyblog.com/reviews/fujifilm_xc_15_45mm_f3_5_5_6_ois_pz_review",
           "verified": true
+        },
+        {
+          "title": "Fujifilm XC15-45 specifications",
+          "url": "https://www.fujifilm-x.com/en-us/products/lenses/xc15-45mmf35-56-ois-pz/specifications/",
+          "verified": true
         }
-      ]
+      ],
+      "filterThreadMm": 52,
+      "magnification": 0.24,
+      "blades": 7
     },
     {
       "id": "xc-35-f2",
@@ -523,8 +531,17 @@
           "title": "Fujifilm XC35mm F2",
           "url": "https://fujifilm-x.com/global/products/lenses/xc35mmf2/",
           "verified": true
+        },
+        {
+          "title": "Fujifilm XC35mmF2 specifications",
+          "url": "https://www.fujifilm-x.com/en-us/products/lenses/xc35mmf2/specifications/",
+          "verified": true
         }
-      ]
+      ],
+      "filterThreadMm": 43,
+      "minFocusCm": 35,
+      "magnification": 0.14,
+      "blades": 9
     },
     {
       "id": "xf-27-f28-r-wr",
@@ -558,8 +575,17 @@
           "title": "Fujifilm XF27mm F2.8 R WR",
           "url": "https://fujifilm-x.com/global/products/lenses/xf27mmf28-r-wr/",
           "verified": true
+        },
+        {
+          "title": "Fujifilm XF27mmF2.8 R WR specifications",
+          "url": "https://www.fujifilm-x.com/en-us/products/lenses/xf27mmf28-r-wr/specifications/",
+          "verified": true
         }
-      ]
+      ],
+      "filterThreadMm": 39,
+      "minFocusCm": 34,
+      "magnification": 0.1,
+      "blades": 7
     },
     {
       "id": "xf-23-f28-r-wr",
@@ -595,8 +621,16 @@
           "title": "Fujifilm XF23mm F2.8 R WR",
           "url": "https://fujifilm-x.com/global/products/lenses/xf23mmf28-r-wr/",
           "verified": true
+        },
+        {
+          "title": "Fujifilm XF23mmF2.8 R WR specifications",
+          "url": "https://www.fujifilm-x.com/en-us/products/lenses/xf23mmf28-r-wr/specifications/",
+          "verified": true
         }
-      ]
+      ],
+      "filterThreadMm": 39,
+      "magnification": 0.15,
+      "blades": 11
     },
     {
       "id": "xf-23-f2-r-wr",
@@ -631,8 +665,17 @@
           "title": "Fujifilm XF23mm F2 R WR",
           "url": "https://fujifilm-x.com/global/products/lenses/xf23mmf2-r-wr/",
           "verified": true
+        },
+        {
+          "title": "Fujifilm XF23mmF2 R WR specifications",
+          "url": "https://www.fujifilm-x.com/en-us/products/lenses/xf23mmf2-r-wr/specifications/",
+          "verified": true
         }
-      ]
+      ],
+      "filterThreadMm": 43,
+      "minFocusCm": 22,
+      "magnification": 0.13,
+      "blades": 9
     },
     {
       "id": "xf-16-50-f28-48",
@@ -673,7 +716,8 @@
           "url": "https://fujifilm-x.com/global/products/lenses/xf16-50mmf28-48-r-lm-wr/",
           "verified": true
         }
-      ]
+      ],
+      "filterThreadMm": 58
     },
     {
       "id": "xf-16-80-f4-ois",
@@ -714,8 +758,16 @@
           "title": "Fujifilm XF16-80mm F4 R OIS WR",
           "url": "https://fujifilm-x.com/global/products/lenses/xf16-80mmf4-r-ois-wr/",
           "verified": true
+        },
+        {
+          "title": "Fujifilm XF16-80 specifications",
+          "url": "https://www.fujifilm-x.com/en-us/products/lenses/xf16-80mmf4-r-ois-wr/specifications/",
+          "verified": true
         }
-      ]
+      ],
+      "filterThreadMm": 72,
+      "magnification": 0.25,
+      "blades": 9
     },
     {
       "id": "xc-50-230-ois-ii",
@@ -754,8 +806,17 @@
           "title": "Fujifilm XC50-230mm OIS II",
           "url": "https://fujifilm-x.com/global/products/lenses/xc50-230mmf45-67-ois-ii/",
           "verified": true
+        },
+        {
+          "title": "Fujifilm XC50-230 II specifications",
+          "url": "https://www.fujifilm-x.com/en-us/products/lenses/xc50-230mmf45-67-ois-ii/specifications/",
+          "verified": true
         }
-      ]
+      ],
+      "filterThreadMm": 58,
+      "minFocusCm": 110,
+      "magnification": 0.2,
+      "blades": 7
     },
     {
       "id": "sigma-18-50-f28",
@@ -806,7 +867,8 @@
           "url": "https://www.photographyblog.com/reviews/sigma_18_50mm_f2_8_dc_dn_review/sharpness_4",
           "verified": true
         }
-      ]
+      ],
+      "filterThreadMm": 55
     },
     {
       "id": "sigma-10-18-f28",
@@ -849,7 +911,10 @@
           "url": "https://www.sigma-global.com/en/lenses/c023_10_18_28/specification.html",
           "verified": true
         }
-      ]
+      ],
+      "filterThreadMm": 67,
+      "magnification": 0.25,
+      "blades": 7
     },
     {
       "id": "viltrox-25-f17-air",
@@ -884,8 +949,16 @@
           "title": "Wex, Viltrox 25mm F1.7 Air",
           "url": "https://www.wexphotovideo.com/viltrox-af-25mm-f1-7-air-aps-c-lens-for-fujifilm-x-3236716/",
           "verified": false
+        },
+        {
+          "title": "OpticalLimits, Viltrox 25mm F1.7 review",
+          "url": "https://opticallimits.com/fujifilm/viltrox-25mm-f-1-7-xf-review",
+          "verified": true
         }
-      ]
+      ],
+      "filterThreadMm": 52,
+      "magnification": 0.11,
+      "blades": 9
     },
     {
       "id": "viltrox-35-f17-air",
@@ -920,8 +993,16 @@
           "title": "PetaPixel, Viltrox 35mm F1.7 Air",
           "url": "https://petapixel.com/pixelmeter/viltrox-af-35mm-f1-7-air/",
           "verified": false
+        },
+        {
+          "title": "Lenstip, Viltrox AF 35 mm f/1.7 Air specifications",
+          "url": "https://www.lenstip.com/2195-Viltrox_AF_35_mm_f_1.7_Air-lens_specifications.html",
+          "verified": true
         }
-      ]
+      ],
+      "filterThreadMm": 52,
+      "magnification": 0.13,
+      "blades": 9
     },
     {
       "id": "viltrox-56-f17",
@@ -955,8 +1036,16 @@
           "title": "Adorama, Viltrox 56mm F1.7",
           "url": "https://www.adorama.com/vt56f17fjx.html",
           "verified": false
+        },
+        {
+          "title": "Lenstip, Viltrox AF 56 mm f/1.7 Air specifications",
+          "url": "https://www.lenstip.com/2122-Viltrox_AF_56_mm_f_1.7_Air-lens_specifications.html",
+          "verified": true
         }
-      ]
+      ],
+      "filterThreadMm": 52,
+      "magnification": 0.11,
+      "blades": 9
     },
     {
       "id": "ttartisan-af-27-f28",
@@ -990,6 +1079,834 @@
           "title": "Adorama, TTArtisan AF 27mm F2.8",
           "url": "https://www.adorama.com/ttaf2728xb.html",
           "verified": false
+        },
+        {
+          "title": "Sans Mirror, TTArtisan AF 27mm f/2.8",
+          "url": "https://www.sansmirror.com/lenses/lens-database/other-lens-makers-autofocus/ttartisans/ttartisans-27mm-f28-xf.html",
+          "verified": true
+        }
+      ],
+      "filterThreadMm": 39,
+      "blades": 7
+    },
+    {
+      "id": "xf-50-f2-r-wr",
+      "name": "XF50mmF2 R WR",
+      "maker": "Fujifilm",
+      "kind": "prime",
+      "focalRange": [
+        50,
+        50
+      ],
+      "maxAperture": [
+        {
+          "focal": 50,
+          "f": 2
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "powerZoom": false,
+      "cropFactor": 1.5,
+      "weightG": 200,
+      "minFocusCm": 39,
+      "filterThreadMm": 46,
+      "magnification": 0.15,
+      "goodFor": [
+        "portrait",
+        "street",
+        "food",
+        "events"
+      ],
+      "sources": [
+        {
+          "title": "Fujifilm XF50mmF2 specifications",
+          "url": "https://www.fujifilm-x.com/en-us/products/lenses/xf50mmf2-r-wr/specifications/",
+          "verified": true
+        },
+        {
+          "title": "Digital Camera World, XF50mm f/2 review",
+          "url": "https://digitalcameraworld.com/reviews/fujifilm-fujinon-xf50mm-f2-r-wr-review",
+          "verified": true
+        }
+      ],
+      "apertureRing": true,
+      "minAperture": 16,
+      "blades": 9,
+      "notes": "About 76 mm equivalent. Quiet stepping motor, sharp at f/2. No OIS, so the handheld floor is 1/80 or faster on the X-M5."
+    },
+    {
+      "id": "xf-35-f2-r-wr",
+      "name": "XF35mmF2 R WR",
+      "maker": "Fujifilm",
+      "kind": "prime",
+      "focalRange": [
+        35,
+        35
+      ],
+      "maxAperture": [
+        {
+          "focal": 35,
+          "f": 2
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "powerZoom": false,
+      "cropFactor": 1.5,
+      "weightG": 170,
+      "minFocusCm": 35,
+      "filterThreadMm": 43,
+      "magnification": 0.135,
+      "goodFor": [
+        "street",
+        "portrait",
+        "travel",
+        "family",
+        "food"
+      ],
+      "sources": [
+        {
+          "title": "Fujifilm XF35mmF2 specifications",
+          "url": "https://www.fujifilm-x.com/en-us/products/lenses/xf35mmf2-r-wr/specifications/",
+          "verified": true
+        },
+        {
+          "title": "Digital Camera World, best lenses for the X-M5",
+          "url": "https://www.digitalcameraworld.com/buying-guides/best-lenses-for-the-fujifilm-x-m5",
+          "verified": true
+        },
+        {
+          "title": "Fujifilm, your second lens",
+          "url": "https://fujifilm-x.com/en-in/stories/beginner-month-10-lens-choices-37-your-second-lens/",
+          "verified": false
+        }
+      ],
+      "apertureRing": true,
+      "minAperture": 16,
+      "blades": 9,
+      "notes": "The most cited second lens for an X-M5 owner."
+    },
+    {
+      "id": "xf-35-f14-r",
+      "name": "XF35mmF1.4 R",
+      "maker": "Fujifilm",
+      "kind": "prime",
+      "focalRange": [
+        35,
+        35
+      ],
+      "maxAperture": [
+        {
+          "focal": 35,
+          "f": 1.4
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "powerZoom": false,
+      "cropFactor": 1.5,
+      "weightG": 187,
+      "minFocusCm": 28,
+      "filterThreadMm": 52,
+      "magnification": 0.17,
+      "goodFor": [
+        "street",
+        "portrait",
+        "night-city",
+        "food"
+      ],
+      "sources": [
+        {
+          "title": "Fujifilm XF35mmF1.4 R specifications",
+          "url": "https://www.fujifilm-x.com/global/products/lenses/xf35mmf14-r/specifications/",
+          "verified": true
+        }
+      ],
+      "apertureRing": true,
+      "minAperture": 16,
+      "blades": 7
+    },
+    {
+      "id": "xf-33-f14-r-lm-wr",
+      "name": "XF33mmF1.4 R LM WR",
+      "maker": "Fujifilm",
+      "kind": "prime",
+      "focalRange": [
+        33,
+        33
+      ],
+      "maxAperture": [
+        {
+          "focal": 33,
+          "f": 1.4
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "powerZoom": false,
+      "cropFactor": 1.5,
+      "weightG": 360,
+      "minFocusCm": 30,
+      "filterThreadMm": 58,
+      "magnification": 0.15,
+      "goodFor": [
+        "street",
+        "portrait",
+        "night-city",
+        "events",
+        "cinematic"
+      ],
+      "sources": [
+        {
+          "title": "Fujifilm XF33mmF1.4 R LM WR specifications",
+          "url": "https://www.fujifilm-x.com/global/products/lenses/xf33mmf14-r-lm-wr/specifications/",
+          "verified": true
+        }
+      ],
+      "apertureRing": true,
+      "minAperture": 16,
+      "blades": 9,
+      "notes": "Linear motor; Fujifilm calls its focus breathing imperceptible."
+    },
+    {
+      "id": "xf-18-f14-r-lm-wr",
+      "name": "XF18mmF1.4 R LM WR",
+      "maker": "Fujifilm",
+      "kind": "prime",
+      "focalRange": [
+        18,
+        18
+      ],
+      "maxAperture": [
+        {
+          "focal": 18,
+          "f": 1.4
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "powerZoom": false,
+      "cropFactor": 1.5,
+      "weightG": 370,
+      "minFocusCm": 20,
+      "filterThreadMm": 62,
+      "magnification": 0.15,
+      "goodFor": [
+        "street",
+        "interiors",
+        "vlog",
+        "night-city",
+        "travel"
+      ],
+      "sources": [
+        {
+          "title": "Fujifilm XF18mmF1.4 R LM WR specifications",
+          "url": "https://www.fujifilm-x.com/global/products/lenses/xf18mmf14-r-lm-wr/specifications/",
+          "verified": true
+        }
+      ],
+      "apertureRing": true,
+      "minAperture": 16,
+      "blades": 9
+    },
+    {
+      "id": "xf-23-f14-r-lm-wr",
+      "name": "XF23mmF1.4 R LM WR",
+      "maker": "Fujifilm",
+      "kind": "prime",
+      "focalRange": [
+        23,
+        23
+      ],
+      "maxAperture": [
+        {
+          "focal": 23,
+          "f": 1.4
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "powerZoom": false,
+      "cropFactor": 1.5,
+      "weightG": 375,
+      "minFocusCm": 19,
+      "filterThreadMm": 58,
+      "magnification": 0.2,
+      "goodFor": [
+        "street",
+        "travel",
+        "night-city",
+        "events",
+        "food"
+      ],
+      "sources": [
+        {
+          "title": "Fujifilm XF23mmF1.4 R LM WR specifications",
+          "url": "https://www.fujifilm-x.com/global/products/lenses/xf23mmf14-r-lm-wr/specifications/",
+          "verified": true
+        }
+      ],
+      "apertureRing": true,
+      "minAperture": 16,
+      "blades": 9
+    },
+    {
+      "id": "xf-16-f28-r-wr",
+      "name": "XF16mmF2.8 R WR",
+      "maker": "Fujifilm",
+      "kind": "prime",
+      "focalRange": [
+        16,
+        16
+      ],
+      "maxAperture": [
+        {
+          "focal": 16,
+          "f": 2.8
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "powerZoom": false,
+      "cropFactor": 1.5,
+      "weightG": 155,
+      "minFocusCm": 17,
+      "filterThreadMm": 49,
+      "magnification": 0.13,
+      "goodFor": [
+        "landscape",
+        "architecture",
+        "interiors",
+        "vlog",
+        "travel"
+      ],
+      "sources": [
+        {
+          "title": "Fujifilm XF16mmF2.8 R WR specifications",
+          "url": "https://www.fujifilm-x.com/global/products/lenses/xf16mmf28-r-wr/specifications/",
+          "verified": true
+        }
+      ],
+      "apertureRing": true,
+      "minAperture": 22,
+      "blades": 9
+    },
+    {
+      "id": "xf-56-f12-r-wr",
+      "name": "XF56mmF1.2 R WR",
+      "maker": "Fujifilm",
+      "kind": "prime",
+      "focalRange": [
+        56,
+        56
+      ],
+      "maxAperture": [
+        {
+          "focal": 56,
+          "f": 1.2
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "powerZoom": false,
+      "cropFactor": 1.5,
+      "weightG": 445,
+      "minFocusCm": 50,
+      "filterThreadMm": 67,
+      "magnification": 0.14,
+      "goodFor": [
+        "portrait",
+        "events",
+        "concert"
+      ],
+      "sources": [
+        {
+          "title": "Fujifilm XF56mmF1.2 R WR specifications",
+          "url": "https://www.fujifilm-x.com/global/products/lenses/xf56mmf12-r-wr/specifications/",
+          "verified": true
+        }
+      ],
+      "apertureRing": true,
+      "minAperture": 16,
+      "blades": 11
+    },
+    {
+      "id": "xf-30-f28-r-lm-wr-macro",
+      "name": "XF30mmF2.8 R LM WR Macro",
+      "maker": "Fujifilm",
+      "kind": "prime",
+      "focalRange": [
+        30,
+        30
+      ],
+      "maxAperture": [
+        {
+          "focal": 30,
+          "f": 2.8
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "powerZoom": false,
+      "cropFactor": 1.5,
+      "weightG": 195,
+      "minFocusCm": 10,
+      "filterThreadMm": 43,
+      "magnification": 1.0,
+      "goodFor": [
+        "close-up",
+        "product",
+        "food"
+      ],
+      "sources": [
+        {
+          "title": "Fujifilm XF30mm Macro specifications",
+          "url": "https://www.fujifilm-x.com/en-us/products/lenses/xf30mmf28-r-lm-wr-macro/specifications/",
+          "verified": true
+        }
+      ],
+      "apertureRing": true,
+      "minAperture": 22,
+      "notes": "1:1 at 10 cm. Specifications came from a search summary, not the page itself.",
+      "blades": 9
+    },
+    {
+      "id": "xf-8-f35-r-wr",
+      "name": "XF8mmF3.5 R WR",
+      "maker": "Fujifilm",
+      "kind": "prime",
+      "focalRange": [
+        8,
+        8
+      ],
+      "maxAperture": [
+        {
+          "focal": 8,
+          "f": 3.5
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "powerZoom": false,
+      "cropFactor": 1.5,
+      "weightG": 215,
+      "minFocusCm": 18,
+      "filterThreadMm": 62,
+      "magnification": 0.07,
+      "goodFor": [
+        "architecture",
+        "interiors",
+        "landscape",
+        "night-sky"
+      ],
+      "sources": [
+        {
+          "title": "Fujifilm XF8mmF3.5 R WR specifications",
+          "url": "https://www.fujifilm-x.com/global/products/lenses/xf8mmf35-r-wr/specifications/",
+          "verified": true
+        }
+      ],
+      "apertureRing": true,
+      "minAperture": 22,
+      "blades": 9
+    },
+    {
+      "id": "sigma-56-f14",
+      "name": "Sigma 56mm F1.4 DC DN | C",
+      "maker": "Sigma",
+      "kind": "prime",
+      "focalRange": [
+        56,
+        56
+      ],
+      "maxAperture": [
+        {
+          "focal": 56,
+          "f": 1.4
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "powerZoom": false,
+      "cropFactor": 1.5,
+      "weightG": 280,
+      "minFocusCm": 50,
+      "filterThreadMm": 55,
+      "magnification": 0.135,
+      "goodFor": [
+        "portrait",
+        "events",
+        "concert"
+      ],
+      "sources": [
+        {
+          "title": "Sigma 56mm F1.4 DC DN",
+          "url": "https://www.sigma-global.com/en/lenses/c018_56_14/",
+          "verified": true
+        }
+      ],
+      "apertureRing": false,
+      "minAperture": 16,
+      "blades": 9
+    },
+    {
+      "id": "sigma-30-f14",
+      "name": "Sigma 30mm F1.4 DC DN | C",
+      "maker": "Sigma",
+      "kind": "prime",
+      "focalRange": [
+        30,
+        30
+      ],
+      "maxAperture": [
+        {
+          "focal": 30,
+          "f": 1.4
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "powerZoom": false,
+      "cropFactor": 1.5,
+      "weightG": 275,
+      "minFocusCm": 30,
+      "filterThreadMm": 52,
+      "magnification": 0.143,
+      "goodFor": [
+        "street",
+        "portrait",
+        "night-city",
+        "food"
+      ],
+      "sources": [
+        {
+          "title": "Dialed research, Fuji X lenses (search summary)",
+          "url": "https://github.com/byescaleira/dialed/blob/main/docs/research/2026-12-08-fuji-x-lenses.md",
+          "verified": false
+        }
+      ],
+      "apertureRing": false,
+      "minAperture": 16,
+      "blades": 9,
+      "notes": "Specifications came from a search summary."
+    },
+    {
+      "id": "sigma-16-f14",
+      "name": "Sigma 16mm F1.4 DC DN | C",
+      "maker": "Sigma",
+      "kind": "prime",
+      "focalRange": [
+        16,
+        16
+      ],
+      "maxAperture": [
+        {
+          "focal": 16,
+          "f": 1.4
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "powerZoom": false,
+      "cropFactor": 1.5,
+      "weightG": 405,
+      "minFocusCm": 25,
+      "filterThreadMm": 67,
+      "magnification": 0.101,
+      "goodFor": [
+        "night-sky",
+        "vlog",
+        "interiors",
+        "landscape"
+      ],
+      "sources": [
+        {
+          "title": "Dialed research, Fuji X lenses (search summary)",
+          "url": "https://github.com/byescaleira/dialed/blob/main/docs/research/2026-12-08-fuji-x-lenses.md",
+          "verified": false
+        }
+      ],
+      "apertureRing": false,
+      "blades": 9,
+      "notes": "Specifications came from a search summary."
+    },
+    {
+      "id": "sigma-23-f14",
+      "name": "Sigma 23mm F1.4 DC DN | C",
+      "maker": "Sigma",
+      "kind": "prime",
+      "focalRange": [
+        23,
+        23
+      ],
+      "maxAperture": [
+        {
+          "focal": 23,
+          "f": 1.4
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "powerZoom": false,
+      "cropFactor": 1.5,
+      "weightG": 335,
+      "minFocusCm": 25,
+      "filterThreadMm": 52,
+      "magnification": 0.137,
+      "goodFor": [
+        "street",
+        "travel",
+        "night-city",
+        "events"
+      ],
+      "sources": [
+        {
+          "title": "Dialed research, Fuji X lenses (search summary)",
+          "url": "https://github.com/byescaleira/dialed/blob/main/docs/research/2026-12-08-fuji-x-lenses.md",
+          "verified": false
+        }
+      ],
+      "apertureRing": false,
+      "blades": 9,
+      "notes": "Specifications came from a search summary."
+    },
+    {
+      "id": "viltrox-75-f12-pro",
+      "name": "Viltrox AF 75mm F1.2 Pro XF",
+      "maker": "Viltrox",
+      "kind": "prime",
+      "focalRange": [
+        75,
+        75
+      ],
+      "maxAperture": [
+        {
+          "focal": 75,
+          "f": 1.2
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "powerZoom": false,
+      "cropFactor": 1.5,
+      "weightG": 670,
+      "minFocusCm": 88,
+      "filterThreadMm": 77,
+      "magnification": 0.1,
+      "goodFor": [
+        "portrait",
+        "events"
+      ],
+      "sources": [
+        {
+          "title": "OpticalLimits, Viltrox 75mm f/1.2 Pro",
+          "url": "https://opticallimits.com/fujifilm/viltrox-af-75mm-f-1-2-pro-xf/",
+          "verified": true
+        }
+      ],
+      "minAperture": 16,
+      "blades": 11,
+      "notes": "Very good from f/1.2; focus breathing is visible in video."
+    },
+    {
+      "id": "viltrox-13-f14",
+      "name": "Viltrox AF 13mm F1.4 XF",
+      "maker": "Viltrox",
+      "kind": "prime",
+      "focalRange": [
+        13,
+        13
+      ],
+      "maxAperture": [
+        {
+          "focal": 13,
+          "f": 1.4
+        }
+      ],
+      "stabilized": false,
+      "autofocus": true,
+      "contacts": true,
+      "powerZoom": false,
+      "cropFactor": 1.5,
+      "weightG": 420,
+      "minFocusCm": 22,
+      "filterThreadMm": 67,
+      "magnification": 0.1,
+      "goodFor": [
+        "night-sky",
+        "vlog",
+        "interiors",
+        "architecture"
+      ],
+      "sources": [
+        {
+          "title": "Lenstip, Viltrox 13mm f/1.4 specifications",
+          "url": "https://lenstip.com/1911-Viltrox_AF_13_mm_f_1.4_XF-lens_specifications.html",
+          "verified": true
+        }
+      ],
+      "blades": 9
+    },
+    {
+      "id": "xf-18-55-f28-4-ois",
+      "name": "XF18-55mmF2.8-4 R LM OIS",
+      "maker": "Fujifilm",
+      "kind": "zoom",
+      "focalRange": [
+        18,
+        55
+      ],
+      "maxAperture": [
+        {
+          "focal": 18,
+          "f": 2.8
+        },
+        {
+          "focal": 55,
+          "f": 4
+        }
+      ],
+      "minAperture": 22,
+      "stabilized": true,
+      "oisStops": 4.0,
+      "autofocus": true,
+      "contacts": true,
+      "powerZoom": false,
+      "apertureRing": true,
+      "cropFactor": 1.5,
+      "weightG": 310,
+      "minFocusCm": 60,
+      "filterThreadMm": 58,
+      "magnification": 0.15,
+      "blades": 7,
+      "goodFor": [
+        "travel",
+        "street",
+        "landscape",
+        "family"
+      ],
+      "notes": "Minimum focus is 30 cm in macro mode. OIS rating from Fujifilm's product page; not re-read in the 2026-12-08 research.",
+      "sources": [
+        {
+          "title": "Fujifilm XF18-55mmF2.8-4 R LM OIS specifications",
+          "url": "https://www.fujifilm-x.com/global/products/lenses/xf18-55mmf28-4-r-lm-ois/specifications/",
+          "verified": true
+        },
+        {
+          "title": "Fujifilm XF18-55 specifications (en-ph)",
+          "url": "https://www.fujifilm-x.com/en-ph/products/lenses/xf18-55mmf28-4-r-lm-ois/specifications",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "xf-70-300-f4-56-ois",
+      "name": "XF70-300mmF4-5.6 R LM OIS WR",
+      "maker": "Fujifilm",
+      "kind": "zoom",
+      "focalRange": [
+        70,
+        300
+      ],
+      "maxAperture": [
+        {
+          "focal": 70,
+          "f": 4
+        },
+        {
+          "focal": 300,
+          "f": 5.6
+        }
+      ],
+      "minAperture": 22,
+      "stabilized": true,
+      "oisStops": 5.5,
+      "autofocus": true,
+      "contacts": true,
+      "powerZoom": false,
+      "apertureRing": true,
+      "cropFactor": 1.5,
+      "weightG": 580,
+      "minFocusCm": 83,
+      "filterThreadMm": 67,
+      "magnification": 0.33,
+      "blades": 9,
+      "goodFor": [
+        "sports",
+        "birds",
+        "pets",
+        "vehicles",
+        "close-up"
+      ],
+      "notes": "OIS rating from Fujifilm's product page; not re-read in the 2026-12-08 research.",
+      "sources": [
+        {
+          "title": "Fujifilm XF70-300mmF4-5.6 R LM OIS WR specifications",
+          "url": "https://www.fujifilm-x.com/global/products/lenses/xf70-300mmf4-56-r-lm-ois-wr/specifications/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "xf-10-24-f4-ois-wr",
+      "name": "XF10-24mmF4 R OIS WR",
+      "maker": "Fujifilm",
+      "kind": "zoom",
+      "focalRange": [
+        10,
+        24
+      ],
+      "maxAperture": [
+        {
+          "focal": 10,
+          "f": 4
+        },
+        {
+          "focal": 24,
+          "f": 4
+        }
+      ],
+      "minAperture": 22,
+      "stabilized": true,
+      "oisStops": 3.5,
+      "autofocus": true,
+      "contacts": true,
+      "powerZoom": false,
+      "apertureRing": true,
+      "cropFactor": 1.5,
+      "weightG": 385,
+      "minFocusCm": 24,
+      "filterThreadMm": 72,
+      "magnification": 0.16,
+      "blades": 7,
+      "goodFor": [
+        "architecture",
+        "interiors",
+        "landscape",
+        "vlog"
+      ],
+      "notes": "OIS rating from Fujifilm's product page; not re-read in the 2026-12-08 research.",
+      "sources": [
+        {
+          "title": "Fujifilm XF10-24mmF4 R OIS WR specifications",
+          "url": "https://www.fujifilm-x.com/global/products/lenses/xf10-24mmf4-r-ois-wr/specifications/",
+          "verified": true
         }
       ]
     },
@@ -1028,6 +1945,468 @@
       ]
     }
   ],
+  "filters": [
+    {
+      "id": "generic-nd8",
+      "name": "ND8 (0.9)",
+      "type": "nd-fixed",
+      "stops": 3,
+      "density": 0.9,
+      "factor": 8,
+      "mount": "any",
+      "notes": "Fixed ND: no X pattern. Labels use the factor (ND8) or the density (0.9).",
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "K&F, ND filter stops chart",
+          "url": "https://www.kfconcept.com/learning-center/nd-filter-stops-chart",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "generic-nd64",
+      "name": "ND64 (1.8)",
+      "type": "nd-fixed",
+      "stops": 6,
+      "density": 1.8,
+      "factor": 64,
+      "mount": "any",
+      "notes": "Stacked filters add their stops.",
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "K&F, ND filter stops chart",
+          "url": "https://www.kfconcept.com/learning-center/nd-filter-stops-chart",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "generic-nd1000",
+      "name": "ND1000 (3.0)",
+      "type": "nd-fixed",
+      "stops": 10,
+      "density": 3.0,
+      "factor": 1000,
+      "mount": "any",
+      "notes": "ND1000 is the rounded name of ND1024: 10 stops, for long exposures of water and clouds.",
+      "needsFieldTest": false,
+      "sources": [
+        {
+          "title": "K&F, ND filter stops chart",
+          "url": "https://www.kfconcept.com/learning-center/nd-filter-stops-chart",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "generic-vnd-1-5",
+      "name": "Variable ND 1–5 stops",
+      "type": "nd-variable",
+      "stopsRange": [
+        1,
+        5
+      ],
+      "mount": "any",
+      "xPattern": "Appears near the maximum, sooner at wide angles and on flat skies, water or walls. Treat the maximum as a limit, not a setting.",
+      "colorCast": "Unknown until measured; it can change along the ring.",
+      "notes": "Stacking a polarizer on a variable ND can give uneven exposure and dark corners.",
+      "needsFieldTest": true,
+      "sources": [
+        {
+          "title": "K&F, variable ND X pattern",
+          "url": "https://www.kfconcept.com/blog/variable-nd-filter-x-pattern",
+          "verified": true
+        },
+        {
+          "title": "K&F, variable ND colour cast",
+          "url": "https://www.kfconcept.com/learning-center/fix-variable-nd-filter-color-cast",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "nisi-nd-vario-pro-nano-1-5",
+      "name": "NiSi True Color ND-VARIO Pro Nano 1–5 stops",
+      "maker": "NiSi",
+      "type": "nd-variable",
+      "stopsRange": [
+        1,
+        5
+      ],
+      "threadMm": 46,
+      "mount": "screw",
+      "thicknessMm": 11,
+      "hardStops": true,
+      "colorCast": "Slight yellow-green in one review.",
+      "xPattern": "Visible near the maximum at 16 mm on full frame (24 mm-equivalent wide angle) in one review; the maker says there is none.",
+      "notes": "Some shops label the same filter 1.5–5 stops. Measure the real ends with the nd-real-stops test. On the X-M5 the 46 mm thread fits the XF50mmF2 directly; a 52 mm lens would need a step-down, which darkens the corners.",
+      "needsFieldTest": true,
+      "sources": [
+        {
+          "title": "Digital Camera World, NiSi ND-VARIO 1–5 review",
+          "url": "https://digitalcameraworld.com/cameras/lens-filters/nisi-true-color-nd-vario-1-5-stop-pro-nano-filter-review",
+          "verified": true
+        },
+        {
+          "title": "K&F, variable ND X pattern",
+          "url": "https://www.kfconcept.com/blog/variable-nd-filter-x-pattern",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "generic-cpl",
+      "name": "Circular polarizer",
+      "type": "cpl",
+      "stopsRange": [
+        1,
+        2
+      ],
+      "mount": "any",
+      "notes": "Loss depends on the model and on the angle to the light: about 1 stop for high-transmission glass, up to 2 for standard. Strongest at 90° from the sun; uneven skies on wide angles.",
+      "needsFieldTest": true,
+      "sources": [
+        {
+          "title": "The-Digital-Picture, circular polarizer tests",
+          "url": "https://the-digital-picture.com/Reviews/Circular-Polarizer-Filters.aspx",
+          "verified": true
+        },
+        {
+          "title": "Fstoppers, B+W XS-Pro Kaesemann review",
+          "url": "https://fstoppers.com/originals/fstoppers-reviews-bw-xs-pro-kaesemann-high-transmission-circular-polarizer-mrc-197923",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "generic-black-mist-1-8",
+      "name": "Black mist 1/8",
+      "type": "diffusion",
+      "stopsRange": [
+        0,
+        0.3333
+      ],
+      "mount": "any",
+      "notes": "Softens highlights and keeps skin detail; 1/4 spreads highlights more and lowers contrast further. Subtle in low light.",
+      "needsFieldTest": true,
+      "sources": [
+        {
+          "title": "K&F Concept, black mist filter guide",
+          "url": "https://www.kfconcept.com/learning-center/black-mist-filter-guide",
+          "verified": true
+        },
+        {
+          "title": "Hoya, Black Mist 1/4",
+          "url": "https://hoyafilter.com/product/craft_sq100_black_mist_1_4",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "flashes": [
+    {
+      "id": "godox-it30pro-f",
+      "name": "Godox iT30Pro F",
+      "maker": "Godox",
+      "guideNumberM": 15,
+      "powerMin": "1/128",
+      "ttl": true,
+      "hss": true,
+      "hssMax": "1/8000",
+      "head": "fixed",
+      "radio": "godox-x",
+      "power": "li-ion",
+      "shotsPerCharge": 560,
+      "recycleS": 1.5,
+      "weightG": 120,
+      "xm5Compatibility": "reported",
+      "notes": "Fixed head with a built-in diffuser: direct or diffused flash, no ceiling bounce. Works as a Godox X 2.4G master or slave. A forum reports a grey HSS icon on Fujifilm bodies; test HSS once above 1/180.",
+      "sources": [
+        {
+          "title": "Godox iT30Pro",
+          "url": "https://www.godox.com/product-e/iT30Pro.html",
+          "verified": true
+        },
+        {
+          "title": "Digital Camera World, Godox iT30 Pro review",
+          "url": "https://www.digitalcameraworld.com/cameras/flashguns/godox-it30-pro-review",
+          "verified": true
+        },
+        {
+          "title": "SLR Lounge, Godox iT30Pro review",
+          "url": "https://www.slrlounge.com/godox-it30pro-review/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "godox-it32-f",
+      "name": "Godox iT32 F",
+      "maker": "Godox",
+      "guideNumberM": 18,
+      "ttl": true,
+      "hss": null,
+      "head": "fixed",
+      "radio": "godox-x",
+      "power": "li-ion",
+      "shotsPerCharge": 510,
+      "xm5Compatibility": "reported",
+      "notes": "Sold with the X5F magnetic trigger. Head type and HSS limit not confirmed.",
+      "sources": [
+        {
+          "title": "pronews, Godox iT32",
+          "url": "https://en.pronews.com/news/20260408144914740.html",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "godox-lux-junior-ii-f",
+      "name": "Godox Lux Junior II F",
+      "maker": "Godox",
+      "guideNumberM": 18,
+      "ttl": true,
+      "hss": null,
+      "head": "fixed",
+      "radio": "unknown",
+      "power": "li-ion",
+      "shotsPerCharge": 400,
+      "xm5Compatibility": "reported",
+      "notes": "Retro-styled; data from a shop page only.",
+      "sources": [
+        {
+          "title": "B&H, Godox Lux Junior II F",
+          "url": "https://www.bhphotovideo.com/c/product/1986222-REG/godox_lux_junior_ii_f.html",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "godox-lux-senior",
+      "name": "Godox Lux Senior",
+      "maker": "Godox",
+      "guideNumberM": 14,
+      "guideNumberAtMm": 28,
+      "powerMin": "1/64",
+      "ttl": false,
+      "hss": false,
+      "head": "fixed",
+      "radio": "none",
+      "power": "li-ion",
+      "xm5Compatibility": "unknown",
+      "notes": "Manual only: set the power by hand and use 1/180 or slower.",
+      "sources": [
+        {
+          "title": "35mmc, Godox Lux Senior and Junior review",
+          "url": "https://www.35mmc.com/14/11/2022/godox-lux-senior-and-lux-junior-flashes-in-depth-review-and-comparison-by-sroyon/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "godox-tt350f",
+      "name": "Godox TT350F",
+      "maker": "Godox",
+      "guideNumberM": 36,
+      "guideNumberAtMm": 105,
+      "ttl": true,
+      "hss": null,
+      "head": "tilt-swivel",
+      "radio": "godox-x",
+      "power": "aa",
+      "recycleS": 6,
+      "xm5Compatibility": "reported",
+      "notes": "The guide number is at the 105 mm zoom; it is lower at wide angles. HSS support not confirmed in the research. Recycle time measured with alkaline AA.",
+      "sources": [
+        {
+          "title": "Fstoppers, Godox TT350F review",
+          "url": "https://fstoppers.com/originals/fstoppers-reviews-godox-thinklite-tt350f-flash-fujifilm-x-183252",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "godox-v860iii-f",
+      "name": "Godox V860III-F",
+      "maker": "Godox",
+      "guideNumberM": 60,
+      "guideNumberAtMm": 200,
+      "ttl": true,
+      "hss": null,
+      "head": "tilt-swivel",
+      "zoomMm": [
+        20,
+        200
+      ],
+      "radio": "godox-x",
+      "power": "li-ion",
+      "shotsPerCharge": 480,
+      "xm5Compatibility": "reported",
+      "notes": "The guide number is at the 200 mm zoom.",
+      "sources": [
+        {
+          "title": "B&H, Godox V860III-F specifications",
+          "url": "https://www.bhphotovideo.com/c/product/1613343-REG/godox_ving_v860iiif_ttl_li_ion.html/specs",
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": "fujifilm-ef-x20",
+      "name": "Fujifilm EF-X20",
+      "maker": "Fujifilm",
+      "guideNumberM": 20,
+      "powerMin": "1/64",
+      "ttl": true,
+      "hss": null,
+      "head": "fixed",
+      "radio": "optical",
+      "power": "aaa",
+      "weightG": 100,
+      "xm5Compatibility": "unknown",
+      "notes": "Guide number 12 with the wide panel. Optical slave only.",
+      "sources": [
+        {
+          "title": "Fujifilm EF-X20",
+          "url": "https://www.fujifilm-x.com/en-gb/products/accessories/ef-x20/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "fujifilm-ef-60",
+      "name": "Fujifilm EF-60",
+      "maker": "Fujifilm",
+      "guideNumberM": 60,
+      "guideNumberAtMm": 200,
+      "ttl": true,
+      "hss": true,
+      "hssMax": "1/8000",
+      "head": "tilt-swivel",
+      "zoomMm": [
+        24,
+        200
+      ],
+      "radio": "fujifilm-radio",
+      "power": "aa",
+      "weightG": 300,
+      "xm5Compatibility": "unknown",
+      "notes": "Tilts 90° and swivels 180°. Manual HSS power runs from 1/1 to 1/32.",
+      "sources": [
+        {
+          "title": "Fujifilm EF-60",
+          "url": "https://www.fujifilm-x.com/en-sg/products/accessories/ef-60/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "fujifilm-ef-x500",
+      "name": "Fujifilm EF-X500",
+      "maker": "Fujifilm",
+      "guideNumberM": 50,
+      "ttl": true,
+      "hss": true,
+      "head": "tilt-swivel",
+      "zoomMm": [
+        24,
+        105
+      ],
+      "radio": "optical",
+      "power": "aa",
+      "xm5Compatibility": "confirmed",
+      "notes": "The only flash whose page lists the X-M5 by name. Guide number about 50 at the long zoom.",
+      "sources": [
+        {
+          "title": "Fujifilm EF-X500",
+          "url": "https://www.fujifilm-x.com/en-gb/products/accessories/ef-x500/",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "gearRules": {
+    "filterFit": {
+      "rule": "same-or-step-up",
+      "explain": "A filter fits when its thread equals the lens thread, or is larger and goes on a step-up ring. A smaller filter on a step-down ring darkens the corners, so the app never suggests it.",
+      "verified": false,
+      "sources": [
+        {
+          "title": "B&H, NiSi Swift 52–62 mm step-up",
+          "url": "https://www.bhphotovideo.com/c/product/1889788-REG/nisi_nir_tcvndswift_ad52_62_swift_52_62mm.html",
+          "verified": false
+        }
+      ]
+    },
+    "ndStops": {
+      "formula": "log2(tTarget / tMeasured)",
+      "measuredShutter": "tMeasured = N² / 2^(EV100 + log2(ISO / 100))",
+      "targets": {
+        "video": "180-degree shutter from videoRules (1/50 for 25p in 50 Hz regions)",
+        "flash": "cameras[].drive.flashSync (1/180) unless the flash does HSS",
+        "mechanical": "1/4000, the fastest mechanical shutter",
+        "longExposure": "the shutter the situation asks for"
+      },
+      "toleranceStops": 0.3333,
+      "toleranceIsProposal": true,
+      "variableNdMaxIsLimit": true,
+      "explain": "The app knows the light (EV100 by scene), the aperture and ISO the situation asks for, and the target shutter. The difference in stops is the ND to add. Within a third of a stop counts as right; that tolerance is our proposal, not an industry standard. On a variable ND, stay below the last mark: the X pattern lives near the maximum.",
+      "sources": [
+        {
+          "title": "Wikipedia, Exposure value",
+          "url": "https://en.wikipedia.org/wiki/Exposure_value",
+          "verified": true
+        },
+        {
+          "title": "K&F, ND filter stops chart",
+          "url": "https://www.kfconcept.com/learning-center/nd-filter-stops-chart",
+          "verified": true
+        },
+        {
+          "title": "K&F, variable ND X pattern",
+          "url": "https://www.kfconcept.com/blog/variable-nd-filter-x-pattern",
+          "verified": true
+        }
+      ]
+    },
+    "flashReach": {
+      "formula": "distance = GN × √(ISO / 100) / f",
+      "halfPowerFactor": 0.7071,
+      "hssLossStops": 2,
+      "hssLossVerified": false,
+      "hssCompensation": [
+        -1.5,
+        -1
+      ],
+      "syncSpeed": "1/180",
+      "maxShoeVoltage": 300,
+      "explain": "Guide number is distance × f-number at ISO 100. Doubling ISO multiplies the reach by √2; each halving of power divides it by √2. Above 1/180 the X-M5 needs AUTO FP (HSS), which loses about two stops of reach; Fujifilm suggests −1 to −1.5 EV and a subject 1–2 m away. Third-party flashes must not put more than 300 V on the shoe.",
+      "sources": [
+        {
+          "title": "Wikipedia, Guide number",
+          "url": "https://en.wikipedia.org/wiki/Guide_number",
+          "verified": true
+        },
+        {
+          "title": "Fujifilm, how to use high-speed sync flash",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/how-to-use-high-speed-sync-flash/",
+          "verified": true
+        },
+        {
+          "title": "X-M5 manual, External Flash Units",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/peripherals_and_options/external_flash_units/",
+          "verified": true
+        },
+        {
+          "title": "X-M5 manual, Specifications",
+          "url": "https://fujifilm-dsc.com/en/manual/x-m5/technical_notes/spec/",
+          "verified": true
+        }
+      ]
+    }
+  },
   "filmSimulations": [
     {
       "id": "provia",
@@ -1402,7 +2781,13 @@
       "level": "pro",
       "appliesTo": "photo",
       "transfer": "custom-slot",
-      "rangeVerified": true
+      "rangeVerified": true,
+      "ptp": {
+        "code": "0xD030",
+        "kind": "property",
+        "source": "libgphoto2",
+        "verified": false
+      }
     },
     {
       "id": "whiteBalance",
@@ -1635,7 +3020,13 @@
       "level": "pro",
       "appliesTo": "photo",
       "transfer": "custom-slot",
-      "rangeVerified": true
+      "rangeVerified": true,
+      "ptp": {
+        "code": "0xD032",
+        "kind": "property",
+        "source": "libgphoto2",
+        "verified": false
+      }
     },
     {
       "id": "exposureMode",
@@ -3170,7 +4561,7 @@
         "Avoid the flash. Keep the warm light."
       ],
       "mistakes": [
-        "The built-in flash flattens faces: try window light first."
+        "A direct on-camera flash flattens faces: try window light first, or bounce a tilting-head flash off a wall or ceiling."
       ],
       "recipes": [
         "warm-interior",
@@ -5393,6 +6784,137 @@
         "url": "https://cameralookout.com/best-fujifilm-x-s20-settings-for-wildlife-and-birds/",
         "verified": false
       }
+    ],
+    "sceneEv": [
+      {
+        "light": "snow-sand",
+        "ev100": [
+          16,
+          16
+        ],
+        "estimate": false,
+        "notes": "Snow or sand in full sun."
+      },
+      {
+        "light": "hard-sun",
+        "ev100": [
+          15,
+          15
+        ],
+        "estimate": false,
+        "notes": "Full sun, distinct shadows."
+      },
+      {
+        "light": "backlight",
+        "ev100": [
+          15,
+          15
+        ],
+        "estimate": false,
+        "notes": "Same light as full sun; expose the subject one stop brighter."
+      },
+      {
+        "light": "light-cloud",
+        "ev100": [
+          13,
+          14
+        ],
+        "estimate": false,
+        "notes": "Hazy sun to light overcast."
+      },
+      {
+        "light": "overcast",
+        "ev100": [
+          12,
+          12
+        ],
+        "estimate": false,
+        "notes": "Heavy overcast."
+      },
+      {
+        "light": "open-shade",
+        "ev100": [
+          12,
+          12
+        ],
+        "estimate": false,
+        "notes": "Shade under a clear sky."
+      },
+      {
+        "light": "rain-fog",
+        "ev100": [
+          11,
+          12
+        ],
+        "estimate": true,
+        "notes": "Estimate: heavy overcast or darker."
+      },
+      {
+        "light": "golden-hour",
+        "ev100": [
+          12,
+          14
+        ],
+        "estimate": false,
+        "notes": "Just before sunset."
+      },
+      {
+        "light": "blue-hour",
+        "ev100": [
+          6,
+          9
+        ],
+        "estimate": true,
+        "notes": "Estimate: falls fast after sunset."
+      },
+      {
+        "light": "window-light",
+        "ev100": [
+          7,
+          10
+        ],
+        "estimate": true,
+        "notes": "Estimate: depends on the window and the distance to it."
+      },
+      {
+        "light": "indoor-warm",
+        "ev100": [
+          5,
+          7
+        ],
+        "estimate": false,
+        "notes": "Home interiors at night."
+      },
+      {
+        "light": "night-city",
+        "ev100": [
+          8,
+          8
+        ],
+        "estimate": false,
+        "notes": "Brightly lit street."
+      },
+      {
+        "light": "neon-night",
+        "ev100": [
+          9,
+          10
+        ],
+        "estimate": false,
+        "notes": "Neon and bright signs."
+      }
+    ],
+    "sceneEvSources": [
+      {
+        "title": "Wikipedia, Exposure value",
+        "url": "https://en.wikipedia.org/wiki/Exposure_value",
+        "verified": true
+      },
+      {
+        "title": "Wikipedia, Sunny 16 rule",
+        "url": "https://en.wikipedia.org/wiki/Sunny_16_rule",
+        "verified": true
+      }
     ]
   },
   "videoRules": {
@@ -6418,5 +7940,181 @@
         }
       ]
     }
-  ]
+  ],
+  "measurementProtocols": [
+    {
+      "id": "nd-real-stops",
+      "name": "Real stops of an ND",
+      "subject": "filter",
+      "setup": "Tripod, fixed ISO and aperture, mode A, a scene whose light does not change.",
+      "steps": [
+        "Shoot without the filter and note the shutter.",
+        "Screw the filter on; on a variable ND, shoot at every mark.",
+        "Compare each shutter with the first one."
+      ],
+      "records": "The difference in stops for each mark.",
+      "unit": "stops",
+      "passIf": "Within 1/3 stop of the label (our proposal).",
+      "sourced": false
+    },
+    {
+      "id": "nd-color-cast",
+      "name": "Colour cast of an ND",
+      "subject": "filter",
+      "setup": "A grey card or a white wall, white balance locked to Daylight.",
+      "steps": [
+        "Shoot the card without the filter.",
+        "Shoot it with the filter at the same marks as the stops test.",
+        "Read the white balance shift in the app or on a computer."
+      ],
+      "records": "The shift in mired and the tint (green, magenta, yellow, blue).",
+      "unit": "mired",
+      "sourced": true,
+      "sources": [
+        {
+          "title": "K&F, variable ND colour cast",
+          "url": "https://www.kfconcept.com/learning-center/fix-variable-nd-filter-color-cast",
+          "verified": true
+        },
+        {
+          "title": "Imatest, ColorCheck",
+          "url": "https://www.imatest.com/docs/colorcheck/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "vnd-x-pattern",
+      "name": "Where the X starts on a variable ND",
+      "subject": "filter",
+      "setup": "A clear sky or a flat wall, the widest focal length you use with the filter.",
+      "steps": [
+        "Turn the ring one mark at a time.",
+        "Look for a dark cross or uneven corners on the screen.",
+        "Note the last clean mark, and repeat at each focal length you use."
+      ],
+      "records": "The last mark without an X, per focal length.",
+      "unit": "stops",
+      "sourced": false,
+      "sources": [
+        {
+          "title": "K&F, variable ND X pattern",
+          "url": "https://www.kfconcept.com/blog/variable-nd-filter-x-pattern",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "lens-sharpest-aperture",
+      "name": "Sharpest aperture",
+      "subject": "lens",
+      "setup": "A brick wall square to the camera, tripod, 2 s timer, RAW or JPEG with sharpness at its lowest.",
+      "steps": [
+        "Shoot from the widest aperture to f/11 in full stops.",
+        "Compare the centre and a corner at 100%."
+      ],
+      "records": "The best aperture in the centre and in the corner.",
+      "unit": "f-number",
+      "sourced": false,
+      "sources": [
+        {
+          "title": "Imatest, lens testing",
+          "url": "https://www.imatest.com/docs/lens_testing/",
+          "verified": true
+        },
+        {
+          "title": "Lenstip, how we test lenses",
+          "url": "https://lenstip.com/2.2-article-How_do_we_test_the_lenses__Evaluation_criteria.html",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "lens-vignetting",
+      "name": "Vignetting",
+      "subject": "lens",
+      "setup": "An evenly lit white wall filling the frame, widest aperture, lens corrections as you normally shoot.",
+      "steps": [
+        "Shoot the wall slightly out of focus.",
+        "Compare the brightness of a corner with the centre."
+      ],
+      "records": "How much darker the corner is, in stops.",
+      "unit": "stops",
+      "sourced": true,
+      "sources": [
+        {
+          "title": "Lenstip, how we test lenses",
+          "url": "https://lenstip.com/2.2-article-How_do_we_test_the_lenses__Evaluation_criteria.html",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "handheld-shutter",
+      "name": "Your handheld shutter speed",
+      "subject": "camera",
+      "setup": "A detailed, still subject, the focal length you use, OIS as you normally shoot.",
+      "steps": [
+        "Take 10 photos at each shutter from 1/15 to 1/250.",
+        "Count the sharp ones at 100%."
+      ],
+      "records": "The slowest shutter where 8 of 10 photos are sharp.",
+      "unit": "seconds",
+      "sourced": false
+    },
+    {
+      "id": "flash-guide-number",
+      "name": "Guide number of a flash",
+      "subject": "flash",
+      "setup": "A grey card at a measured distance, ISO 100, flash at 1/1 in manual, mode M at 1/180.",
+      "steps": [
+        "Change only the aperture until the card sits in the middle of the histogram.",
+        "Multiply that f-number by the distance in metres."
+      ],
+      "records": "The guide number in metres at ISO 100.",
+      "unit": "metres",
+      "sourced": false,
+      "sources": [
+        {
+          "title": "Wikipedia, Guide number",
+          "url": "https://en.wikipedia.org/wiki/Guide_number",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "flash-hss-loss",
+      "name": "How much HSS costs",
+      "subject": "flash",
+      "setup": "The same subject, distance and flash power in manual.",
+      "steps": [
+        "Shoot at 1/180 with the aperture that exposes well.",
+        "Turn on AUTO FP, shoot at 1/1000 and open the aperture until it matches."
+      ],
+      "records": "The difference in stops, minus the shutter change.",
+      "unit": "stops",
+      "sourced": false,
+      "sources": [
+        {
+          "title": "Fujifilm, how to use high-speed sync flash",
+          "url": "https://www.fujifilm-x.com/en-gb/learning-centre/how-to-use-high-speed-sync-flash/",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "flash-ttl-consistency",
+      "name": "TTL consistency",
+      "subject": "flash",
+      "setup": "The same subject and framing, TTL AUTO.",
+      "steps": [
+        "Take 5 identical photos.",
+        "Compare their brightness."
+      ],
+      "records": "The spread of exposure in stops.",
+      "unit": "stops",
+      "sourced": false
+    }
+  ],
+  "measurements": []
 }
