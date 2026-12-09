@@ -1,72 +1,81 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/header-dark.svg">
+  <img src="docs/readme/header-light.svg" alt="Dialed. Open film recipes and research for the X-M5" width="100%">
+</picture>
 
-# Dialed
+<p align="center">
+<img alt="Status" src="https://img.shields.io/badge/status-under%20construction-1E8A3C?labelColor=232227">
+<img alt="Camera" src="https://img.shields.io/badge/camera-Fujifilm%20X--M5-1E8A3C?labelColor=232227">
+<img alt="Catalog" src="https://img.shields.io/badge/catalog-v4-1E8A3C?labelColor=232227">
+<img alt="Vault" src="https://img.shields.io/badge/vault-Obsidian-1E8A3C?labelColor=232227">
+<img alt="Python" src="https://img.shields.io/badge/python-3-3776AB?labelColor=232227&logo=python&logoColor=white">
+<img alt="License" src="https://img.shields.io/badge/license-MIT%20%7C%20CC%20BY%204.0-62626a?labelColor=232227">
+</p>
 
-**Tell us what you are shooting. Your camera is ready.**
+<p align="center">
+Open film recipes and research for the Fujifilm X-M5, in an Obsidian vault and a JSON catalog.<br>
+The groundwork for an iPhone app that will set up the camera. The app is not built yet.
+</p>
 
-An iPhone app that sets up a Fujifilm X-M5 for you: the right film-simulation recipe for the light you have now, the four custom banks C1–C4 in one go, and exposure in three levels (Beginner, Medium, Pro). This repository holds the open research and the open recipe catalog behind it.
+<p align="center">
+<a href="#-status">Status</a> · <a href="#-features">Features</a> · <a href="#-getting-started">Getting started</a> · <a href="#-documentation">Documentation</a> · <a href="#-license">License</a>
+</p>
 
-![status](https://img.shields.io/badge/status-research%20%26%20catalog-d23a22)
-![camera](https://img.shields.io/badge/camera-FUJIFILM%20X--M5-1d5562)
-![catalog](https://img.shields.io/badge/catalog-v3-1d5562)
-![content](https://img.shields.io/badge/content-CC%20BY%204.0-5d6063)
-![code](https://img.shields.io/badge/code-MIT-5d6063)
-![vault](https://img.shields.io/badge/Obsidian-vault-7c3aed)
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/mark-dark.svg"><img src="docs/readme/mark-light.svg" alt="" width="24"></picture> Status
 
-[Research](docs/research/README.md) · [Catalog](catalog/README.md) · [Recipe method](docs/recipe-method.md) · [Gear method](docs/gear-method.md) · [Brief](docs/brief.md) · [Roadmap](docs/roadmap.md)
+Under construction. The app is not built yet and is not on the App Store. This repository holds the research, the catalog, the brief and the roadmap. Phase 1 of the [roadmap](docs/roadmap.md) tests on a real X-M5 what the iPhone can change, before any screen is designed.
 
-</div>
-
-> [!NOTE]
-> The app itself is not built yet. Phase 1 of the [roadmap](docs/roadmap.md) proves on a real camera what the iPhone can change before any screen is designed. Research, brief and roadmap are written in Brazilian Portuguese; the catalog and code are in English.
-
-## What is here
-
-| Part | What it holds |
+| | |
 | --- | --- |
-| [`docs/research/`](docs/research/README.md) | Every research report, with a source, a date and a confidence level for each claim. Photo by genre, video, lenses, filters, flashes, how to measure gear, the Fuji audience, teaching in the app, what happens after the shot, recipe creation, and how the X-M5 can be controlled. |
-| [`catalog/`](catalog/README.md) | One JSON catalog with a schema: the X-M5 and its 20 film simulations, every parameter with its range, the camera's rules (DR × ISO and more), 34 lens profiles, filters, flashes and the rules to combine them, 41 photo situations, 15 video situations, 4 bank kits, the scoring rules, and home measurement protocols. |
-| `catalog/generated/` | 232 photo recipes and 74 video recipes built from original looks by `scripts/build_recipes.py`, on top of the 12 hand-written ones. |
-| [`scripts/`](scripts) | `build_recipes.py` builds the recipes; `validate_catalog.py` checks the schema, the camera's limits, shutter speeds that hold without in-body stabilization, video modes per region, the kits, filter and flash data, and the ND each video situation needs in full sun. |
+| Camera | Fujifilm X-M5 |
+| Catalog | Schema 4.0.0, updated 2026-12-08 |
+| Built with | A JSON catalog with a JSON Schema, Python 3 scripts with no dependencies, an Obsidian vault |
+| Planned app | iPhone and iPad first |
+| Made for | People with an X-M5 who want its colors without studying the manual |
 
-```mermaid
-flowchart LR
-  R[docs/research] --> M[docs/recipe-method.md]
-  R --> GM[docs/gear-method.md]
-  GM --> C
-  M --> L[catalog/source: looks, light conditions, taxonomy]
-  L --> B[scripts/build_recipes.py]
-  B --> G[catalog/generated: photo and video recipes]
-  C[catalog/catalog.json: camera, lenses, situations, kits] --> V[scripts/validate_catalog.py]
-  G --> V
-```
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/mark-dark.svg"><img src="docs/readme/mark-light.svg" alt="" width="24"></picture> Features
 
-## Open it in Obsidian
+- **A research vault.** 26 dated reports on photo by genre, video, lenses, filters, flashes, measuring gear, the audience, teaching, editing and how the X-M5 can be controlled. Every claim has a source, a date and a confidence level.
+- **One catalog with a schema.** The X-M5 and its 20 film simulations, 24 parameters with their ranges, the camera's rules, 34 lens profiles, 7 filters, 9 flashes, 41 photo situations, 15 video situations, 4 kits for the C1–C4 banks and 9 home measurement protocols.
+- **Recipes built from original looks.** 12 hand-written photo recipes, 232 generated from 36 looks and 13 light conditions, and 74 video recipes.
+- **A validator.** It checks the schema, the camera's limits, shutter speeds that hold without in-body stabilization, video modes per region, the kits, the filter and flash data, and the ND each video situation needs in full sun.
+- **Only original content.** Recipes by other authors appear by name and link only, and the research links to photos instead of copying them. Anything not yet confirmed on a real camera is marked `verified: false` or `needsFieldTest: true`.
 
-The whole repository is an Obsidian vault. Open the repository folder as a vault and start at [`docs/research/README.md`](docs/research/README.md).
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/mark-dark.svg"><img src="docs/readme/mark-light.svg" alt="" width="24"></picture> Getting started
 
-- Each note has properties (`title`, `date`, `kind`, `cameras`, `topics`, `language`), and [`research.base`](docs/research/research.base) turns them into a filterable table.
-- Topic pages for photo, video, recipes, lenses, filters and flash, banks, audience and the app live in [`docs/research/topics/`](docs/research/topics).
-- New research starts from [`docs/research/_templates/research.md`](docs/research/_templates/research.md). `cameras` takes any Fujifilm body, so the vault can grow beyond the X-M5.
-- Links are plain relative Markdown, so everything also reads on GitHub.
+1. Clone the repository. Python 3 is the only requirement.
+2. Build the recipes and check the catalog. Run the validator after every change; `--verbose` adds the informational notes.
 
-## Build and check the catalog
+   ```sh
+   python3 -I scripts/build_recipes.py
+   python3 -I scripts/validate_catalog.py
+   ```
 
-```sh
-python3 -I scripts/build_recipes.py
-python3 -I scripts/validate_catalog.py
-```
+3. To browse the research, open the repository folder as an Obsidian vault and start at [`docs/research/README.md`](docs/research/README.md). The links are plain relative Markdown, so everything also reads on GitHub.
 
-Python 3 only, no dependencies. Run the validator after every change; add `--verbose` to see the informational notes.
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/mark-dark.svg"><img src="docs/readme/mark-light.svg" alt="" width="24"></picture> Documentation
 
-## Rules for the content
+| Document | What it holds |
+| --- | --- |
+| [Research](docs/research/README.md) | The index of the reports, the topic pages and the template for new research |
+| [Catalog](catalog/README.md) | Every block of `catalog.json` and what changed in each version |
+| [Recipe method](docs/recipe-method.md) | How the catalog and the generated recipes are made |
+| [Gear method](docs/gear-method.md) | How lens, filter and flash combine, and how to measure each one at home |
+| [Brief](docs/brief.md) | The problem, the audience, the promise and the alternatives |
+| [Roadmap](docs/roadmap.md) | The phases up to 1.0 and the decisions of 2026-12-08 |
+| [All documents](docs/README.md) | The index of `docs/` |
 
-- **Only original recipes are bundled.** Recipes by other authors appear by name and link only; their settings stay on the author's page.
-- **No third-party images.** The research links to photos and never copies them.
-- **Every claim has a source.** Anything not yet confirmed on a real camera is marked `verified: false` or `needsFieldTest: true`.
+The research, the brief, the roadmap and the methods are written in Brazilian Portuguese. The catalog data and the code are in English.
 
-## License
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/mark-dark.svg"><img src="docs/readme/mark-light.svg" alt="" width="24"></picture> License
 
-Code under the [MIT License](LICENSE). Research and catalog under [CC BY 4.0](LICENSE-CONTENT.md).
+The code in `scripts/` is under the [MIT License](LICENSE). The research and the catalog, generated recipes included, are under [CC BY 4.0](LICENSE-CONTENT.md). The pages, recipes, photos and LUTs of other authors that the research links to belong to them.
 
 Dialed is an independent project and is not affiliated with or endorsed by FUJIFILM Corporation. FUJIFILM, X-M5 and the film simulation names are trademarks of their owners, used here only to describe compatibility.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/footer-dark.svg">
+  <img src="docs/readme/footer-light.svg" alt="byescaleira" width="100%">
+</picture>
+
+<p align="center"><sub>Part of <a href="https://byescaleira.com">byescaleira</a></sub></p>
