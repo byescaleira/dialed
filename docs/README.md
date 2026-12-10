@@ -1,6 +1,6 @@
 # Documents
 
-The documents of Dialed. They are written in Brazilian Portuguese, except five research notes in English; the [README](../README.md) is the English entry point.
+The documents of Dialed. They are in English; the research records stay in Brazilian Portuguese, as they were written, except five notes already in English. The [README](../README.md) is the entry point.
 
 | Document | What it holds |
 | --- | --- |
