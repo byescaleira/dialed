@@ -65,7 +65,7 @@ Under construction. The app is not built yet and is not on the App Store. This r
 | [Roadmap](docs/roadmap.md) | The phases up to 1.0 and the decisions of 2026-12-08 |
 | [All documents](docs/README.md) | The index of `docs/` |
 
-The research, the brief, the roadmap and the methods are written in Brazilian Portuguese. The catalog data and the code are in English.
+The brief, the roadmap and the methods are in English, like the catalog data and the code. The research records in `docs/research/` stay in Brazilian Portuguese, as they were written.
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/mark-dark.svg"><img src="docs/readme/mark-light.svg" alt="" width="24"></picture> License
 
