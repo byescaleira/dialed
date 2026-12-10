@@ -1,83 +1,83 @@
-# Brief do Dialed
+# Dialed brief
 
-Uma página com o problema, o público, a promessa, o nome na loja e as alternativas. O método das receitas está em [recipe-method.md](recipe-method.md) e o do equipamento em [gear-method.md](gear-method.md). As pesquisas ficam em [research/README.md](research/README.md):
-- **2026-12-06:** controle da câmera, mercado e criação de receitas.
-- **2026-12-07:** foto, vídeo, lentes, público, ensino e "depois do clique".
-- **2026-12-08:** equipamento, protocolo, outras Fujis, comunidades, loja e garantia, conexão, integrações, software de edição e edição profissional.
+One page with the problem, the audience, the promise, the store name and the alternatives. The recipe method is in [recipe-method.md](recipe-method.md) and the gear method in [gear-method.md](gear-method.md). The research lives in [research/README.md](research/README.md):
+- **2026-12-06:** camera control, market and recipe creation.
+- **2026-12-07:** photo, video, lenses, audience, teaching and "after the click".
+- **2026-12-08:** gear, protocol, other Fujis, communities, store and warranty, connection, integrations, editing software and professional editing.
 
-As decisões que vierem daqui ficam em `adr/`.
+Decisions that come out of this go in `adr/`.
 
-## Problema
+## Problem
 
-"I bought a Fujifilm for the colors, and I still shoot everything on Auto." A pessoa sabe que existem receitas e o modo manual, mas:
-- escolher a receita certa para a luz de hoje é adivinhação;
-- passar a receita para a câmera é digitar 15 ajustes em menus pequenos;
-- abertura, velocidade e ISO continuam um mistério, e a lente, o filtro e o flash que ela tem mudam a conta;
-- ligar a câmera ao celular é a queixa nº 1 em todas as lojas: pareamento, quedas e transferência lenta ([comunidades](research/2026-12-08-fuji-audience-communities.md)).
+"I bought a Fujifilm for the colors, and I still shoot everything on Auto." The person knows recipes and manual mode exist, but:
+- choosing the right recipe for today's light is guesswork;
+- moving the recipe to the camera means typing 15 settings into small menus;
+- aperture, shutter speed and ISO are still a mystery, and the lens, filter and flash they own change the math;
+- connecting the camera to the phone is complaint no. 1 in every store: pairing, drops and slow transfer ([communities](research/2026-12-08-fuji-audience-communities.md)).
 
-## Público
+## Audience
 
-**Público principal:** quem tem uma Fujifilm de 5ª geração e quer as cores dela sem estudar o manual. A primeira câmera é a X-M5, com a lente de kit, e esse é o caso do primeiro usuário. Quem já viaja com a câmera e quer o look certo em cada lugar e cada hora também entra.
+**Main audience:** people who own a 5th-generation Fujifilm and want its colors without studying the manual. The first camera is the X-M5, with the kit lens, and that is the first user's case. People who already travel with the camera and want the right look in each place and at each hour are also included.
 
-**Público secundário:** quem edita no Lightroom ou no Capture One. Esse grupo recebe uma ponte: o preset aproximado da receita e o guia de como editar mantendo o look. O app não vira editor.
+**Secondary audience:** people who edit in Lightroom or Capture One. This group gets a bridge: the approximate preset of the recipe and the guide on how to edit while keeping the look. The app does not become an editor.
 
-## Posicionamento
+## Positioning
 
 "Tell us what you are shooting. Your camera is ready."
 
-A diferença do Dialed é a decisão, não o envio. Gravar receitas na câmera já não é novidade: pelo menos três apps fazem isso por cabo, e dois anunciam por Bluetooth. Nenhum diz que receita e que exposição usar nesta situação, com esta lente e este filtro, e por quê.
+Dialed's difference is the decision, not the sending. Writing recipes to the camera is no longer new: at least three apps do it over a cable, and two advertise Bluetooth. None of them says which recipe and which exposure to use in this situation, with this lens and this filter, and why.
 
-- **O look certo para agora.** O app escolhe a receita pela luz e pelo céu da hora, pela cena e pelo gosto da pessoa, e diz o porquê em uma frase.
-- **Receitas próprias que se adaptam.** 36 looks autorais, cada um ajustado para 13 condições de luz: 244 receitas validadas, catalogadas por luz, lugar, assunto, clima, humor e cor. No iOS 27, a pessoa também descreve o que quer ou mostra uma foto; a IA escolhe o look e o motor monta a receita, sempre válida.
-- **O equipamento que a pessoa tem entra na conta.** A lente define o obturador seguro sem IBIS e o foco mínimo. O filtro define o ND que falta e se ele encaixa na rosca. O flash define o alcance e quando precisa de HSS. Tudo sai do catálogo, com fonte, ou da medição que a própria pessoa faz.
-- **Os quatro bancos de uma vez.** C1–C4 vão para a câmera num toque pelo cabo USB-C, validados antes de enviar: o app recusa DR400 com ISO abaixo de 640, por exemplo. Antes de gravar, ele salva um ponto de restauração; depois, confere relendo cada ajuste.
-- **Uma conexão que explica.** O app aponta o modo USB errado, o cabo ou o iPhone Lightning, e o firmware ainda não testado, e diz o que fazer. A página de compatibilidade é por firmware.
-- **Exposição em três níveis.**
-  - Beginner: escolhe a situação.
-  - Medium: mexe em quatro controles simples.
-  - Pro: todos os ajustes da receita e da exposição, com o porquê de cada um.
+- **The right look for now.** The app chooses the recipe by the light and the sky of the hour, the scene and the person's taste, and says why in one sentence.
+- **Own recipes that adapt.** 36 original looks, each one adjusted for 13 light conditions: 244 validated recipes, cataloged by light, place, subject, weather, mood and color. On iOS 27, the person can also describe what they want or show a photo; the AI picks the look and the engine builds the recipe, always valid.
+- **The gear the person owns goes into the math.** The lens defines the safe shutter speed without IBIS and the minimum focus distance. The filter defines the ND that is missing and whether it fits the thread. The flash defines the range and when HSS is needed. Everything comes from the catalog, with a source, or from the measurement the person makes themselves.
+- **All four banks at once.** C1–C4 go to the camera in one tap over the USB-C cable, validated before sending: the app refuses DR400 with ISO below 640, for example. Before writing, it saves a restore point; afterwards, it checks by reading back each setting.
+- **A connection that explains.** The app points out the wrong USB mode, the cable, or the Lightning iPhone, and the firmware not yet tested, and says what to do. The compatibility page is by firmware.
+- **Exposure in three levels.**
+  - Beginner: picks the situation.
+  - Medium: moves four simple controls.
+  - Pro: all the recipe and exposure settings, with the reason for each.
 
-  Em todos os níveis o app respeita o dial físico da câmera e diz isso na tela.
-- **Foto e vídeo, com o porquê.** Situações por gênero (rua, retrato, show, céu noturno, neve, produto, vlog, vertical…) com foco, disparo e o obturador seguro para a lente montada. Os vídeos vêm em 25/50p para a Europa, com aviso de bateria e calor. O app ensina no lugar do controle, uma frase por ajuste, sem curso.
-- **Da câmera ao editor e às redes.** A receita compartilha como arquivo, link, QR ou cartão com a foto, e é lida de volta a partir do JPEG ou do RAF original. Também vira preset aproximado para o Lightroom. Os guias cobrem importar por cabo, RAW no iPhone, F-Log2 e editar por nível sem perder o look.
+  At every level the app respects the camera's physical dial and says so on screen.
+- **Photo and video, with the why.** Situations by genre (street, portrait, concert, night sky, snow, product, vlog, vertical…) with focus, drive and the safe shutter speed for the mounted lens. Videos come in 25/50p for Europe, with battery and heat warnings. The app teaches in place of the control, one sentence per setting, no course.
+- **From the camera to the editor and social media.** The recipe is shared as a file, link, QR or a card with the photo, and is read back from the JPEG or the original RAF. It also becomes an approximate preset for Lightroom. The guides cover importing by cable, RAW on iPhone, F-Log2 and editing by level without losing the look.
 
-Limite honesto: o modo P/A/S/M é do dial físico. O app ajusta os valores dentro do modo e nunca promete mudar o dial.
+Honest limit: the P/A/S/M mode belongs to the physical dial. The app adjusts the values inside the mode and never promises to change the dial.
 
-## Nome na loja
+## Store name
 
-| Idioma | Nome (≤ 30) | Subtítulo (≤ 30) |
+| Language | Name (≤ 30) | Subtitle (≤ 30) |
 | --- | --- | --- |
 | en-US | Dialed: Film Recipes & Camera (29) | Set your camera in one tap (26) |
 
-O nome foi escolhido pelo usuário em 2026-12-06 e ainda precisa estar livre no App Store Connect.
-- **Marca Fujifilm:** não entra no nome, no ícone nem nas palavras-chave. Aparece só de forma nominativa no texto da loja ("works with FUJIFILM X-M5"), com a linha de atribuição: marcas da FUJIFILM Corporation, app não afiliado.
-- **Simulações:** os nomes (Velvia, Provia, Classic Neg…) são marcas registradas e aparecem só como referência ao ajuste da câmera ([loja, marca e garantia](research/2026-12-08-store-brand-warranty.md)).
+The name was chosen by the user on 2026-12-06 and still has to be free in App Store Connect.
+- **Fujifilm brand:** it does not go in the name, the icon or the keywords. It appears only nominatively in the store text ("works with FUJIFILM X-M5"), with the attribution line: trademarks of FUJIFILM Corporation, app not affiliated.
+- **Simulations:** the names (Velvia, Provia, Classic Neg…) are registered trademarks and appear only as a reference to the camera setting ([store, brand and warranty](research/2026-12-08-store-brand-warranty.md)).
 
-## Concorrentes
+## Competitors
 
-| Alternativa | O que faz bem | Onde o Dialed ganha |
+| Alternative | What it does well | Where Dialed wins |
 | --- | --- | --- |
-| Sem app: menus da câmera, blog no navegador | Grátis, controle total | Um toque em vez de 15 ajustes por banco; a escolha pela luz de agora |
-| Fuji X Weekly | 400+ receitas; envia receita por USB-C (X-M5 desde 2026-08); grátis, Patron por US$ 19,99/ano | Escolha pelo clima, pela cena e pelo equipamento; os 4 bancos de uma vez; exposição para quem começa; catálogo próprio e aberto |
-| Fuji Recipes | Lê e grava receitas por Bluetooth (lista a X-M5) e por USB-C; de US$ 8,99/mês a US$ 89,99 vitalício | Grátis; recomendação explicada; validação antes de enviar |
-| Huginn | Envio por Bluetooth para C1–C7 (beta) | Concorrente técnico mais próximo; o Dialed ganha na escolha pelo momento e na exposição guiada |
-| FUJISTYLE, Simulated Film, FxjiMate | Comunidade ou QR, cartões e molduras, importar do JPG | Escolha pelo momento; envio que avisa quando falha; "os seus mais usados" sem coletar dados |
-| Film Recipes, Fuji Frame, FilmDesk | Bibliotecas grandes, IA, envio por USB | Recomendação explicada, níveis de uso, IA que nunca gera receita inválida |
-| FUJIFILM XApp | Oficial: transferência, remoto, backup, local e firmware | Receitas, bancos, exposição e equipamento; o Dialed guia o XApp em vez de repeti-lo |
-| Shutter+ | Remoto completo da X-M5, intervalômetro, Apple Watch; US$ 29,99/ano | Não compete: o Dialed prepara a câmera, e o remoto fica com quem já faz bem |
+| No app: camera menus, blog in the browser | Free, full control | One tap instead of 15 settings per bank; the choice by the light of now |
+| Fuji X Weekly | 400+ recipes; sends a recipe over USB-C (X-M5 since 2026-08); free, Patron at US$ 19.99/year | Choice by weather, scene and gear; all 4 banks at once; exposure for beginners; own open catalog |
+| Fuji Recipes | Reads and writes recipes over Bluetooth (lists the X-M5) and USB-C; from US$ 8.99/month to US$ 89.99 lifetime | Free; explained recommendation; validation before sending |
+| Huginn | Sends over Bluetooth to C1–C7 (beta) | Closest technical competitor; Dialed wins on choosing by the moment and guided exposure |
+| FUJISTYLE, Simulated Film, FxjiMate | Community or QR, cards and frames, import from JPG | Choice by the moment; sending that warns when it fails; "your most used" without collecting data |
+| Film Recipes, Fuji Frame, FilmDesk | Large libraries, AI, sending over USB | Explained recommendation, usage levels, AI that never generates an invalid recipe |
+| FUJIFILM XApp | Official: transfer, remote, backup, location and firmware | Recipes, banks, exposure and gear; Dialed guides XApp instead of repeating it |
+| Shutter+ | Full X-M5 remote, intervalometer, Apple Watch; US$ 29.99/year | Does not compete: Dialed prepares the camera, and the remote stays with those who already do it well |
 
-## Negócio e plataformas
+## Business and platforms
 
-- **Modelo:** tudo grátis na 1.0, sem paywall (decisão do usuário, 2026-12-06). Isso contraria o padrão freemium e vira ADR na fase 1. Os concorrentes cobram de US$ 14,99/ano a US$ 89,99, e a assinatura cara é queixa repetida. O Pro é decidido depois do uso real.
-- **Sem comunidade na 1.0.** Feed e perfis públicos exigem moderação pela regra 1.2 da App Store. Compartilhar é por arquivo, link, QR e cartão.
-- **Garantia:** a Fujifilm diz que software não licenciado pode anular a garantia. O app mostra o aviso antes da primeira gravação e guarda a confirmação no aparelho.
-- **Plataformas:**
-  - 1.0 em iPhone e iPad, que conectam à câmera.
-  - Mac com o mesmo código (o ImageCaptureCore existe no macOS).
-  - visionOS só com o catálogo e os guias, sem conexão.
-- **Sistema Apple:** Atalhos e Siri por App Intents, um Controle na Central de Controle, um widget "luz agora", e as receitas e kits da pessoa no iCloud dela. A Apple não oferece MCP no iOS; os App Intents são o caminho para agentes.
-- **Receitas:**
-  - o catálogo embutido só tem receitas originais (CC BY 4.0);
-  - receitas de terceiros entram como link, ou como receita que a pessoa digita ou importa da própria foto, para uso próprio;
-  - nada de converter receita de terceiros em preset nem hospedar as LUTs da Fujifilm.
-- **Código:** nenhuma biblioteca GPL ou LGPL dentro do app (libgphoto2, LibRaw, darktable). O libfuji (MIT) serve de referência de protocolo, com crédito.
+- **Model:** everything free in 1.0, no paywall (the user's decision, 2026-12-06). This goes against the freemium standard and becomes an ADR in phase 1. Competitors charge from US$ 14.99/year to US$ 89.99, and the expensive subscription is a repeated complaint. Pro is decided after real use.
+- **No community in 1.0.** Public feed and profiles require moderation under App Store rule 1.2. Sharing is by file, link, QR and card.
+- **Warranty:** Fujifilm says unlicensed software may void the warranty. The app shows the warning before the first write and stores the confirmation on the device.
+- **Platforms:**
+  - 1.0 on iPhone and iPad, which connect to the camera.
+  - Mac with the same code (ImageCaptureCore exists on macOS).
+  - visionOS only with the catalog and the guides, without a connection.
+- **Apple system:** Shortcuts and Siri through App Intents, a Control in Control Center, a "light now" widget, and the person's recipes and kits in their own iCloud. Apple does not offer MCP on iOS; App Intents are the path for agents.
+- **Recipes:**
+  - the embedded catalog only has original recipes (CC BY 4.0);
+  - third-party recipes come in as a link, or as a recipe the person types or imports from their own photo, for their own use;
+  - no converting third-party recipes into presets and no hosting Fujifilm's LUTs.
+- **Code:** no GPL or LGPL library inside the app (libgphoto2, LibRaw, darktable). libfuji (MIT) serves as a protocol reference, with credit.
