@@ -1,92 +1,92 @@
-# Equipamento: combinar e medir
+# Gear: combine and measure
 
-Este guia explica como o catálogo junta lente, filtro e flash numa recomendação, e como medir cada peça em casa. As regras vêm das pesquisas de 2026-12-08 ([filtros](research/2026-12-08-filters.md), [flashes](research/2026-12-08-flashes.md), [fichas de lentes](research/2026-12-08-fuji-x-lenses.md) e [medição](research/2026-12-08-measuring-gear.md)). Os dados estão em `catalog/catalog.json` (`lenses`, `filters`, `flashes`, `gearRules`, `exposureRules.sceneEv`, `measurementProtocols` e `measurements`).
+This guide explains how the catalog joins lens, filter and flash into one recommendation, and how to measure each piece at home. The rules come from the 2026-12-08 research ([filters](research/2026-12-08-filters.md), [flashes](research/2026-12-08-flashes.md), [lens sheets](research/2026-12-08-fuji-x-lenses.md) and [measurement](research/2026-12-08-measuring-gear.md)). The data is in `catalog/catalog.json` (`lenses`, `filters`, `flashes`, `gearRules`, `exposureRules.sceneEv`, `measurementProtocols` and `measurements`).
 
-Os números abaixo são contas sobre tabelas de referência, não medições. Cada exemplar de filtro e de flash varia: por isso existem os testes da seção 4.
+The numbers below are calculations on reference tables, not measurements. Each filter and flash unit varies: that is why the tests in section 4 exist.
 
-## 1. O filtro serve na lente?
+## 1. Does the filter fit the lens?
 
-Regra `gearRules.filterFit`: **a rosca do filtro é igual à da lente, ou maior com anel de aumento (step-up).** Um filtro menor, com anel de redução, escurece os cantos; o app nunca sugere isso. A regra é prática conhecida e ainda não tem fonte lida (`verified: false`).
+Rule `gearRules.filterFit`: **the filter thread is the same as the lens thread, or larger with a step-up ring.** A smaller filter, with a step-down ring, darkens the corners; the app never suggests this. The rule is known practice and has no source read yet (`verified: false`).
 
-| Filtro | Serve direto | Com anel de aumento | Não serve |
+| Filter | Fits directly | With a step-up ring | Does not fit |
 | --- | --- | --- | --- |
-| ND variável 46 mm (NiSi ND-VARIO) | XF50mmF2 R WR (46 mm) | lentes de 43 mm: XF35mmF2, XF30mm Macro | XC15-45 (52 mm) e qualquer rosca maior que 46 mm |
+| Variable ND 46 mm (NiSi ND-VARIO) | XF50mmF2 R WR (46 mm) | 43 mm lenses: XF35mmF2, XF30mm Macro | XC15-45 (52 mm) and any thread larger than 46 mm |
 
-O validador imprime essa tabela para cada filtro com rosca (`--verbose`) e lista as lentes que ainda não têm rosca conferida.
+The validator prints this table for each filter with a thread (`--verbose`) and lists the lenses that still have no checked thread.
 
-## 2. Quanto ND a cena pede
+## 2. How much ND the scene asks for
 
-Regra `gearRules.ndStops`:
+Rule `gearRules.ndStops`:
 
-- O tempo que a cena pediria sem filtro é `t_medido = N² / 2^(EV100 + log2(ISO/100))`.
-- O ND necessário, em stops, é `log2(t_alvo / t_medido)`.
-- O EV100 vem da luz da situação (`exposureRules.sceneEv`): sol 15, nublado claro 13–14, muito encoberto ou sombra 12, casa 5–7.
-- O tempo alvo depende do uso:
-  - no vídeo, a regra dos 180° (1/50 em 25p nos países de 50 Hz);
-  - com flash sem HSS, o sincronismo de 1/180;
-  - na foto com obturador mecânico, 1/4000.
+- The time the scene would ask for without a filter is `t_medido = N² / 2^(EV100 + log2(ISO/100))`.
+- The ND needed, in stops, is `log2(t_alvo / t_medido)`.
+- EV100 comes from the situation's light (`exposureRules.sceneEv`): sun 15, light overcast 13–14, heavy overcast or shade 12, indoors 5–7.
+- The target time depends on the use:
+  - in video, the 180° rule (1/50 at 25p in 50 Hz countries);
+  - with flash without HSS, the 1/180 sync speed;
+  - in photo with the mechanical shutter, 1/4000.
 
-Exemplo: XF50mmF2, vídeo 25p a 1/50, ISO 160 (o mínimo em simulação de filme).
+Example: XF50mmF2, video 25p at 1/50, ISO 160 (the minimum in film simulation).
 
-| Luz (EV100) | f/2 | f/2.8 | f/4 | f/5.6 | f/8 |
+| Light (EV100) | f/2 | f/2.8 | f/4 | f/5.6 | f/8 |
 | --- | --- | --- | --- | --- | --- |
-| Sol (15) | 8,0 | 7,1 | 6,0 | 5,1 | **4,0** |
-| Nublado claro (13) | 6,0 | 5,1 | **4,0** | 3,1 | 2,0 |
-| Muito encoberto, sombra (12) | 5,0 | **4,1** | 3,0 | 2,1 | 1,0 |
-| Pouca luz, sombra fechada (10) | **3,0** | 2,1 | 1,0 | 0,1 | — |
+| Sun (15) | 8.0 | 7.1 | 6.0 | 5.1 | **4.0** |
+| Light overcast (13) | 6.0 | 5.1 | **4.0** | 3.1 | 2.0 |
+| Heavy overcast, shade (12) | 5.0 | **4.1** | 3.0 | 2.1 | 1.0 |
+| Low light, deep shade (10) | **3.0** | 2.1 | 1.0 | 0.1 | — |
 
-O que a tabela mostra:
+What the table shows:
 
-- **Um ND variável de 1–5 stops não dá f/2 no sol em vídeo.** Nos negritos, a conta fica abaixo de 5 stops com folga para o "X".
-- **Trate o máximo do anel como limite** (`variableNdMaxIsLimit`). Perto do fim aparecem o "X" e os cantos irregulares. Por isso o app prefere fechar o diafragma a girar até o fim.
-- **Em F-Log2 (ISO 1250) somam-se 3 stops** à tabela.
-- **Foto com obturador mecânico:** em f/2 no sol, 1/4000 pede 1,7 stop, ao alcance do ND variável. O obturador eletrônico (até 1/32000) dispensa o filtro, com o risco de distorção em movimento rápido.
-- **A tolerância de ±1/3 stop é proposta nossa** (`toleranceIsProposal: true`), não um padrão da indústria.
+- **A 1–5 stop variable ND does not give f/2 in sun for video.** In the bold values, the calculation stays below 5 stops with room for the "X".
+- **Treat the ring's maximum as a limit** (`variableNdMaxIsLimit`). Near the end the "X" and uneven corners appear. That is why the app prefers closing the aperture to turning all the way.
+- **In F-Log2 (ISO 1250) add 3 stops** to the table.
+- **Photo with the mechanical shutter:** at f/2 in sun, 1/4000 asks for 1.7 stops, within reach of the variable ND. The electronic shutter (up to 1/32000) makes the filter unnecessary, with the risk of distortion on fast movement.
+- **The ±1/3 stop tolerance is our own proposal** (`toleranceIsProposal: true`), not an industry standard.
 
-O validador faz a mesma conta para cada situação de vídeo com ND marcado, no sol e com a lente do kit. Ele avisa (`warning`) quando o ND passa de 5 stops. Hoje avisa em cinco situações abertas no máximo (vlog, vertical, cinemática em simulação, P&B e F-Log2). Isso é esperado: o app deve propor fechar o diafragma ou somar um ND fixo.
+The validator does the same calculation for each video situation with ND marked, in sun and with the kit lens. It warns (`warning`) when the ND goes over 5 stops. Today it warns in five situations that are open at the maximum (vlog, vertical, cinematic in simulation, B&W and F-Log2). This is expected: the app should propose closing the aperture or adding a fixed ND.
 
-## 3. Até onde o flash alcança
+## 3. How far the flash reaches
 
-Regra `gearRules.flashReach`:
+Rule `gearRules.flashReach`:
 
-- O alcance é `distância = GN × √(ISO/100) / f`, com o número-guia em metros a ISO 100.
-- Cada metade de potência multiplica o alcance por 0,71 (1/√2).
-- Acima de 1/180 a X-M5 precisa de AUTO FP (HSS), que rende cerca de 2 stops a menos, ou seja, metade do alcance. Esse número é aproximado (`hssLossVerified: false`).
-- A Fujifilm sugere −1 a −1,5 EV de compensação no HSS e o assunto a 1–2 m.
-- Flash de terceiros não pode pôr mais de 300 V na sapata.
+- The range is `distância = GN × √(ISO/100) / f`, with the guide number in meters at ISO 100.
+- Each halving of power multiplies the range by 0.71 (1/√2).
+- Above 1/180 the X-M5 needs AUTO FP (HSS), which yields about 2 stops less, that is, half the range. This number is approximate (`hssLossVerified: false`).
+- Fujifilm suggests −1 to −1.5 EV of compensation in HSS and the subject at 1–2 m.
+- A third-party flash cannot put more than 300 V on the hot shoe.
 
-Exemplo: Godox iT30Pro F (GN 15), potência total.
+Example: Godox iT30Pro F (GN 15), full power.
 
-| ISO | Abertura | Alcance até 1/180 | Alcance em HSS (aprox.) |
+| ISO | Aperture | Range up to 1/180 | Range in HSS (approx.) |
 | --- | --- | --- | --- |
-| 160 | f/2 | 9,5 m | 4,7 m |
-| 400 | f/2 | 15 m | 7,5 m |
-| 400 | f/2.8 | 10,7 m | 5,4 m |
-| 160 | f/5.6 | 3,4 m | 1,7 m |
+| 160 | f/2 | 9.5 m | 4.7 m |
+| 400 | f/2 | 15 m | 7.5 m |
+| 400 | f/2.8 | 10.7 m | 5.4 m |
+| 160 | f/5.6 | 3.4 m | 1.7 m |
 
-O que a tabela mostra:
+What the table shows:
 
-- **Preenchimento no sol em f/2 pede 6,2 stops de ND para caber em 1/180.** Com o flash, o caminho é o HSS e o assunto perto. Em f/8 bastam 2,2 stops de ND, e o flash continua em sincronismo normal.
-- **Cabeça fixa (iT30Pro, Lux, EF-X20) não rebate no teto:** flash direto, com o difusor. Rebater exige cabeça que inclina (`head: tilt` ou `tilt-swivel`).
-- **O número-guia é do fabricante e às vezes no zoom máximo** (`guideNumberAtMm`). Não é medição: o teste `flash-guide-number` mede o real.
+- **Fill flash in sun at f/2 asks for 6.2 stops of ND to fit in 1/180.** With the flash, the way is HSS and the subject close. At f/8, 2.2 stops of ND are enough, and the flash stays in normal sync.
+- **A fixed head (iT30Pro, Lux, EF-X20) does not bounce off the ceiling:** direct flash, with the diffuser. Bouncing needs a head that tilts (`head: tilt` or `tilt-swivel`).
+- **The guide number is the manufacturer's and sometimes at maximum zoom** (`guideNumberAtMm`). It is not a measurement: the `flash-guide-number` test measures the real one.
 
-## 4. Medir em casa
+## 4. Measure at home
 
-`measurementProtocols` traz 9 testes. Cada um diz o que preparar, os passos, o que registrar e a unidade. `sourced: false` marca o método que é proposta nossa.
+`measurementProtocols` has 9 tests. Each one says what to prepare, the steps, what to record and the unit. `sourced: false` marks the method that is our own proposal.
 
-| Teste | Peça | Registra |
+| Test | Piece | Records |
 | --- | --- | --- |
-| `nd-real-stops` | filtro | Stops reais em cada marca do anel |
-| `nd-color-cast` | filtro | Desvio de cor em mired, com o balanço travado |
-| `vnd-x-pattern` | filtro | A última marca sem "X", por focal |
-| `lens-sharpest-aperture` | lente | A abertura mais nítida no centro e no canto |
-| `lens-vignetting` | lente | Quanto o canto escurece, em stops |
-| `handheld-shutter` | câmera | O tempo mais lento com 8 de 10 fotos nítidas |
-| `flash-guide-number` | flash | O número-guia medido |
-| `flash-hss-loss` | flash | Quanto o HSS custa, em stops |
-| `flash-ttl-consistency` | flash | A variação de exposição em 5 fotos |
+| `nd-real-stops` | filter | Real stops at each ring mark |
+| `nd-color-cast` | filter | Color cast in mired, with white balance locked |
+| `vnd-x-pattern` | filter | The last mark without the "X", by focal length |
+| `lens-sharpest-aperture` | lens | The sharpest aperture at the center and the corner |
+| `lens-vignetting` | lens | How much the corner darkens, in stops |
+| `handheld-shutter` | camera | The slowest time with 8 of 10 sharp photos |
+| `flash-guide-number` | flash | The measured guide number |
+| `flash-hss-loss` | flash | How much HSS costs, in stops |
+| `flash-ttl-consistency` | flash | The exposure variation across 5 photos |
 
-Cada resultado vira um item de `measurements`. O registro guarda quem mediu, a data, a câmera, o firmware, as peças, as condições, as repetições, o valor e a unidade:
+Each result becomes an item in `measurements`. The record stores who measured, the date, the camera, the firmware, the parts, the conditions, the repetitions, the value and the unit:
 
 ```json
 {
@@ -109,17 +109,17 @@ Cada resultado vira um item de `measurements`. O registro guarda quem mediu, a d
 }
 ```
 
-O exemplo acima é ilustrativo e não está no catálogo. O validador confere se o protocolo, a peça, a câmera e a unidade existem e batem.
+The example above is illustrative and is not in the catalog. The validator checks that the protocol, the part, the camera and the unit exist and match.
 
-Regras para medir:
+Rules for measuring:
 
-- **RAW, ou JPEG com nitidez no mínimo e correções como você usa.** A câmera e o firmware entram no registro, porque o resultado depende do corpo.
-- **Repita pelo menos 3 vezes** e registre a média. Medição de uma vez só fica com `repetitions: 1`, e o app mostra isso.
-- **No app, o resultado fica no aparelho** e só sai se a pessoa compartilhar. No catálogo público entram só medições de quem mantém o repositório ou enviadas por PR, sem nome de pessoa (`by` é um papel, não um nome).
+- **RAW, or JPEG with sharpness at the minimum and corrections as you use them.** The camera and the firmware go in the record, because the result depends on the body.
+- **Repeat at least 3 times** and record the average. A single measurement stays with `repetitions: 1`, and the app shows this.
+- **In the app, the result stays on the device** and only leaves if the person shares it. The public catalog only takes measurements from whoever maintains the repository or sent through a PR, with no person's name (`by` is a role, not a name).
 
-## 5. O que ainda falta conferir
+## 5. What is still to be checked
 
-- A rosca das lentes antigas do catálogo sem fonte (o validador lista quais são).
-- A perda real do HSS e se a X-M5 dispara flash com o obturador eletrônico.
-- Os limiares de aprovação: ±1/3 stop no ND e o desvio aceitável de cor em mired.
-- A compatibilidade dos Godox com a X-M5 por teste, no lugar de `reported`.
+- The thread of the older catalog lenses with no source (the validator lists which ones).
+- The real HSS loss and whether the X-M5 fires a flash with the electronic shutter.
+- The pass thresholds: ±1/3 stop for ND and the acceptable color cast in mired.
+- The compatibility of the Godox flashes with the X-M5 by test, in place of `reported`.
